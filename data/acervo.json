@@ -1,0 +1,658 @@
+[
+  {
+    "id": "dashboard-lms-cards-mockup-roxo",
+    "titulo": "Dashboard admin de LMS em mockup de tablet sobre fundo de cor chapada",
+    "arquivo": "refs/dashboard-lms-cards-mockup-roxo.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "dashboard",
+    "tipo_produto": "admin dashboard",
+    "familia_estetica": "saas vibrante",
+    "vocabulario": [
+      "cards de metrica com icone colorido a esquerda do numero",
+      "grafico de barras com destaque em um unico dia",
+      "donut chart com legenda numerada ao lado",
+      "mockup de tablet flutuando sobre fundo de cor chapada",
+      "sidebar de navegacao com icones e chevrons de submenu",
+      "cantos arredondados generosos em todos os cards",
+      "fundo de cor solida atras do dispositivo, sem gradiente",
+      "badge de variacao percentual isolado do numero principal"
+    ],
+    "paleta": [
+      { "hex": "#7B5CFA", "nome": "roxo intenso", "papel": "fundo" },
+      { "hex": "#FFFFFF", "nome": "branco", "papel": "superficie" },
+      { "hex": "#1E1B39", "nome": "quase preto arroxeado", "papel": "texto" },
+      { "hex": "#8B8A9E", "nome": "cinza azulado", "papel": "texto-secundario" },
+      { "hex": "#22C55E", "nome": "verde sucesso", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca de peso alto para o wordmark, sem serifa",
+      "corpo": "grotesca neutra regular para tabelas e labels",
+      "observacao": "numerais tabulares grandes nos cards de metrica; labels de eixo em tamanho pequeno e peso leve",
+      "confianca": "baixa"
+    },
+    "layout": "Device mockup centralizado sobre fundo de cor chapada, com cards de metrica em grade de 5 colunas no topo e dois paineis de grafico abaixo",
+    "assinatura": "mockup de tablet flutuando sobre fundo de cor chapada, com o painel de instrutor 'vazando' para fora da moldura do device",
+    "por_que_funciona": [
+      "Fundo de cor solida sem textura mantem o foco no dispositivo, funcionando como moldura de apresentacao e nao como parte da interface",
+      "Icones coloridos por categoria nos cards de metrica permitem escaneamento rapido sem precisar ler o rotulo",
+      "O contraste entre o fundo vibrante e a superficie clara dos cards cria hierarquia sem depender de tipografia pesada",
+      "O badge de variacao percentual isola o dado mais acionavel do resto do numero, que permanece neutro"
+    ],
+    "quando_usar": "Apresentacao de produto SaaS de admin dashboard em pagina de marketing ou portfolio, onde o dashboard e vitrine, nao a interface real de uso.",
+    "quando_evitar": "Dentro do proprio produto: fundo colorido solido atras da interface real cansa em uso prolongado e compete com os dados.",
+    "guardrails": {
+      "sempre": [
+        "fundo em cor solida chapada, sem gradiente ou textura, atras do mockup",
+        "cards de metrica com icone colorido a esquerda do numero",
+        "cantos arredondados generosos (12px ou mais) em todos os cards",
+        "badge de variacao percentual isolado do numero principal, nunca dentro do mesmo bloco tipografico"
+      ],
+      "nunca": [
+        "nunca sombra dura ou realista no mockup do device",
+        "nunca mais de uma cor de fundo chapada por tela",
+        "nunca grafico sem legenda numerada",
+        "nunca icone monocromatico nos cards de metrica"
+      ]
+    },
+    "prompt_imagem": "A flat solid-color background using the destination project's brand accent color, empty and uncluttered, soft ambient studio lighting with no visible light source, matte finish with no gradient or texture, generous negative space in the lower two-thirds for a floating device mockup to be composited on top, 4:3 aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["saas", "dashboard", "mockup"]
+  },
+  {
+    "id": "hero-landing-corrida-paisagem",
+    "titulo": "Hero de landing page com foto de paisagem e pessoas correndo",
+    "arquivo": "refs/hero-landing-corrida-paisagem.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "hero",
+    "tipo_produto": "landing page",
+    "familia_estetica": "lifestyle aspiracional",
+    "vocabulario": [
+      "foto de pessoas correndo em paisagem aberta como fundo full-bleed",
+      "barra de navegacao flutuante centralizada em formato pill",
+      "titulo em duas linhas curtas centralizado sobre a foto",
+      "texto de apoio centralizado abaixo do titulo, peso leve",
+      "cta unico em pill branco com sombra suave",
+      "sem overlay escuro sobre a foto — contraste vem so do peso do texto",
+      "faixa de anuncio fina acima da navegacao, com scroll horizontal continuo"
+    ],
+    "paleta": [
+      { "hex": "#FFFFFF", "nome": "branco", "papel": "texto" },
+      { "hex": "#87CEEB", "nome": "azul ceu", "papel": "fundo" },
+      { "hex": "#4C7A3D", "nome": "verde grama", "papel": "superficie" },
+      { "hex": "#1F2937", "nome": "cinza escuro", "papel": "texto-secundario" },
+      { "hex": "#2E5EF6", "nome": "azul vivo", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca de peso alto com numerais ligeiramente arredondados, possivelmente da familia Inter ou similar",
+      "corpo": "grotesca neutra regular",
+      "observacao": "titulo em duas linhas centralizadas; corpo de texto secundario sempre centralizado abaixo, tamanho pequeno",
+      "confianca": "baixa"
+    },
+    "layout": "Foto full-bleed ocupando toda a largura da tela, navegacao flutuante centralizada no topo, bloco de texto centralizado no terco inferior sobre a foto",
+    "assinatura": "titulo grande sobre uma foto de paisagem ampla sem overlay escuro, confiando so no peso da tipografia branca para manter a leitura",
+    "por_que_funciona": [
+      "A ausencia de overlay escuro preserva o brilho da foto, e a leitura fica garantida so pelo peso alto da tipografia",
+      "A navegacao em pill flutuante separa visualmente a UI do conteudo fotografico, reduzindo a sensacao de barra fixa pesada",
+      "Um cta unico e centralizado evita competicao de acoes logo no primeiro dobra",
+      "O texto de apoio em peso leve e tamanho pequeno mantem o titulo como unico elemento de alto contraste na composicao"
+    ],
+    "quando_usar": "Landing page de produto de educacao, saude ou estilo de vida onde o tom e motivacional e a fotografia carrega a emocao.",
+    "quando_evitar": "Produto B2B tecnico onde fotografia de estilo de vida soa generico e reduz credibilidade.",
+    "guardrails": {
+      "sempre": [
+        "navegacao flutuante em formato pill centralizada no topo",
+        "titulo em duas linhas centralizado sobre a foto",
+        "cta unico e centralizado acima da dobra",
+        "contraste do texto garantido por peso tipografico, nao por overlay"
+      ],
+      "nunca": [
+        "nunca overlay escuro solido cobrindo a foto",
+        "nunca mais de um cta com o mesmo peso visual acima da dobra",
+        "nunca texto de apoio com o mesmo peso do titulo",
+        "nunca navegacao com fundo solido de borda a borda"
+      ]
+    },
+    "prompt_imagem": "A wide open grassy hillside under a bright blue sky with scattered soft clouds, three small silhouetted figures running along the crest of the hill in the distance, warm natural daylight, shallow sense of depth with soft atmospheric haze on the horizon, empty foreground left uncluttered for text overlay, 16:9 aspect ratio, photographic style, no text, no logo",
+    "briefing_override": null,
+    "tags": ["landing page", "hero", "fotografico", "motivacional"],
+    "grupo_captura": "landing-knoova-aprendizado"
+  },
+  {
+    "id": "card-grid-cursos-blur-desfoque-bordas",
+    "titulo": "Grade de cards de curso com desfoque progressivo nas bordas",
+    "arquivo": "refs/card-grid-cursos-blur-desfoque-bordas.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "card-grid",
+    "tipo_produto": "landing page",
+    "familia_estetica": "editorial suave",
+    "vocabulario": [
+      "titulo de secao centralizado em duas linhas acima da grade",
+      "texto de apoio centralizado em peso leve abaixo do titulo",
+      "cards de curso com imagem, titulo, avaliacao e instrutor",
+      "desfoque progressivo nos cards das bordas laterais da fileira",
+      "card central levemente elevado, sem desfoque, como foco visual",
+      "sombra suave e difusa nos cards, sem borda visivel",
+      "espacamento generoso entre cards, sem grade rigida de linhas"
+    ],
+    "paleta": [
+      { "hex": "#FFFFFF", "nome": "branco", "papel": "fundo" },
+      { "hex": "#F7F8FA", "nome": "cinza muito claro", "papel": "superficie" },
+      { "hex": "#17181A", "nome": "quase preto", "papel": "texto" },
+      { "hex": "#6B7280", "nome": "cinza medio", "papel": "texto-secundario" },
+      { "hex": "#2E5EF6", "nome": "azul vivo", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca de peso alto para o titulo de secao",
+      "corpo": "grotesca neutra regular para titulo de card e metadado",
+      "observacao": "titulo de secao centralizado e maior que qualquer texto de card; metadado de instrutor em tamanho pequeno",
+      "confianca": "baixa"
+    },
+    "layout": "Fileira horizontal de cards com o item central em foco nitido e os laterais progressivamente desfocados, sugerindo continuidade fora da tela",
+    "assinatura": "desfoque radial nos cards das bordas da fileira, comunicando 'ha mais conteudo' sem seta, paginacao ou texto",
+    "por_que_funciona": [
+      "O desfoque progressivo nas bordas comunica 'role para ver mais' sem precisar de seta ou paginacao numerica",
+      "O card central sem desfoque funciona como ancora visual, guiando o olho para o primeiro item antes da exploracao",
+      "A sombra suave e difusa em vez de borda mantem os cards com peso leve, coerente com o tom motivacional da secao",
+      "O espacamento generoso entre cards evita a sensacao de catalogo denso, mantendo o foco em qualidade sobre quantidade"
+    ],
+    "quando_usar": "Secao de destaque de conteudo curado (cursos, artigos, produtos) onde a sugestao de mais itens importa mais que a navegacao explicita.",
+    "quando_evitar": "Catalogo onde o usuario precisa comparar todos os itens de uma vez — o desfoque esconde informacao que deveria estar acessivel.",
+    "guardrails": {
+      "sempre": [
+        "titulo de secao centralizado acima da grade",
+        "desfoque progressivo nos cards das bordas laterais da fileira",
+        "card central sem desfoque como ancora visual",
+        "sombra suave e difusa nos cards, nunca borda solida"
+      ],
+      "nunca": [
+        "nunca paginacao numerica visivel nesta fileira",
+        "nunca todos os cards com o mesmo nivel de nitidez",
+        "nunca borda solida ou dura nos cards",
+        "nunca grade rigida sem espacamento generoso entre itens"
+      ]
+    },
+    "prompt_imagem": "A soft neutral studio background with generous negative space, a horizontal row of three floating card-shaped panels with rounded corners and diffuse soft shadows, the center panel in sharp focus and the side panels progressively blurred toward the edges, minimal and airy composition, empty card interiors left blank for content, 21:9 aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["landing page", "card-grid", "editorial", "cursos"],
+    "grupo_captura": "landing-knoova-aprendizado"
+  },
+  {
+    "id": "landing-completa-ritmo-secoes-onda-cta",
+    "titulo": "Ritmo de secoes de landing page completa com cta final em onda",
+    "arquivo": "refs/landing-completa-ritmo-secoes-onda-cta.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "landing-completa",
+    "tipo_produto": "landing page",
+    "familia_estetica": "lifestyle aspiracional",
+    "vocabulario": [
+      "secoes empilhadas alternando fundo claro e foto full-bleed",
+      "logos de cliente em escala de cinza com um em destaque colorido",
+      "fileira de pills coloridas com scroll horizontal continuo",
+      "citacao de depoimento sobreposta a foto de paisagem",
+      "acordeao de faq com um item aberto por padrao",
+      "faixa de cta final em cor solida com borda superior em onda",
+      "footer com colunas de links e wordmark grande no rodape"
+    ],
+    "paleta": [
+      { "hex": "#FFFFFF", "nome": "branco", "papel": "fundo" },
+      { "hex": "#F7F8FA", "nome": "cinza muito claro", "papel": "superficie" },
+      { "hex": "#17181A", "nome": "quase preto", "papel": "texto" },
+      { "hex": "#6B7280", "nome": "cinza medio", "papel": "texto-secundario" },
+      { "hex": "#2E5EF6", "nome": "azul vivo", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca de peso alto, possivelmente da familia Inter ou similar",
+      "corpo": "grotesca neutra regular",
+      "observacao": "titulos de secao sempre centralizados; wordmark do footer em escala muito maior que qualquer outro texto da pagina",
+      "confianca": "baixa"
+    },
+    "layout": "Secoes empilhadas verticalmente em largura total, alternando fundo branco e imagem full-bleed, terminando em faixa de cta com borda superior em onda e footer denso",
+    "assinatura": "transicao entre a ultima secao de conteudo e o cta final marcada por uma borda em onda, em vez de uma linha reta",
+    "por_que_funciona": [
+      "A alternancia entre fundo branco e full-bleed de foto cria ritmo de leitura sem precisar de divisorias ou linhas",
+      "Logos de cliente em escala de cinza com apenas um colorido evita que a prova social compita visualmente com o cta principal",
+      "A borda em onda entre a ultima secao e o cta final suaviza a transicao para o encerramento, tornando-o menos abrupto que uma faixa retangular",
+      "O wordmark gigante no footer funciona como assinatura de marca sem precisar de mais um cta ali"
+    ],
+    "quando_usar": "Landing page completa de produto de educacao ou desenvolvimento pessoal, onde o objetivo e transmitir cuidado e ritmo, nao urgencia.",
+    "quando_evitar": "Landing de conversao direta e curta, onde tantas secoes alongam demais o caminho ate o cta.",
+    "guardrails": {
+      "sempre": [
+        "alternancia entre fundo solido e imagem full-bleed a cada secao",
+        "logos de cliente em escala de cinza com no maximo um em cor",
+        "borda em onda na transicao para a faixa de cta final",
+        "um unico item de faq aberto por padrao"
+      ],
+      "nunca": [
+        "nunca mais de um logo de cliente colorido por fileira",
+        "nunca transicao reta entre a ultima secao e o cta final",
+        "nunca mais de um cta com o mesmo peso visual por secao",
+        "nunca footer com menos de duas colunas de links quando houver wordmark grande"
+      ]
+    },
+    "prompt_imagem": "A soft solid-color band using the destination project's accent color, with a gentle wave-shaped top border transitioning from a plain white section above, generous vertical negative space for a closing headline and button, minimal and calm composition, 21:9 aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["landing page", "composicao completa", "educacao"],
+    "grupo_captura": "landing-knoova-aprendizado"
+  },
+  {
+    "id": "card-grid-cursos-admin-fotos-coloridas",
+    "titulo": "Grade de cards de curso com fotos de instrutor em fundos coloridos, em mockup de tablet",
+    "arquivo": "refs/card-grid-cursos-admin-fotos-coloridas.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "card-grid",
+    "tipo_produto": "admin dashboard",
+    "familia_estetica": "catalogo humanizado",
+    "vocabulario": [
+      "foto de instrutor com fundo colorido saturado em cada card",
+      "badge de categoria colorido no canto superior esquerdo do card",
+      "preco riscado ao lado do preco atual com desconto percentual",
+      "mockup de tablet inclinado sobre suporte, com formas organicas desfocadas ao fundo",
+      "botao de cta secundario preenchido em cor solida isolado no ultimo card",
+      "paginacao numerica no rodape da grade",
+      "filtros em dropdown alinhados a direita do titulo da secao",
+      "badge de tipo de curso em cor distinta por categoria"
+    ],
+    "paleta": [
+      { "hex": "#E4D9FB", "nome": "lilas claro", "papel": "fundo" },
+      { "hex": "#FFFFFF", "nome": "branco", "papel": "superficie" },
+      { "hex": "#1B1B1F", "nome": "quase preto", "papel": "texto" },
+      { "hex": "#6B7280", "nome": "cinza medio", "papel": "texto-secundario" },
+      { "hex": "#111111", "nome": "preto solido", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca neutra de peso medio para titulo do card",
+      "corpo": "grotesca neutra regular para autor e detalhes",
+      "observacao": "precos em numerais tabulares com peso maior que o restante do card; preco riscado em cinza claro menor que o preco atual",
+      "confianca": "baixa"
+    },
+    "layout": "Grade de 4 colunas de cards de curso com foto, metadado e preco, dentro de um mockup de tablet inclinado sobre pedestal, com filtros e busca acima da grade",
+    "assinatura": "cada card de curso usa uma foto de instrutor com fundo de cor solida saturada diferente, criando um mosaico cromatico dentro de uma grade neutra",
+    "por_que_funciona": [
+      "A foto de instrutor com fundo colorido saturado por card cria variacao visual dentro de uma grade repetitiva sem quebrar o alinhamento",
+      "O preco riscado ao lado do atual comunica desconto sem precisar de um badge extra de oferta",
+      "O card de cta isolado em cor solida se destaca por ser o unico sem foto, invertendo a hierarquia visual do restante da grade",
+      "Badge de categoria por cor permite escanear o tipo de curso sem ler o texto"
+    ],
+    "quando_usar": "Painel administrativo de plataforma de cursos ou LMS onde o instrutor e o rosto do conteudo e o preco e informacao central.",
+    "quando_evitar": "Catalogo de produto onde a foto do vendedor nao e relevante — a variacao de fundo colorido perderia sentido.",
+    "guardrails": {
+      "sempre": [
+        "foto de pessoa com fundo solido saturado em cada card",
+        "preco atual ao lado do preco riscado quando houver desconto",
+        "badge de categoria em cor distinta no canto superior do card",
+        "paginacao numerica visivel no rodape da grade"
+      ],
+      "nunca": [
+        "nunca card sem foto misturado com cards com foto na mesma fileira, exceto o card de cta",
+        "nunca mais de uma cor de fundo por card",
+        "nunca remover a paginacao numerica por scroll infinito nesta grade",
+        "nunca badge de categoria sem cor distinta"
+      ]
+    },
+    "prompt_imagem": "A tightly cropped studio portrait background only, solid saturated color fill chosen to match the destination project's palette, soft even studio lighting with no harsh shadow, matte seamless backdrop, empty center-bottom framing left for a person to be composited in, square aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["admin dashboard", "cursos", "card-grid", "fotografico"]
+  },
+  {
+    "id": "hero-b2b-industrial-duotone-vermelho-diagonal",
+    "titulo": "Hero B2B industrial com foto em duotone vermelho e corte diagonal",
+    "arquivo": "refs/hero-b2b-industrial-duotone-vermelho-diagonal.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "hero",
+    "tipo_produto": "institucional",
+    "familia_estetica": "industrial direto",
+    "vocabulario": [
+      "foto de operacao industrial tratada em duotone vermelho",
+      "corte diagonal reto dividindo texto e foto, sem curva",
+      "dois ctas lado a lado com pesos diferentes (solido e contorno)",
+      "barra de contato fina acima da navegacao principal",
+      "fundo quase preto atras do bloco de texto",
+      "avaliacao em estrelas com foto de equipe pequena abaixo do texto",
+      "logo em selo circular com iniciais, sem simbolo figurativo"
+    ],
+    "paleta": [
+      { "hex": "#1E1E1E", "nome": "quase preto", "papel": "fundo" },
+      { "hex": "#59879D", "nome": "azul acinzentado da foto", "papel": "superficie" },
+      { "hex": "#FEFEFE", "nome": "branco", "papel": "texto" },
+      { "hex": "#999EA8", "nome": "cinza medio azulado", "papel": "texto-secundario" },
+      { "hex": "#EA1A27", "nome": "vermelho vivo", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca de peso alto, sem serifa",
+      "corpo": "grotesca neutra regular",
+      "observacao": "titulo em duas linhas curtas com peso bem mais alto que o corpo; texto de apoio em peso leve e coluna estreita",
+      "confianca": "baixa"
+    },
+    "layout": "Corte diagonal reto dividindo a tela em bloco de texto a esquerda sobre fundo escuro e foto industrial em duotone vermelho a direita, sangrando na borda",
+    "assinatura": "a foto de operacao industrial tratada inteira em duotone vermelho, cortada por uma diagonal reta contra o fundo quase preto do texto",
+    "por_que_funciona": [
+      "O duotone vermelho unifica uma foto de canteiro de obra bagunçada em uma unica superficie de cor, entao ela funciona como bloco grafico e nao como registro fotografico ruidoso",
+      "A diagonal reta (nao curva) mantem a divisao dura e tecnica, coerente com o publico industrial, evitando a suavidade de um corte orgânico",
+      "Dois ctas com pesos diferentes deixam claro qual e a acao primaria (ligar) sem esconder a secundaria (contato)",
+      "O fundo quase preto atras do texto garante contraste alto independente da foto, entao a leitura nao depende de overlay"
+    ],
+    "quando_usar": "Empresa B2B de servico tecnico ou industrial que precisa comunicar competencia e urgencia de contato acima da dobra.",
+    "quando_evitar": "Produto de consumo ou lifestyle, onde o duotone vermelho e o corte reto passam agressividade em vez de acolhimento.",
+    "guardrails": {
+      "sempre": [
+        "corte diagonal reto, nunca curvo, dividindo texto e foto",
+        "foto tratada em duotone de uma unica cor, nunca a cor original",
+        "fundo quase preto atras do bloco de texto para contraste garantido",
+        "no maximo dois ctas acima da dobra, com pesos visuais diferentes"
+      ],
+      "nunca": [
+        "nunca gradiente ou overlay sobre a foto alem do duotone",
+        "nunca curva ou onda na divisao entre texto e foto",
+        "nunca mais de uma cor de acento no par de ctas",
+        "nunca sombra difusa no texto sobre o fundo escuro"
+      ]
+    },
+    "prompt_imagem": "A wide industrial construction photograph treated entirely in a single-color red duotone, heavy machinery and a worker in safety gear caught mid-action, straight diagonal line dividing the frame, dust and debris visible, high contrast between deep red shadows and pale red highlights, gritty documentary framing, no text, no logo, 16:9 aspect ratio",
+    "briefing_override": null,
+    "tags": ["institucional", "b2b", "industrial", "duotone"]
+  },
+  {
+    "id": "hero-verde-escuro-retrato-recortado-cta-amarelo",
+    "titulo": "Hero verde-escuro com retrato recortado e cta unico amarelo",
+    "arquivo": "refs/hero-verde-escuro-retrato-recortado-cta-amarelo.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "hero",
+    "tipo_produto": "landing page",
+    "familia_estetica": "editorial vibrante",
+    "vocabulario": [
+      "retrato de pessoa recortado sem fundo, sobreposto ao fundo solido",
+      "icones geometricos flutuantes ao redor do retrato como decoracao",
+      "cta unico em pill amarelo saturado, unica cor quente do fundo",
+      "titulo em tres linhas com peso extra-bold e entrelinha apertada",
+      "trio de metricas numericas alinhadas na base do bloco de texto, cada uma sublinhada",
+      "navegacao simples sem fundo proprio, apenas texto sobre a cor solida",
+      "linhas onduladas finas decorando o canto do fundo, quase imperceptiveis"
+    ],
+    "paleta": [
+      { "hex": "#014036", "nome": "verde escuro profundo", "papel": "fundo" },
+      { "hex": "#F0BBA9", "nome": "tom de pele da foto", "papel": "superficie" },
+      { "hex": "#BFD8D6", "nome": "quase branco esverdeado", "papel": "texto" },
+      { "hex": "#9EB7B4", "nome": "verde acinzentado claro", "papel": "texto-secundario" },
+      { "hex": "#FEFF38", "nome": "amarelo vivo", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca extra-bold com entrelinha apertada",
+      "corpo": "grotesca neutra regular, peso leve",
+      "observacao": "titulo em 3 linhas ocupando quase metade da largura util; metricas numericas em peso alto com sublinhado fino colorido",
+      "confianca": "baixa"
+    },
+    "layout": "Bloco de texto alinhado a esquerda ocupando pouco mais da metade da largura, retrato recortado de pessoa sobreposto a direita saindo da margem superior",
+    "assinatura": "o retrato recortado da pessoa avancando sobre o proprio texto do hero, sem moldura ou caixa delimitando a foto",
+    "por_que_funciona": [
+      "O retrato sem fundo colado direto na cor solida remove a necessidade de composicao fotografica complexa, mantendo producao barata e still legivel",
+      "Um unico cta amarelo contra fundo verde profundo garante que a acao primaria seja o unico ponto quente da tela",
+      "As metricas sublinhadas na base do bloco de texto reforcam prova social sem precisar de icones ou cards separados",
+      "Os icones geometricos flutuantes preenchem o espaco negativo ao redor do retrato sem competir com o texto, que fica isolado a esquerda"
+    ],
+    "quando_usar": "Landing page de educacao ou servico com tom acessivel e humano, onde uma pessoa real deve carregar a confianca da marca.",
+    "quando_evitar": "Produto tecnico ou enterprise, onde um retrato de banco de imagens sorrindo reduz credibilidade.",
+    "guardrails": {
+      "sempre": [
+        "retrato recortado sem fundo proprio, direto sobre a cor solida",
+        "um unico cta em cor de acento por tela",
+        "metricas numericas com sublinhado fino, nunca em card fechado",
+        "navegacao sem fundo proprio, apenas texto sobre a cor solida do hero"
+      ],
+      "nunca": [
+        "nunca moldura, sombra ou caixa delimitando o retrato",
+        "nunca mais de uma cor de acento simultanea",
+        "nunca overlay ou textura sobre o fundo solido",
+        "nunca cta secundario com o mesmo peso visual do primario"
+      ]
+    },
+    "prompt_imagem": "A flat deep dark green solid background, subtle thin wave-line decoration in one corner barely visible, empty space on the right side reserved for a cut-out portrait photo with no frame or box, scattered small geometric icon shapes as ambient decoration, matte finish with no gradient, generous negative space on the left for a headline, 16:9 aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["landing page", "hero", "educacao", "retrato recortado"]
+  },
+  {
+    "id": "hero-imobiliaria-serifa-editorial-sobre-foto",
+    "titulo": "Hero de imobiliaria com serifa editorial sobre foto de casa",
+    "arquivo": "refs/hero-imobiliaria-serifa-editorial-sobre-foto.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "hero",
+    "tipo_produto": "institucional",
+    "familia_estetica": "editorial imobiliario",
+    "vocabulario": [
+      "foto de fachada residencial full-bleed sem overlay uniforme",
+      "titulo misturando serifa italica e grotesca bold na mesma frase",
+      "gradiente escuro so na faixa inferior da foto, para legibilidade do texto",
+      "texto de apoio alinhado a direita, separado do titulo a esquerda",
+      "wordmark centralizado na navegacao, menu hamburguer a esquerda",
+      "sem cta em botao solido visivel na dobra, so texto e wordmark",
+      "paleta inteira derivada da fotografia, sem cor de marca aplicada"
+    ],
+    "paleta": [
+      { "hex": "#12140F", "nome": "quase preto da vegetacao em sombra", "papel": "fundo" },
+      { "hex": "#86B1DB", "nome": "azul celeste do ceu", "papel": "superficie" },
+      { "hex": "#EDEBE9", "nome": "quase branco quente", "papel": "texto" },
+      { "hex": "#888888", "nome": "cinza medio", "papel": "texto-secundario" },
+      { "hex": "#AE794B", "nome": "terracota amadeirada da fachada", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "serifa italica alternada com grotesca bold na mesma linha do titulo",
+      "corpo": "grotesca neutra regular, tamanho pequeno",
+      "observacao": "titulo mistura duas familias e dois estilos (italico serifado e bold sem serifa) palavra a palavra; texto de apoio bem menor, alinhado a direita",
+      "confianca": "media"
+    },
+    "layout": "Foto full-bleed de fachada residencial ocupando toda a tela, com wordmark centralizado no topo e bloco de titulo ancorado no canto inferior esquerdo sobre gradiente escuro sutil",
+    "assinatura": "o titulo alternando serifa italica e grotesca bold palavra a palavra, sem overlay escuro uniforme cobrindo a foto",
+    "por_que_funciona": [
+      "A mistura de serifa italica com grotesca bold na mesma frase cria enfase tipografica sem precisar de cor ou tamanho extra",
+      "O gradiente restrito a faixa inferior preserva o brilho da foto no restante da tela, mantendo a sensacao editorial em vez de comercial",
+      "A ausencia de cta solido acima da dobra comunica posicionamento premium, onde a decisao nao e apressada por um botao",
+      "Nao aplicar cor de marca sobre a foto deixa a propria arquitetura ser a prova social, sem competir com UI colorida"
+    ],
+    "quando_usar": "Site institucional de imobiliaria, arquitetura ou construtora de alto padrao, onde a fotografia do produto e o argumento principal.",
+    "quando_evitar": "Produto digital que precisa de conversao imediata — a ausencia de cta visivel acima da dobra derruba a taxa de clique.",
+    "guardrails": {
+      "sempre": [
+        "gradiente escuro restrito a faixa inferior da foto, nunca cobrindo a imagem inteira",
+        "mistura de duas familias tipograficas na mesma linha do titulo",
+        "wordmark centralizado na navegacao sobre a foto",
+        "paleta derivada inteiramente da fotografia, sem cor de marca sobreposta"
+      ],
+      "nunca": [
+        "nunca overlay solido ou uniforme cobrindo toda a foto",
+        "nunca cta em botao solido colorido acima da dobra",
+        "nunca mais de duas familias tipograficas no titulo",
+        "nunca cor de marca artificial aplicada sobre a fotografia"
+      ]
+    },
+    "prompt_imagem": "A wide architectural photograph of a residential house facade under a clear blue sky, natural daylight, cedar shingle siding and white trim, a subtle dark gradient only in the bottom third of the frame for text legibility, no uniform overlay, documentary real-estate photography style, generous empty sky at the top, 16:9 aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["institucional", "imobiliaria", "editorial", "fotografico"],
+    "grupo_captura": "dreamkey-imobiliaria"
+  },
+  {
+    "id": "listagem-premios-ranking-numerado-thumbnail",
+    "titulo": "Listagem de premios com ranking numerado e thumbnail",
+    "arquivo": "refs/listagem-premios-ranking-numerado-thumbnail.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "card-grid",
+    "tipo_produto": "institucional",
+    "familia_estetica": "editorial imobiliario",
+    "vocabulario": [
+      "numero de ranking em duas casas ao lado do ano, sem icone de medalha ou trofeu",
+      "thumbnail retangular a esquerda de cada item, sem moldura",
+      "titulo do premio e subtitulo do projeto em colunas separadas na mesma linha",
+      "texto descritivo alinhado a direita, mais claro que o titulo",
+      "botao de contorno fino, nunca solido, por item",
+      "linha divisoria fina entre itens, sem card fechado ou sombra",
+      "titulo de secao em serifa italica, destoando do corpo em grotesca"
+    ],
+    "paleta": [
+      { "hex": "#FFFFFF", "nome": "branco", "papel": "fundo" },
+      { "hex": "#E2E2E2", "nome": "cinza clarissimo", "papel": "superficie" },
+      { "hex": "#666666", "nome": "cinza escuro", "papel": "texto" },
+      { "hex": "#999999", "nome": "cinza medio", "papel": "texto-secundario" },
+      { "hex": "#2891E9", "nome": "azul vivo da fotografia", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "serifa italica leve, so no titulo de secao",
+      "corpo": "grotesca neutra regular para titulo do premio, subtitulo e descricao",
+      "observacao": "nenhum peso tipografico chega perto do preto puro, mesmo no titulo do premio; hierarquia vem do tamanho e do espacamento, nao do contraste de cor",
+      "confianca": "media"
+    },
+    "layout": "Lista vertical de itens em linha unica cada, com numero e ano a esquerda, thumbnail, titulo e subtitulo ao centro, descricao a direita, separados por linha fina",
+    "assinatura": "o numero de ranking em duas casas ao lado do ano substituindo qualquer icone de premio ou trofeu",
+    "por_que_funciona": [
+      "O numero de ranking em vez de icone de trofeu mantem o tom editorial e evita clichê visual de premiacao",
+      "A linha divisoria fina sem sombra ou card fechado deixa a lista respirar como uma tabela editorial, nao como uma grade de produto",
+      "O botao de contorno fino por item convida ao clique sem competir visualmente com o titulo do premio",
+      "Colunas separadas para titulo, subtitulo e descricao permitem escanear apenas a coluna relevante sem ler o bloco inteiro"
+    ],
+    "quando_usar": "Secao de credenciais ou reconhecimento em site institucional que quer parecer editorial, nao promocional.",
+    "quando_evitar": "Contexto onde premios precisam ser reconhecidos rapidamente por leigos — a ausencia de icone reduz o escaneamento visual.",
+    "guardrails": {
+      "sempre": [
+        "numero de ranking em duas casas ao lado do ano, nunca icone de trofeu ou medalha",
+        "linha divisoria fina entre itens, nunca card fechado com sombra",
+        "botao de contorno fino, nunca preenchido, por item",
+        "titulo de secao em serifa italica destoando do corpo"
+      ],
+      "nunca": [
+        "nunca icone decorativo de premio ou estrela",
+        "nunca card com fundo proprio ou sombra por item",
+        "nunca botao solido colorido por item",
+        "nunca texto principal em preto puro"
+      ]
+    },
+    "prompt_imagem": "A minimal editorial list layout on a white background, thin horizontal divider lines separating rows, each row with generous whitespace, no closed cards, no shadows, no icons, subtle light gray accents only, calm and understated composition, 16:9 aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["institucional", "imobiliaria", "premios", "listagem"],
+    "grupo_captura": "dreamkey-imobiliaria"
+  },
+  {
+    "id": "dashboard-lms-gamificado-daily-quest-gemas",
+    "titulo": "Dashboard de LMS gamificado com daily quest e recompensas em gemas",
+    "arquivo": "refs/dashboard-lms-gamificado-daily-quest-gemas.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "dashboard",
+    "tipo_produto": "saas",
+    "familia_estetica": "saas ludico",
+    "vocabulario": [
+      "ilustracao vetorial de personagem dentro do card de destaque do hero",
+      "cartao de daily quest com barra de progresso e botao de resgatar recompensa",
+      "icone de gema colorida ao lado de cada recompensa de pontos",
+      "anel de progresso circular isolado ao lado dos cards de metrica retangulares",
+      "avatares de amigos com contagem de pontos na barra lateral",
+      "chrome de janela de navegador desktop envolvendo toda a interface",
+      "cores pastel de fundo em cada card de metrica, diferentes uma da outra"
+    ],
+    "paleta": [
+      { "hex": "#FFFFFF", "nome": "branco", "papel": "fundo" },
+      { "hex": "#FBF4FF", "nome": "lavanda claro", "papel": "superficie" },
+      { "hex": "#1D1710", "nome": "quase preto", "papel": "texto" },
+      { "hex": "#8B729C", "nome": "cinza arroxeado", "papel": "texto-secundario" },
+      { "hex": "#B23BFE", "nome": "roxo vivo", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca bold para titulos de card e headline do hero",
+      "corpo": "grotesca neutra regular para labels e metadado",
+      "observacao": "numeros de metrica em peso alto contra label leve acima; texto de recompensa em tamanho pequeno ao lado do icone de gema",
+      "confianca": "baixa"
+    },
+    "layout": "Sidebar fixa a esquerda, hero card com ilustracao ocupando a largura central, cards de metrica em fileira abaixo, colunas de eventos e daily quest na lateral direita",
+    "assinatura": "o card de daily quest com icone de gema colorida e botao 'claim reward' pill, transformando progresso de curso em mecanica de jogo",
+    "por_que_funciona": [
+      "A ilustracao vetorial no hero card, em vez de foto, mantem o tom ludico coerente com o publico de curso online sem parecer infantil demais",
+      "O icone de gema ao lado da recompensa comunica valor de forma instantanea, sem precisar explicar o sistema de pontos",
+      "Cores pastel diferentes por card de metrica ajudam a diferenciar rapidamente tipos de dado (conclusao, pontos, progresso) sem depender de label",
+      "O anel de progresso circular isolado quebra a repeticao dos retangulos, dando ao numero de progresso destaque proprio"
+    ],
+    "quando_usar": "Plataforma de curso ou habito com mecanica de gamificacao explicita, onde recompensa e progresso sao o gancho de retencao.",
+    "quando_evitar": "Ferramenta de produtividade B2B serio, onde gemas e cores pastel competem com a percepcao de seriedade do produto.",
+    "guardrails": {
+      "sempre": [
+        "icone de gema ou moeda colorida ao lado de toda recompensa numerica",
+        "ilustracao vetorial no card de hero, nunca foto",
+        "cada card de metrica com sua propria cor pastel de fundo",
+        "botao de recompensa em formato pill, isolado do texto de progresso"
+      ],
+      "nunca": [
+        "nunca todos os cards de metrica com o mesmo fundo",
+        "nunca foto realista substituindo a ilustracao do hero",
+        "nunca recompensa numerica sem icone ao lado",
+        "nunca anel de progresso com o mesmo tratamento visual dos cards retangulares"
+      ]
+    },
+    "prompt_imagem": "A flat vector illustration of a person studying at a desk with a laptop, floating books and plant icons around them, soft pastel gradient background in lilac and orange tones, rounded friendly shapes, no gradients on the character itself, clean flat design style, empty framing around the character for UI overlay, 4:3 aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["saas", "dashboard", "gamificacao", "lms"]
+  },
+  {
+    "id": "dashboard-kpi-coluna-solida-contraste",
+    "titulo": "Dashboard com coluna de KPIs em bloco de cor solida contrastando com o fundo claro",
+    "arquivo": "refs/dashboard-kpi-coluna-solida-contraste.webp",
+    "capturado_em": "2026-07-27",
+    "fonte": { "url": null, "autor": null, "produto": null },
+    "categoria": "dashboard",
+    "tipo_produto": "saas",
+    "familia_estetica": "saas funcional",
+    "vocabulario": [
+      "coluna vertical de widgets em bloco de cor solida navy, isolada do resto claro do dashboard",
+      "graficos dentro do bloco navy em branco e amarelo pastel, sem grade de fundo",
+      "cards de metrica pareados em grade 2x2, sem borda, so espacamento",
+      "mini grafico de linha (sparkline) colorido por card ao lado do numero",
+      "calendario semanal horizontal com dia atual destacado em circulo solido",
+      "card de destaque final em azul claro com ilustracao e cta pill amarelo",
+      "icones de menu em traco fino, com item ativo em fundo azul claro pastilha"
+    ],
+    "paleta": [
+      { "hex": "#F2F8FF", "nome": "branco azulado", "papel": "fundo" },
+      { "hex": "#395D95", "nome": "azul marinho solido", "papel": "superficie" },
+      { "hex": "#87AFD0", "nome": "quase branco azulado", "papel": "texto" },
+      { "hex": "#6792B2", "nome": "azul acinzentado", "papel": "texto-secundario" },
+      { "hex": "#F9E0AC", "nome": "amarelo pastel", "papel": "acento" }
+    ],
+    "tipografia": {
+      "display": "grotesca bold para os numeros de metrica",
+      "corpo": "grotesca neutra regular para labels e nomes",
+      "observacao": "numeros de metrica bem maiores que o label acima, tanto no bloco navy quanto nos cards claros, mantendo a mesma hierarquia nos dois contextos",
+      "confianca": "baixa"
+    },
+    "layout": "Sidebar fixa a esquerda, coluna navy vertical de widgets logo em seguida, cards de metrica e listas em fundo claro ocupando o restante da largura",
+    "assinatura": "a coluna inteira de widgets em bloco de cor navy solida, funcionando como um segundo eixo de navegacao visual dentro do proprio dashboard claro",
+    "por_que_funciona": [
+      "O bloco navy solido isola os KPIs de maior prioridade do resto do dashboard sem precisar de borda ou sombra, so contraste de cor",
+      "Manter graficos e numeros em branco/amarelo pastel dentro do bloco escuro preserva legibilidade sem introduzir uma terceira cor de fundo",
+      "O par de cards 2x2 sem borda usa só espacamento para separar metricas, reduzindo ruido visual repetido de cards fechados",
+      "O card de destaque final em azul claro com ilustracao fecha a coluna direita com um cta unico, evitando que a lista de professores termine sem acao"
+    ],
+    "quando_usar": "Dashboard admin com muitas metricas simultaneas, onde uma coluna precisa se destacar como resumo executivo do resto.",
+    "quando_evitar": "Dashboard denso de dados financeiros onde o bloco de cor solida reduz o espaco util para tabelas e graficos maiores.",
+    "guardrails": {
+      "sempre": [
+        "coluna de KPIs em bloco de cor solida unica, sem gradiente",
+        "graficos dentro do bloco escuro apenas em branco e uma cor de destaque",
+        "cards de metrica no fundo claro sem borda, separados por espacamento",
+        "dia atual do calendario semanal destacado em circulo solido"
+      ],
+      "nunca": [
+        "nunca gradiente no bloco de cor solida da coluna de KPIs",
+        "nunca borda visivel nos cards de metrica do fundo claro",
+        "nunca mais de duas cores dentro dos graficos do bloco escuro",
+        "nunca sidebar e bloco de KPIs com a mesma cor de fundo"
+      ]
+    },
+    "prompt_imagem": "A flat solid navy blue rectangular panel background, empty and uncluttered, matte finish with no gradient or texture, soft ambient lighting, generous negative space for stacked KPI widgets and small line charts in white and pastel yellow, 9:16 aspect ratio, no text, no logo",
+    "briefing_override": null,
+    "tags": ["saas", "dashboard", "kpi", "admin"]
+  }
+]

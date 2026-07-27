@@ -1,0 +1,193 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Entrada do Acervo",
+  "description": "Uma referência visual indexada. O arquivo data/acervo.json e um array destes objetos.",
+  "type": "object",
+  "required": ["id", "titulo", "arquivo", "categoria", "familia_estetica", "vocabulario", "paleta", "por_que_funciona", "guardrails", "prompt_imagem"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Slug kebab-case unico. Derivado do titulo."
+    },
+    "titulo": {
+      "type": "string",
+      "description": "Nome curto e descritivo. Diga o que e, nao adjetive. Ex.: 'Hero de agencia com tipografia condensada'."
+    },
+    "arquivo": {
+      "type": "string",
+      "description": "Caminho relativo a public/. Ex.: 'refs/hero-agencia-condensada.png'."
+    },
+    "capturado_em": {
+      "type": "string",
+      "format": "date",
+      "description": "Data da captura, YYYY-MM-DD."
+    },
+    "fonte": {
+      "type": "object",
+      "description": "De onde veio. Todos os campos opcionais — screenshot de origem desconhecida e legitimo.",
+      "properties": {
+        "url": { "type": ["string", "null"] },
+        "autor": { "type": ["string", "null"] },
+        "produto": { "type": ["string", "null"] }
+      }
+    },
+    "categoria": {
+      "type": "string",
+      "enum": ["hero", "paleta", "tipografia", "navegacao", "card-grid", "formulario", "dashboard", "landing-completa", "motion", "ilustracao"],
+      "description": "Eixo primario de navegacao: padrao visual/componente. Uma so por entrada — se a referencia cobre duas coisas, escolha a dominante e use tags para a secundaria."
+    },
+    "tipo_produto": {
+      "type": "string",
+      "enum": ["landing page", "admin dashboard", "saas", "e-commerce", "portfolio", "blog", "documentacao", "app mobile", "institucional", "editorial"],
+      "description": "Eixo secundario de navegacao: tipo de produto/contexto de uso, independente do padrao visual em categoria. Ex.: um 'card-grid' pode servir tanto um 'admin dashboard' quanto um 'e-commerce'. Opcional — nem toda referencia tem um produto-alvo obvio."
+    },
+    "familia_estetica": {
+      "type": "string",
+      "description": "Guarda-chuva em 1 a 3 palavras. Ex.: 'editorial impresso', 'swiss funcional', 'neo-retro terminal'."
+    },
+    "vocabulario": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 8,
+      "items": { "type": "string" },
+      "description": "Termos concretos e verificaveis que descrevem o tratamento visual. Nao use adjetivos de humor (moderno, limpo, elegante) — eles nao dirigem nada."
+    },
+    "paleta": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["hex", "papel"],
+        "properties": {
+          "hex": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+          "nome": { "type": "string", "description": "Nome descritivo. Ex.: 'grafite frio', 'terracota queimada'." },
+          "papel": { "type": "string", "enum": ["fundo", "superficie", "texto", "texto-secundario", "acento", "borda"] }
+        }
+      },
+      "description": "Hex amostrados da propria imagem. Exatamente um item deve ter papel 'acento' — e ele que colore o painel de detalhe."
+    },
+    "tipografia": {
+      "type": "object",
+      "description": "Identificacao de fonte a partir de screenshot e incerta. Prefira descrever a classe a chutar o nome.",
+      "properties": {
+        "display": { "type": "string", "description": "Ex.: 'grotesca condensada, provavelmente da familia Druk ou similar'." },
+        "corpo": { "type": "string" },
+        "observacao": { "type": "string", "description": "Escala, pesos, tracking, caixa. Ex.: 'salto grande entre display 72px e corpo 15px; caixa alta com tracking aberto nos rotulos'." },
+        "confianca": { "type": "string", "enum": ["alta", "media", "baixa"], "description": "Baixa e uma resposta valida e util." }
+      }
+    },
+    "layout": {
+      "type": "string",
+      "description": "O conceito estrutural em uma frase. Ex.: 'duas colunas assimetricas 2:1 com a imagem sangrando na borda direita'."
+    },
+    "assinatura": {
+      "type": "string",
+      "description": "O unico elemento pelo qual essa referencia e lembrada. Se voce nao consegue nomear um, a referencia provavelmente e generica — considere nao indexar."
+    },
+    "por_que_funciona": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "type": "string" },
+      "description": "Bullets em vocabulario tecnico explicando o mecanismo, nao o gosto. 'A hierarquia vem do peso e nao da cor, o que mantem a leitura estavel em telas ruins' — nao 'ficou bonito'."
+    },
+    "quando_usar": {
+      "type": "string",
+      "description": "Uma frase. Que tipo de projeto e publico esse tratamento serve."
+    },
+    "quando_evitar": {
+      "type": "string",
+      "description": "Uma frase. Onde esse tratamento quebra."
+    },
+    "guardrails": {
+      "type": "object",
+      "required": ["sempre", "nunca"],
+      "properties": {
+        "sempre": { "type": "array", "items": { "type": "string" }, "description": "Constantes inegociaveis para reproduzir a sensacao." },
+        "nunca": { "type": "array", "items": { "type": "string" }, "description": "O que destroi a sensacao. Seja especifico — 'nunca sombra difusa', nao 'nunca exagerar'." }
+      }
+    },
+    "prompt_imagem": {
+      "type": "string",
+      "description": "Prompt autocontido para gerar um visual novo nessa estetica (background, hero, textura). Em ingles, descritivo, sem nome de artista vivo e sem marca. Deve funcionar colado sem edicao."
+    },
+    "briefing_override": {
+      "type": ["string", "null"],
+      "description": "Opcional. Quando presente, o botao Copiar briefing usa esta string em vez de montar a partir dos campos estruturados."
+    },
+    "grupo_captura": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Opcional. Presente quando esta entrada e um componente recortado de uma captura maior que gerou multiplas entradas (ex.: hero e card-grid vindos da mesma landing page). Todas as entradas nascidas da mesma imagem-fonte compartilham o mesmo valor, tipicamente o slug da captura original. Ausente quando a entrada e uma captura unica e completa."
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Eixo secundario livre. Ex.: 'dark', 'saas', 'mobile', 'b2b', 'editorial'."
+    }
+  },
+  "examples": [
+    {
+      "id": "hero-agencia-condensada",
+      "titulo": "Hero de agencia com tipografia condensada sobre render",
+      "arquivo": "refs/hero-agencia-condensada.png",
+      "capturado_em": "2026-07-20",
+      "fonte": { "url": null, "autor": null, "produto": null },
+      "categoria": "hero",
+      "tipo_produto": "institucional",
+      "familia_estetica": "editorial sobre render",
+      "vocabulario": [
+        "display condensada em caixa alta",
+        "render 3D de paisagem como fundo",
+        "texto sangrando na borda inferior",
+        "sem botao de CTA visivel acima da dobra",
+        "grid de 12 colunas com rotulos nas margens",
+        "monospace para metadado",
+        "contraste alto entre texto e fundo escuro"
+      ],
+      "paleta": [
+        { "hex": "#0B0E11", "nome": "quase preto azulado", "papel": "fundo" },
+        { "hex": "#1A2026", "nome": "grafite", "papel": "superficie" },
+        { "hex": "#F0EFEA", "nome": "off-white", "papel": "texto" },
+        { "hex": "#7C8794", "nome": "cinza frio", "papel": "texto-secundario" },
+        { "hex": "#C6552E", "nome": "terracota queimada", "papel": "acento" }
+      ],
+      "tipografia": {
+        "display": "grotesca condensada pesada, familia tipo Druk ou Aktiv Grotesk Condensed",
+        "corpo": "grotesca neutra de largura normal",
+        "observacao": "salto extremo de escala: display em ~120px contra corpo em 14px. Rotulos em caixa alta com tracking de ~0.12em.",
+        "confianca": "media"
+      },
+      "layout": "Texto ancorado no canto inferior esquerdo sobre imagem full-bleed, com rotulos de metadado alinhados a direita na mesma linha de base.",
+      "assinatura": "O titulo cortado pela borda inferior da tela, forcando a rolagem sem usar seta ou instrucao.",
+      "por_que_funciona": [
+        "O corte do titulo na borda cria affordance de rolagem sem elemento decorativo dedicado",
+        "A ausencia de CTA acima da dobra sinaliza que o produto nao precisa se vender de imediato — funciona como prova social implicita",
+        "O salto de escala entre display e corpo faz a hierarquia sem depender de cor, entao sobrevive em monitores mal calibrados",
+        "O acento aparece uma unica vez, o que o torna legivel como acao e nao como decoracao"
+      ],
+      "quando_usar": "Portfolio ou site institucional onde a credibilidade vem antes da conversao.",
+      "quando_evitar": "Landing de produto com meta de conversao direta — a ausencia de CTA acima da dobra derruba a taxa.",
+      "guardrails": {
+        "sempre": [
+          "uma unica cor de acento, usada no maximo duas vezes por tela",
+          "display condensada em caixa alta apenas no titulo principal",
+          "metadado em monospace",
+          "contraste minimo AA sobre a imagem de fundo, com overlay se necessario"
+        ],
+        "nunca": [
+          "sombra difusa em texto sobre imagem — use overlay solido",
+          "gradiente sobre a foto",
+          "botao de CTA acima da dobra",
+          "mais de dois pesos tipograficos por tela"
+        ]
+      },
+      "prompt_imagem": "A wide cinematic 3D-rendered landscape at dusk, volumetric haze, low horizon line, deep blue-black sky with a single warm terracotta light source near the horizon, matte surfaces with no specular highlights, subtle film grain, empty composition with the lower third intentionally uncluttered for text overlay, 21:9 aspect ratio",
+      "briefing_override": null,
+      "tags": ["dark", "portfolio", "agencia", "3d"]
+    }
+  ]
+}
