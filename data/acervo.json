@@ -1313,5 +1313,193 @@
       "kpi",
       "acessivel"
     ]
+  },
+  {
+    "id": "hero-avisos-presos-tachinha-cards-do-produto",
+    "titulo": "Hero com os cards reais do produto presos por tachinha, como papel no mural",
+    "arquivo": "refs/hero-avisos-presos-tachinha-cards-do-produto.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/45",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (landing nova)"
+    },
+    "categoria": "hero",
+    "tipo_produto": "landing page",
+    "familia_estetica": "mural de avisos",
+    "vocabulario": [
+      "título em display condensado de cinco palavras ocupando metade da largura",
+      "componentes reais da interface usados como ilustração, sem mockup de dispositivo",
+      "cards com leve inclinação alternada entre -2,5° e +2°",
+      "tachinha circular com brilho no topo de cada card",
+      "um card em borda tracejada mostrando o estado concluído",
+      "fundo com grade de pontos parada fazendo as vezes de mural",
+      "entrada única dos cards em sequência ao carregar, de cima para a posição final"
+    ],
+    "paleta": [
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#B73133",
+        "nome": "vermelho tijolo",
+        "papel": "borda"
+      },
+      {
+        "hex": "#F39735",
+        "nome": "laranja",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Título em ~86px condensado com entrelinha 0,95; corpo 18px; títulos dos cards em ~23px condensado."
+    },
+    "layout": "Duas colunas 6:5: texto, CTAs e nota à esquerda; à direita uma grade de 2 colunas com um card largo em cima e dois embaixo, desalinhados.",
+    "assinatura": "Os cards do próprio produto pregados com tachinha e inclinados, transformando a interface na ilustração do hero.",
+    "por_que_funciona": [
+      "Mostrar o componente real explica o produto mais rápido que uma ilustração e não envelhece quando a UI muda, porque é a mesma",
+      "A inclinação e a tachinha trazem o objeto físico (mural do hall) sem textura nem foto, então o peso da página continua leve",
+      "Os três cards já demonstram os estados principais (aberto, anônimo, resolvido) antes de qualquer texto",
+      "Uma única animação de entrada concentra o movimento no momento de chegada e deixa o resto da página quieto"
+    ],
+    "quando_usar": "Landing de produto cuja unidade de conteúdo é um card (aviso, tarefa, ticket, anúncio) e tem um equivalente físico conhecido.",
+    "quando_evitar": "Produtos cuja tela principal é densa (tabelas, gráficos), em que recortar componentes inclinados vira ruído.",
+    "guardrails": {
+      "sempre": [
+        "cards renderizados com o mesmo componente da aplicação",
+        "inclinação de no máximo 3° e alternando o sentido",
+        "animação de entrada desligada com prefers-reduced-motion",
+        "título continua legível sem os cards no celular, que descem para baixo do texto"
+      ],
+      "nunca": [
+        "mockup de notebook ou celular em volta dos cards",
+        "sombra difusa grande que faça os cards flutuarem longe do mural",
+        "animação contínua ou em loop nos cards",
+        "mais de quatro cards no hero"
+      ]
+    },
+    "prompt_imagem": "Three paper-like notice cards pinned to a pale cool-toned board with a faint static dot grid, each held by a small glossy round pushpin at the top center, slightly tilted in alternating directions, one card with a dashed outline, soft short contact shadows, flat even daylight, generous empty space on the left half for a large condensed headline, 16:9 aspect ratio",
+    "briefing_override": null,
+    "grupo_captura": "landing-comunidade-alerta-quadro-de-avisos",
+    "tags": [
+      "light",
+      "landing",
+      "hero",
+      "produto-como-ilustracao",
+      "comunidade"
+    ]
+  },
+  {
+    "id": "landing-chat-que-apaga-o-aviso-vs-card-fixo",
+    "titulo": "Seção de problema: conversa que empurra o aviso para fora ao lado do card que fica",
+    "arquivo": "refs/landing-chat-que-apaga-o-aviso-vs-card-fixo.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/45",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (landing nova)"
+    },
+    "categoria": "landing-completa",
+    "tipo_produto": "landing page",
+    "familia_estetica": "mural de avisos",
+    "vocabulario": [
+      "réplica neutra de conversa em grupo, sem marca de mensageiro",
+      "máscara de opacidade no topo da conversa apagando a primeira mensagem",
+      "card fixo preso por tachinha ao lado da conversa",
+      "legenda curta embaixo de cada lado explicando o que aconteceu",
+      "título de problema em display condensado com número concreto",
+      "faixa em superfície clara separada do fundo por bordas de 2px em cima e embaixo"
+    ],
+    "paleta": [
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#4A4A4A",
+        "nome": "cinza grafite",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#D9D9D9",
+        "nome": "cinza claro",
+        "papel": "borda"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Título ~58px condensado; bolhas de conversa em 14px com nome do remetente em 12px negrito; legendas 14px."
+    },
+    "layout": "Duas colunas: texto à esquerda; à direita a conversa (altura fixa, topo apagado) e o card, lado a lado e alinhados pela base.",
+    "assinatura": "A primeira mensagem — o aviso — desaparecendo no topo da conversa enquanto bom-dias tomam a tela, ao lado do mesmo aviso intacto num card.",
+    "por_que_funciona": [
+      "O problema é mostrado com a própria mecânica (rolagem) em vez de descrito, então dispensa estatística",
+      "Comparar o mesmo conteúdo nos dois formatos isola a variável: só muda o meio",
+      "A conversa é genérica e sem marca, o que evita parecer crítica a um aplicativo e não envelhece com redesenhos dele",
+      "Legenda curta em cada lado fecha o argumento para quem só escaneia as imagens"
+    ],
+    "quando_usar": "Seção de problema de produtos que substituem um hábito ruim num canal existente (grupo, e-mail, planilha).",
+    "quando_evitar": "Quando o canal antigo não tem forma visual reconhecível, a réplica vira só mais um bloco de texto.",
+    "guardrails": {
+      "sempre": [
+        "mesmo conteúdo nos dois lados",
+        "conversa sem logotipo, cores ou ícones de um mensageiro real",
+        "bloco da conversa marcado como decorativo para leitor de tela, com o argumento no texto e nas legendas",
+        "máscara só no topo, o resto da conversa legível"
+      ],
+      "nunca": [
+        "animar a conversa rolando sozinha",
+        "emoji ou figurinha como piada visual",
+        "print real de conversa com nomes de pessoas"
+      ]
+    },
+    "prompt_imagem": "A side-by-side composition on a light surface: on the left a tall rounded panel of stacked chat bubbles fading out toward the top, on the right a single pinned paper notice card held by a glossy round pushpin, both resting on the same baseline, flat even lighting, no device frame, no logos, 4:3 aspect ratio",
+    "briefing_override": null,
+    "grupo_captura": "landing-comunidade-alerta-quadro-de-avisos",
+    "tags": [
+      "light",
+      "landing",
+      "problema",
+      "comparacao",
+      "comunidade"
+    ]
   }
 ]
