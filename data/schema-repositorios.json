@@ -1,0 +1,128 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Repositorio de referencia",
+  "description": "Um repositorio do GitHub guardado como referencia. O arquivo data/repositorios.json e um array destes objetos.",
+  "type": "object",
+  "required": ["id", "repo", "url", "descricao", "categoria", "o_que_aproveitar", "stack", "uso", "status", "verificado_em"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Slug kebab-case unico: dono-repositorio. Ex.: 'shadcn-ui-ui'."
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+      "description": "dono/repositorio exatamente como aparece no GitHub. Chave de deduplicacao (comparar em minusculas)."
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+      "description": "URL canonica do repositorio, sem barra final, sem /tree/... e sem parametros."
+    },
+    "descricao": {
+      "type": "string",
+      "description": "Uma frase em pt-BR dizendo o que o repositorio e, em palavras suas. Nao copie o texto do README."
+    },
+    "categoria": {
+      "type": "string",
+      "enum": ["design-system", "ui-kit", "template", "app-completo", "componente", "animacao", "tooling", "arquitetura"],
+      "description": "Eixo primario. Uma so por entrada."
+    },
+    "o_que_aproveitar": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": { "type": "string" },
+      "description": "O que vale levar daqui, concreto e verificavel: uma decisao, uma tecnica, uma estrutura. 'Tokens de cor em CSS variables, trocaveis por tema' serve; 'codigo bonito' nao."
+    },
+    "onde_olhar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["caminho"],
+        "additionalProperties": false,
+        "properties": {
+          "caminho": { "type": "string", "description": "Caminho que existe no repositorio, conferido na arvore de arquivos." },
+          "nota": { "type": "string", "description": "Uma linha sobre o que ver ali." }
+        }
+      },
+      "description": "Arquivos ou pastas que mostram o que foi anotado em o_que_aproveitar. Inclua so caminhos que voce abriu ou viu na arvore."
+    },
+    "stack": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Tecnologias lidas de package.json, composer.json, README ou arvore de arquivos. Nao deduza."
+    },
+    "licenca": {
+      "type": ["string", "null"],
+      "description": "Identificador SPDX informado pelo GitHub (ex.: 'MIT'). null quando nao ha licenca ou nao foi possivel ver."
+    },
+    "uso": {
+      "type": "string",
+      "enum": ["referencia-visual", "aprender", "copiar-codigo", "dependencia"],
+      "description": "Como pretendo usar. 'copiar-codigo' e 'dependencia' exigem licenca conhecida; sem ela, use 'aprender' ou 'referencia-visual'."
+    },
+    "projetos_alvo": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Projetos meus que isso informa. Ex.: 'nutriflow', 'acao-entre-amigos'. So o que o usuario disse."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["salvo", "em-uso", "descartado"],
+      "description": "'salvo' ao entrar. Muda so por pedido explicito do usuario."
+    },
+    "nota_pessoal": {
+      "type": ["string", "null"],
+      "description": "Opcional. O motivo em palavras do proprio usuario, quando ele disse."
+    },
+    "verificado_em": {
+      "type": "string",
+      "format": "date",
+      "description": "Data em que os dados foram conferidos no GitHub, YYYY-MM-DD."
+    },
+    "estrelas": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Estrelas na data de verificado_em. null se nao foi possivel ler. Numero lido, nunca estimado."
+    },
+    "ultimo_commit": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "Data do commit mais recente na branch padrao, YYYY-MM-DD. null se nao foi possivel ler. Serve para saber se o repositorio esta parado."
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Eixo secundario livre. Ex.: 'vue', 'tailwind', 'dark', 'dashboard'."
+    }
+  },
+  "examples": [
+    {
+      "id": "dono-exemplo-dashboard",
+      "repo": "dono/exemplo-dashboard",
+      "url": "https://github.com/dono/exemplo-dashboard",
+      "descricao": "Template de dashboard administrativo em Vue com tema claro e escuro.",
+      "categoria": "template",
+      "o_que_aproveitar": [
+        "Tokens de cor e raio em CSS variables, trocados por classe no elemento raiz",
+        "Layout de sidebar recolhivel que vira barra inferior no celular"
+      ],
+      "onde_olhar": [
+        { "caminho": "src/styles/tokens.css", "nota": "definicao dos tokens dos dois temas" }
+      ],
+      "stack": ["Vue 3", "TypeScript", "Tailwind"],
+      "licenca": "MIT",
+      "uso": "referencia-visual",
+      "projetos_alvo": ["nutriflow"],
+      "status": "salvo",
+      "nota_pessoal": null,
+      "verificado_em": "2026-12-02",
+      "estrelas": 1200,
+      "ultimo_commit": "2026-11-20",
+      "tags": ["dashboard", "dark", "vue"]
+    }
+  ]
+}

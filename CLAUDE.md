@@ -16,12 +16,16 @@ data/schema.json          contrato dos dados
 public/refs/              imagens normalizadas, versionadas no git
 inbox/                    screenshots brutos aguardando ingestão — gitignored
 scripts/normalizar.mjs    converte imagem bruta em WebP 1600px
+scripts/validar-repos.mjs valida data/repositorios.json contra o schema
+data/repositorios.json    repositórios de referência (array, append-only)
+data/schema-repositorios.json contrato desses dados
 src/
   App.tsx
   components/
   lib/briefing.ts         monta o texto do briefing a partir de uma entrada
   lib/types.ts            tipos derivados do schema
 .claude/commands/analisar.md
+.claude/commands/salvar-repo.md
 ```
 
 `.gitignore` precisa conter `inbox/` e `node_modules/`. Todo o resto — dados, imagens normalizadas, prompts e comandos — é versionado. O repositório é o acervo inteiro.
@@ -31,6 +35,7 @@ src/
 - `npm run dev` — sobe o app
 - `npm run build` — build estático
 - `npm run typecheck` — `tsc --noEmit`
+- `npm run validar:repos` — valida `data/repositorios.json`
 
 ## Regras de dados
 
@@ -69,6 +74,18 @@ Se `public/refs/` passar de 150MB, gere thumbnails de 480px em `public/thumbs/` 
 `buildBriefing(entry)` monta 4 linhas a partir dos campos estruturados. Não armazene o texto montado no JSON — a fonte de verdade são os campos. A linha de Intenção sai como placeholder porque depende do projeto de destino, não da referência; renderize esse placeholder em destaque visual para o usuário não colar um brief pela metade.
 
 Se `briefing_override` estiver presente e não-nulo, use-o no lugar do texto montado.
+
+## Repositórios de referência
+
+Além das imagens, o acervo guarda repositórios do GitHub que valem ser relidos. Dados em `data/repositorios.json`, contrato em `data/schema-repositorios.json`, ingestão pelo comando `/salvar-repo`.
+
+- Mesmas regras de `acervo.json`: append-only, sem reordenar, sem remover entrada sem pedido explícito, `id` único (sufixo `-2` se colidir).
+- Dedupe por `repo` (`dono/repo`, sem diferenciar maiúsculas). Repositório já salvo não vira entrada nova.
+- Todo dado vem de leitura do GitHub no dia: licença, estrelas e último commit são lidos, nunca estimados. O que não puder ser lido fica `null` ou vira lacuna declarada.
+- `uso` igual a `copiar-codigo` ou `dependencia` exige licença conhecida.
+- Não clone repositório de terceiros para catalogar e não guarde código, trecho de README ou imagem dele aqui. Só a referência e a análise.
+- `nota_pessoal` e `projetos_alvo` são só do que o usuário disse.
+- Antes de reportar, rode `npm run validar:repos`.
 
 ## Ao adicionar código
 
