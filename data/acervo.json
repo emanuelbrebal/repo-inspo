@@ -654,5 +654,286 @@
     "prompt_imagem": "A flat solid navy blue rectangular panel background, empty and uncluttered, matte finish with no gradient or texture, soft ambient lighting, generous negative space for stacked KPI widgets and small line charts in white and pastel yellow, 9:16 aspect ratio, no text, no logo",
     "briefing_override": null,
     "tags": ["saas", "dashboard", "kpi", "admin"]
+  },
+  {
+    "id": "card-grid-bilhete-picotado-canhoto-numerado",
+    "titulo": "Grade de cards em formato de bilhete com picote e canhoto numerado",
+    "arquivo": "refs/card-grid-bilhete-picotado-canhoto-numerado.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/acao-entre-amigos-laravel",
+      "autor": "Emanuel Brebal",
+      "produto": "Cravei! (antigo Ação entre Amigos, branch feat/identidade-visual)"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "bilhete neo-brutalista",
+    "vocabulario": [
+      "card com borda sólida de 2px na cor de texto, sem sombra difusa",
+      "picote em meia-lua recortado por máscara radial nas duas laterais",
+      "canhoto separado por linha tracejada, repetindo o número do bilhete em display condensado",
+      "foto do produto emoldurada por borda própria dentro do card",
+      "selo de preço em pílula de acento preenchido sobre a foto",
+      "barra de progresso com borda e texto explícito de disponibilidade; esgotado em listras diagonais",
+      "faixa escura no topo com título em caixa clara que transborda para o fundo claro"
+    ],
+    "paleta": [
+      {
+        "hex": "#111315",
+        "nome": "grafite quase preto",
+        "papel": "borda"
+      },
+      {
+        "hex": "#F4F4F4",
+        "nome": "papel off-white",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#4A4F55",
+        "nome": "cinza grafite médio",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#C7FF2F",
+        "nome": "lima elétrico",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "observacao": "Números em display condensado com algarismos tabulares; rótulos de metadado em caixa alta pequena com tracking aberto; título de página em ~36px dentro de uma caixa clara com borda e sombra dura.",
+      "confianca": "alta"
+    },
+    "layout": "Grade de 1/2/3 colunas (360/768/1280px) de bilhetes verticais: foto 16:10 no topo, título, data e barra de disponibilidade no corpo, canhoto fixo de ~56px embaixo após o picote.",
+    "assinatura": "O picote em meia-lua com canhoto tracejado repetindo o número, que transforma cada card num bilhete físico de rifa.",
+    "por_que_funciona": [
+      "A metáfora física do bilhete explica o produto sem texto: o usuário entende que está comprando um número antes de ler",
+      "Borda de 2px na cor do texto dá hierarquia por contorno e não por sombra, então o card se destaca em qualquer fundo claro e imprime bem",
+      "O acento aparece só no selo de preço, então o olho vai direto ao dado de decisão de compra",
+      "Disponibilidade tem texto e padrão (listras para esgotado), então não depende só de cor e passa em daltonismo",
+      "O link estendido torna o card inteiro clicável mantendo um único alvo de foco no título"
+    ],
+    "quando_usar": "Catálogos de itens numerados ou de entrada única — rifas, ingressos, cupons, inscrições, sorteios — onde o objeto físico de referência ajuda a entender a compra.",
+    "quando_evitar": "Listagens densas com dezenas de itens por tela ou produtos sem noção de bilhete/entrada: o canhoto vira ruído e consome altura.",
+    "guardrails": {
+      "sempre": [
+        "borda sólida de 2px na cor do texto em card, foto e selos",
+        "picote recortado por máscara, com a borda acompanhando a curva da meia-lua",
+        "número do bilhete repetido no canhoto em display condensado com algarismos tabulares",
+        "acento apenas como preenchimento com texto escuro, nunca como cor de texto sobre fundo claro",
+        "disponibilidade sempre com texto além da barra"
+      ],
+      "nunca": [
+        "sombra difusa ou desfocada nos cards",
+        "gradiente em qualquer superfície",
+        "picote desenhado com círculos sobrepostos da cor do fundo (quebra em fundos não sólidos)",
+        "mais de uma cor de acento na mesma tela",
+        "estado esgotado comunicado só por cor"
+      ]
+    },
+    "prompt_imagem": "Flat top-down composition of several paper raffle tickets scattered on a light off-white surface, each ticket with a thick dark outline, semicircular perforation notches on both sides and a dashed tear line separating a small numbered stub, one ticket filled with a single vibrant accent color while the rest stay white, crisp hard offset shadows with no blur, matte paper texture, no gradient, generous negative space on the right for headline text, 16:9 aspect ratio, no readable text, no logo",
+    "briefing_override": null,
+    "grupo_captura": "acao-entre-amigos-bilhete",
+    "tags": [
+      "bilhete",
+      "neo-brutalista",
+      "e-commerce",
+      "mobile-first",
+      "portfolio",
+      "acessivel",
+      "card"
+    ]
+  },
+  {
+    "id": "formulario-grade-numeros-tiles-sombra-dura",
+    "titulo": "Seletor de números em tiles com sombra dura e barra fixa de compra",
+    "arquivo": "refs/formulario-grade-numeros-tiles-sombra-dura.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/acao-entre-amigos-laravel",
+      "autor": "Emanuel Brebal",
+      "produto": "Cravei! (antigo Ação entre Amigos, branch feat/identidade-visual)"
+    },
+    "categoria": "formulario",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "bilhete neo-brutalista",
+    "vocabulario": [
+      "tiles grossos de 48px com borda de 2px e sombra dura deslocada sem blur",
+      "estado pressionado em que o tile perde a sombra e desce 2px, como botão físico",
+      "quatro estados combinando cor com forma: contorno vazio, preenchido com anel, riscado com ✕, preenchido com ✓",
+      "legenda com amostras idênticas aos tiles logo abaixo da grade",
+      "barra fixa escura no rodapé com contador em display condensado e total",
+      "botão primário em pílula de acento preenchido com ícone",
+      "grade auto-fill que adapta colunas sem rolagem horizontal"
+    ],
+    "paleta": [
+      {
+        "hex": "#F4F4F4",
+        "nome": "papel off-white",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#111315",
+        "nome": "grafite quase preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#1840FF",
+        "nome": "azul elétrico (tile selecionado)",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#C7FF2F",
+        "nome": "lima elétrico",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "observacao": "Números em display condensado com algarismos tabulares; rótulos de metadado em caixa alta pequena com tracking aberto; título de página em ~36px dentro de uma caixa clara com borda e sombra dura.",
+      "confianca": "alta"
+    },
+    "layout": "Grade auto-fill de tiles quadrados ocupando a largura do conteúdo, legenda em linha abaixo e uma barra escura fixa no rodapé com resumo à esquerda e ações à direita.",
+    "assinatura": "O tile que 'afunda' ao toque — a sombra dura some e ele desce 2px — deixando a escolha de números com sensação de jogo.",
+    "por_que_funciona": [
+      "A sombra dura transforma cada número em botão físico; o estado selecionado é lido pela perda da sombra, não só pela cor",
+      "Cada estado tem um sinal redundante (anel, risco, ✕, ✓), então a grade funciona em daltonismo e em monocromia",
+      "A barra fixa mantém total e ação principal sempre no alcance do polegar, sem rolar de volta",
+      "Tiles de 48px com espaçamento de 10px passam com folga o alvo mínimo de toque de 44px",
+      "Contador e total em display condensado dão feedback imediato de cada toque sem modal intermediário"
+    ],
+    "quando_usar": "Seleção múltipla de itens discretos e numerados no celular — assentos, horários, cotas, números de sorteio — onde a escolha deve parecer rápida e lúdica.",
+    "quando_evitar": "Grades com centenas de opções sem filtro ou seleção de valores contínuos: a sombra por tile pesa visualmente e a página vira muro de botões.",
+    "guardrails": {
+      "sempre": [
+        "sombra dura sólida deslocada (2px a 4px) sem blur",
+        "estado pressionado removendo a sombra e deslocando o elemento na mesma distância",
+        "sinal não cromático para cada estado (anel, risco, ícone)",
+        "alvos de toque de pelo menos 44px",
+        "animações desligadas com prefers-reduced-motion"
+      ],
+      "nunca": [
+        "sombra difusa ou elevação estilo material",
+        "estado comunicado só por mudança de cor",
+        "texto na cor de acento sobre fundo claro",
+        "barra de ação que cubra a legenda sem padding inferior compensando"
+      ]
+    },
+    "prompt_imagem": "Close-up isometric view of a grid of chunky square keycap-like tiles on a light off-white surface, each tile white with a thick dark outline and a solid hard offset shadow, a few tiles pressed down flush with no shadow and filled with a saturated primary color, a few tiles dark and crossed out, two tiles filled with a vibrant secondary accent, flat matte materials, no blur, no gradient, crisp studio lighting, 3:2 aspect ratio, no readable text, no logo",
+    "briefing_override": null,
+    "grupo_captura": "acao-entre-amigos-bilhete",
+    "tags": [
+      "bilhete",
+      "neo-brutalista",
+      "e-commerce",
+      "mobile-first",
+      "portfolio",
+      "acessivel",
+      "seletor",
+      "gamificado"
+    ]
+  },
+  {
+    "id": "formulario-confirmacao-bilhete-resumo-fichas",
+    "titulo": "Modal de confirmação de compra em formato de bilhete com fichas e total",
+    "arquivo": "refs/formulario-confirmacao-bilhete-resumo-fichas.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/acao-entre-amigos-laravel",
+      "autor": "Emanuel Brebal",
+      "produto": "Cravei! (antigo Ação entre Amigos, branch feat/identidade-visual)"
+    },
+    "categoria": "formulario",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "bilhete neo-brutalista",
+    "vocabulario": [
+      "diálogo com borda de 2px e sombra dura, que vira gaveta de baixo para cima no celular",
+      "cabeçalho separado por linha tracejada com o número do bilhete à direita",
+      "carimbo de demonstração em pílula de borda tracejada",
+      "itens escolhidos como fichas preenchidas com borda",
+      "resumo de valor em caixa com subtotal e total em display condensado",
+      "par de botões em pílula: secundário contornado e primário preenchido"
+    ],
+    "paleta": [
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#F4F4F4",
+        "nome": "papel off-white",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#111315",
+        "nome": "grafite quase preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#4A4F55",
+        "nome": "cinza grafite médio",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#1840FF",
+        "nome": "azul elétrico",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "observacao": "Números em display condensado com algarismos tabulares; rótulos de metadado em caixa alta pequena com tracking aberto; título de página em ~36px dentro de uma caixa clara com borda e sombra dura.",
+      "confianca": "alta"
+    },
+    "layout": "Coluna única de ~448px: cabeçalho com título e número, faixa tracejada, carimbo, fichas, caixa de total e rodapé de ações separado por borda sólida.",
+    "assinatura": "A confirmação desenhada como um bilhete destacável — tracejado, carimbo e número — fechando a metáfora da compra.",
+    "por_que_funciona": [
+      "Repetir a metáfora do bilhete no último passo dá continuidade e confiança sem texto extra",
+      "As fichas preenchidas repetem o estado 'selecionado' da grade, então o usuário reconhece os itens sem reler",
+      "O carimbo tracejado sinaliza demonstração com destaque, mas não compete com o total",
+      "Total isolado em caixa com display condensado é o maior elemento numérico do diálogo, o dado que decide o clique"
+    ],
+    "quando_usar": "Último passo de compra ou reserva de itens numerados, especialmente em fluxos mobile com poucas etapas.",
+    "quando_evitar": "Checkouts com endereço, frete e pagamento reais: o formato compacto de bilhete não comporta formulários longos.",
+    "guardrails": {
+      "sempre": [
+        "foco preso no diálogo, Escape fecha, foco volta ao elemento de origem",
+        "cor das fichas igual à do estado selecionado na etapa anterior",
+        "total como maior número do diálogo",
+        "aviso de demonstração visível quando nada é cobrado de verdade"
+      ],
+      "nunca": [
+        "fundo do overlay com blur pesado",
+        "botão primário e secundário com o mesmo peso visual",
+        "valor total escrito na cor de acento"
+      ]
+    },
+    "prompt_imagem": "A single paper ticket card centered on a dimmed dark background, thick dark outline with a hard offset shadow, a dashed tear line across the upper third, a small dashed-outline stamp shape, a row of small rounded square chips filled with one saturated accent color, flat matte paper texture, no blur, no gradient, minimal composition, 4:5 aspect ratio, no readable text, no logo",
+    "briefing_override": null,
+    "grupo_captura": "acao-entre-amigos-bilhete",
+    "tags": [
+      "bilhete",
+      "neo-brutalista",
+      "e-commerce",
+      "mobile-first",
+      "portfolio",
+      "acessivel",
+      "modal",
+      "checkout"
+    ]
   }
 ]
