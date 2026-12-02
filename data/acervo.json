@@ -935,5 +935,383 @@
       "modal",
       "checkout"
     ]
+  },
+  {
+    "id": "formulario-login-split-painel-cor-solida",
+    "titulo": "Login em card dividido: painel de cor sólida com manifesto e formulário em superfície clara",
+    "arquivo": "refs/formulario-login-split-painel-cor-solida.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/43",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (redesenho do interior do app)"
+    },
+    "categoria": "formulario",
+    "tipo_produto": "saas",
+    "familia_estetica": "grotesca condensada utilitária",
+    "vocabulario": [
+      "card único dividido em duas colunas 5:7 com cantos de 28px",
+      "coluna esquerda em cor primária chapada, sem imagem nem gradiente",
+      "manifesto do produto em display condensado de três linhas no meio do painel",
+      "marca em pílula na cor da superfície no topo do painel colorido",
+      "inputs com borda de 2px e raio de 14px, rótulo em negrito acima",
+      "botão primário em pílula alinhado à esquerda, não esticado",
+      "fundo da página com grade de pontos fixa"
+    ],
+    "paleta": [
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#D9D9D9",
+        "nome": "cinza claro",
+        "papel": "borda"
+      },
+      {
+        "hex": "#4A4A4A",
+        "nome": "cinza grafite",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Manifesto em ~48px condensado, título do formulário em ~48px, rótulos em 16px negrito, eyebrow em caixa alta 13px com tracking 0.04em."
+    },
+    "layout": "Card centralizado de até 1080px dividido 5:7: painel colorido com marca, manifesto e rodapé à esquerda; formulário com eyebrow, título, campos, botão e link de troca à direita.",
+    "assinatura": "O manifesto do produto escrito em display condensado direto sobre a cor primária chapada, ocupando o lugar que costuma ser de uma foto.",
+    "por_que_funciona": [
+      "O painel colorido carrega a identidade sem depender de imagem, então a tela não quebra quando não há fotografia de produto",
+      "Uma frase de valor no lugar da ilustração explica o produto para quem chega por link direto no login",
+      "Texto claro sobre a cor primária escura passa de 8:1, então o manifesto pode ser grande sem perder legibilidade",
+      "Botão alinhado à esquerda acompanha a coluna de leitura dos rótulos e evita o bloco largo que compete com o título"
+    ],
+    "quando_usar": "Login, cadastro ou convite de produtos pequenos que precisam se apresentar na própria tela de entrada.",
+    "quando_evitar": "Produtos com SSO ou vários provedores de login, em que a coluna do formulário precisa de mais largura que a do painel.",
+    "guardrails": {
+      "sempre": [
+        "painel em cor sólida única, sem gradiente nem foto",
+        "texto do painel com contraste de pelo menos 4,5:1",
+        "rótulo visível acima de cada campo",
+        "no celular o painel vai para cima e encolhe, o formulário nunca fica abaixo da dobra sem título"
+      ],
+      "nunca": [
+        "placeholder no lugar do rótulo",
+        "sombra difusa no card",
+        "segundo acento de cor no formulário",
+        "botão primário de largura total no desktop"
+      ]
+    },
+    "prompt_imagem": "A flat, solid saturated panel occupying the left two-fifths of a wide rounded card, the right side a plain light neutral surface, no imagery, no gradients, crisp edges, a faint static dot grid on the page background around the card, generous empty space for a three-line bold condensed headline on the colored panel, soft even lighting, 16:10 aspect ratio",
+    "briefing_override": null,
+    "tags": [
+      "light",
+      "auth",
+      "login",
+      "saas",
+      "acessivel"
+    ]
+  },
+  {
+    "id": "card-grid-avisos-selo-urgencia-mascara",
+    "titulo": "Grade de avisos com selo de urgência em pílula e avatar-máscara para anônimos",
+    "arquivo": "refs/card-grid-avisos-selo-urgencia-mascara.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/43",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (redesenho do interior do app)"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "saas",
+    "familia_estetica": "grotesca condensada utilitária",
+    "vocabulario": [
+      "cards em superfície clara de borda 2px e raio 20px sobre fundo com grade de pontos",
+      "selo de urgência em pílula preenchida com borda 2px num tom escuro da mesma cor, ícone e texto",
+      "avatar-máscara de traço igual para todo autor anônimo",
+      "título do card em display condensado de ~27px",
+      "metadados em linha: tipo em pílula contornada, local e hora com ícone de traço",
+      "filtros em pílula com contagem, o ativo invertido (fundo na cor do texto)",
+      "grade de auto-fill com mínimo de 460px por card"
+    ],
+    "paleta": [
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#D9D9D9",
+        "nome": "cinza claro",
+        "papel": "borda"
+      },
+      {
+        "hex": "#F39735",
+        "nome": "laranja",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Título da página em ~58px condensado; título do card ~27px condensado; corpo 16px; metadados 14px em cinza; contagens em algarismos tabulares."
+    },
+    "layout": "Cabeçalho com eyebrow, título e CTA à direita; fila de filtros em pílula; grade de cards em duas colunas no desktop e uma no celular.",
+    "assinatura": "O selo de urgência como pílula colorida com borda escura do mesmo tom, ícone e palavra, e a máscara no lugar do rosto de quem publicou anônimo.",
+    "por_que_funciona": [
+      "Urgência carrega três sinais (cor, ícone, palavra), então continua legível para daltônicos e em telas sem cor",
+      "A borda escura do mesmo tom dá contorno de 3:1 ao selo claro sobre branco, o que só a cor de preenchimento não garantiria",
+      "A máscara única identifica o anonimato sem gerar avatar a partir de dado do autor, então não vaza identidade",
+      "Filtros com contagem mostram o volume antes do clique e evitam a tela vazia como resposta"
+    ],
+    "quando_usar": "Feeds de ocorrências, chamados ou avisos em que cada item tem gravidade e pode ser anônimo.",
+    "quando_evitar": "Feeds de conteúdo editorial ou social, em que imagem e engajamento importam mais que gravidade.",
+    "guardrails": {
+      "sempre": [
+        "cor de status acompanhada de ícone e palavra",
+        "borda escura no selo quando o preenchimento é claro",
+        "mesma máscara para todos os anônimos",
+        "item resolvido com borda tracejada e título na cor de texto secundário, indo para o fim"
+      ],
+      "nunca": [
+        "status indicado só por cor",
+        "avatar gerado (iniciais, cor, identicon) a partir do autor anônimo",
+        "sombra difusa nos cards",
+        "mais de um selo colorido por card"
+      ]
+    },
+    "prompt_imagem": "A grid of plain light-surface rounded cards with thick light-gray outlines on a very light cool background with a faint static dot grid, each card holding a small pill-shaped status badge with a darker outline of the same hue in the top right corner, bold condensed headline bars, thin line icons, flat lighting, no shadows, top-down orthographic view, 4:3 aspect ratio",
+    "briefing_override": null,
+    "tags": [
+      "light",
+      "feed",
+      "status",
+      "anonimato",
+      "acessivel",
+      "comunidade"
+    ]
+  },
+  {
+    "id": "formulario-passos-previa-ao-vivo-anonimato",
+    "titulo": "Formulário em quatro passos com barra segmentada e prévia ao vivo do card",
+    "arquivo": "refs/formulario-passos-previa-ao-vivo-anonimato.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/43",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (redesenho do interior do app)"
+    },
+    "categoria": "formulario",
+    "tipo_produto": "saas",
+    "familia_estetica": "grotesca condensada utilitária",
+    "vocabulario": [
+      "barra de progresso em quatro segmentos com o rótulo de cada passo embaixo",
+      "título do passo como pergunta em display condensado",
+      "passos concluídos viram links de volta com a palavra feito",
+      "coluna lateral com o card final renderizado a partir do que já foi digitado",
+      "interruptor de anonimato com descrição e frase de estado logo abaixo",
+      "rodapé do formulário com voltar contornado à esquerda e avançar preenchido à direita",
+      "botão de avançar que nomeia o próximo passo"
+    ],
+    "paleta": [
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#D9D9D9",
+        "nome": "cinza claro",
+        "papel": "borda"
+      },
+      {
+        "hex": "#4A4A4A",
+        "nome": "cinza grafite",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Pergunta do passo em ~58px condensado; rótulos 16px negrito; ajuda e estado em 14px cinza; eyebrow 'passo 4 de 4' em caixa alta."
+    },
+    "layout": "Duas colunas flexíveis: formulário em card de superfície (cresce) e prévia do card final (mínimo de 340px), que desce para baixo do formulário no celular.",
+    "assinatura": "A prévia ao vivo mostrando exatamente como o aviso vai aparecer para os vizinhos, inclusive a troca do nome pela máscara quando o anonimato liga.",
+    "por_que_funciona": [
+      "Uma pergunta por passo reduz a carga de leitura e transforma o título em instrução",
+      "A prévia resolve a dúvida do anonimato com o próprio resultado, sem texto explicando",
+      "O botão que nomeia o próximo passo diz o que vem a seguir, e o voltar contornado não compete com ele",
+      "Validar por passo e voltar ao passo do primeiro erro do servidor evita o erro escondido em etapa anterior"
+    ],
+    "quando_usar": "Publicação, cadastro ou denúncia com 3 a 5 grupos de campos e um resultado que pode ser pré-visualizado.",
+    "quando_evitar": "Formulários de um só grupo ou de edição rápida, em que os passos só adicionam cliques.",
+    "guardrails": {
+      "sempre": [
+        "foco vai para o título ao trocar de passo",
+        "resumo do que falta no topo do passo quando há erro",
+        "prévia usa o mesmo componente da tela final",
+        "passos concluídos clicáveis para voltar"
+      ],
+      "nunca": [
+        "avançar sem validar o passo atual",
+        "prévia com dado que o leitor final não veria",
+        "mais de cinco passos",
+        "animação de deslize entre passos com prefers-reduced-motion ligado"
+      ]
+    },
+    "prompt_imagem": "A clean product UI composition on a very light cool background with a faint static dot grid: a large light-surface rounded panel on the left with a four-segment progress bar across the top, half the segments filled with a solid saturated color, and a smaller light-surface card on the right floating level with it, flat even lighting, no shadows, generous empty space, 16:9 aspect ratio",
+    "briefing_override": null,
+    "tags": [
+      "light",
+      "wizard",
+      "multi-step",
+      "preview",
+      "anonimato",
+      "acessivel"
+    ]
+  },
+  {
+    "id": "dashboard-bento-moderacao-filtros-fila",
+    "titulo": "Painel de moderação em bento grid cujos blocos filtram a fila abaixo",
+    "arquivo": "refs/dashboard-bento-moderacao-filtros-fila.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/43",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (redesenho do interior do app)"
+    },
+    "categoria": "dashboard",
+    "tipo_produto": "admin dashboard",
+    "familia_estetica": "grotesca condensada utilitária",
+    "vocabulario": [
+      "bento grid de quatro colunas com bloco principal ocupando duas",
+      "número gigante em display condensado alinhado à direita do rótulo",
+      "bloco de alerta com borda e título na cor de erro, sem preenchimento",
+      "bloco de atalho em cor primária chapada com seta",
+      "blocos que funcionam como filtro com estado pressionado por contorno externo na cor do texto",
+      "fila de cards logo abaixo, com o título trocando conforme o bloco ativo"
+    ],
+    "paleta": [
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#D9D9D9",
+        "nome": "cinza claro",
+        "papel": "borda"
+      },
+      {
+        "hex": "#B73133",
+        "nome": "vermelho tijolo",
+        "papel": "borda"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Número principal ~88px condensado, secundários 48–64px; rótulos 16px negrito; algarismos tabulares."
+    },
+    "layout": "Saudação e CTA no topo; bento 2+1+1 na primeira linha e 2+2 na segunda; fila de moderação em grade de cards abaixo.",
+    "assinatura": "Os blocos do bento são os próprios filtros da fila: clicar no número troca a lista e marca o bloco com um contorno externo na cor do texto.",
+    "por_que_funciona": [
+      "Juntar métrica e filtro num só elemento elimina a barra de filtros e leva do número direto aos itens",
+      "O contorno externo como estado pressionado funciona sobre qualquer cor de bloco, inclusive o de alerta",
+      "Variar a ênfase (contorno de erro, cor chapada, superfície neutra) hierarquiza os blocos sem gráfico",
+      "Os números são calculados da mesma lista exibida, então métrica e fila nunca divergem"
+    ],
+    "quando_usar": "Painéis de moderação ou suporte com poucas filas, em que o operador começa sempre por 'o que está aberto'.",
+    "quando_evitar": "Dashboards analíticos com séries temporais, em que o número precisa de contexto de tendência.",
+    "guardrails": {
+      "sempre": [
+        "bloco filtrante como botão com aria-pressed",
+        "um único bloco em cor chapada (o atalho que sai da tela)",
+        "rótulo em texto ao lado de cada número",
+        "fila com título que diz qual filtro está ativo"
+      ],
+      "nunca": [
+        "gráfico decorativo dentro do bloco",
+        "dois blocos em cor chapada",
+        "número sem rótulo",
+        "estado ativo indicado só por mudança de cor"
+      ]
+    },
+    "prompt_imagem": "A bento grid of rounded rectangles on a very light cool background with a faint static dot grid, one wide light-surface tile with an oversized bold condensed numeral, one tile outlined in a warning tone, one tile filled with a solid saturated color and a small arrow, two wide light-surface tiles below, flat lighting, no shadows, no charts, orthographic top-down view, 16:9 aspect ratio",
+    "briefing_override": null,
+    "tags": [
+      "light",
+      "admin",
+      "moderacao",
+      "bento",
+      "kpi",
+      "acessivel"
+    ]
   }
 ]
