@@ -4,7 +4,7 @@ Leia isto antes de criar qualquer design novo: tela, landing, portfólio, compon
 
 Os itens do GitHub têm ficha completa em `data/repositorios.json` (licença, último commit, o que aproveitar), identificada pelo `id`. Os itens fora do GitHub ficam só aqui. Nada neste acervo é código copiado: só a referência e a análise.
 
-Verificado em 2026-12-02.
+Verificado em 2026-12-02. Padrões de app mobile adicionados em 2026-12-11.
 
 ## Como usar
 
@@ -103,6 +103,38 @@ Padrões reunidos do Impeccable, das Web Interface Guidelines e da skill fronten
 - **Acabamento invisível:** foco visível em tudo, alvo de toque ≥ 44px no celular, estados de carregando/vazio/erro desenhados, filtros e abas guardados na URL.
 - **Pesquise antes de desenhar:** 3 a 5 referências reais (Mobbin, Refero, Land-book) com o que cada uma vai emprestar, em vez de pedir "um design moderno".
 - **Revise com régua:** passe a tela por uma auditoria (Impeccable `critique`/`audit` ou web-design-guidelines) antes de dar como pronta.
+
+## Padrões de app mobile (acervo)
+
+Template de app e web responsiva mobile-first, tirado do app da Netflix para iOS (capturas de 2026-12-11). As fichas completas, com recorte, estão em `data/acervo.json` (tag `netflix-ios-2026`). Empreste a **estrutura**. Cor, fonte e raio vêm do projeto de destino.
+
+| Padrão | Por que funciona | Web desktop | Nativo | Ficha |
+|---|---|---|---|---|
+| Tab bar flutuante com avatar como última aba | Navegação no polegar; o conteúdo rola por baixo | Vira header com links; o avatar abre o menu da conta | Tab bar do sistema | `navegacao-tab-bar-flutuante-pilula-avatar` |
+| Header com título, 2 ações e chips que sangram pela borda | Filtro de primeiro nível sem sair da tela | Chips viram barra de filtros fixa | Segmented/chips | `navegacao-header-titulo-acoes-chips-filtro` |
+| Hero em card com CTA duplo e fundo tingido pela arte | Uma ação óbvia; cada destaque parece uma capa | Card em 2 colunas (arte + texto) | Igual | `hero-card-poster-cta-duplo-fundo-tingido` |
+| Trilhos horizontais com selo e último card cortado | Muito catálogo numa tela; o corte indica a rolagem | Setas no hover e snap | Lista horizontal | `card-grid-carrossel-pecas-selos-peek` |
+| Ranking com numeral vazado atrás do card | A posição é lida antes do item | Igual, com mais itens visíveis | Igual | `card-grid-ranking-top10-numeral-vazado` |
+| Sheet de conta com nome grande e menu em linhas | Confirma quem está logado; cada linha diz o que abre | Dropdown ou página de conta | Bottom sheet | `navegacao-sheet-conta-perfis-menu` |
+| Configurações com chevron, toggle e link externo | O fim da linha diz o que o toque faz | Página de 1 coluna, máx. ~640px | Lista agrupada nativa | `formulario-configuracoes-lista-agrupada-toggle` |
+
+Regras do template: alvo de toque ≥ 44px; a tab bar some no checkout; o conteúdo tem padding inferior do tamanho da barra + área segura; selos sempre com texto; trilhos operáveis por teclado; um hero por tela.
+
+### Aplicação no RAPINA
+
+Os tokens são os de `rapina-ecommerce/docs/04-DESIGN.md`: raio 0–2px, sem botão em pílula e sem selo de escassez. Por isso a cápsula da Netflix vira retângulo e o vermelho vira os acentos da marca.
+
+| Padrão | Uso no RAPINA | Prioridade |
+|---|---|---|
+| Tab bar flutuante | Início · Coleção · Buscar · Conta (avatar ou iniciais). Barra retangular em `--ink`; a aba ativa é marcada por um bloco `--paper`. O carrinho fica no header | MVP (etapa 03) |
+| Header + chips | Listagem: título da coleção + chips retangulares (Camisetas, Acessórios, Edição limitada), guardados na URL | MVP (etapa 06) |
+| Hero em card | Abertura do Volume 001 na home (o destaque único da página). Primário "Ver coleção" em `--ink` e secundário contornado. Fundo tingido pela cor da peça, dentro da paleta | MVP (etapa 03) |
+| Sheet de conta | Área do cliente no mobile: nome em Archivo expandida e as linhas Pedidos · Endereços · Trocas · Ajuda (WhatsApp) · Sair. A fileira de perfis não se aplica (não há multiperfil) | MVP (etapa 04) |
+| Trilhos com selo | Acessórios e "as costas contam a história". Selos só "Novo" ou "Edição limitada nº 0xx". Rolagem manual, nunca automática | Depois |
+| Ranking top 10 | "Mais vendidas da semana", só quando houver dado real de vendas | Depois (pós-lançamento) |
+| Configurações | Preferências de notificação e privacidade (LGPD); toggle ligado em `--green` | Depois (etapas 15/18) |
+
+Token que falta no RAPINA: uma superfície translúcida para a tab bar (proposta: `--ink` a ~92% + desfoque do fundo). Validar o contraste antes de adotar.
 
 ## Fora da lista
 

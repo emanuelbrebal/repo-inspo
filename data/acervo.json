@@ -935,5 +935,637 @@
       "modal",
       "checkout"
     ]
+  },
+  {
+    "id": "navegacao-tab-bar-flutuante-pilula-avatar",
+    "titulo": "Tab bar inferior flutuante em pílula com avatar do usuário como última aba",
+    "arquivo": "refs/navegacao-tab-bar-flutuante-pilula-avatar.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "barra de abas destacada da borda inferior, com margem lateral e cantos totalmente arredondados",
+      "superfície translúcida com desfoque do conteúdo que rola por baixo",
+      "aba ativa marcada por cápsula de fundo mais claro, não por cor de acento",
+      "quatro abas com ícone de traço em cima e rótulo curto embaixo",
+      "avatar do perfil no lugar do ícone da última aba",
+      "rótulos inativos em cinza médio, ativo em branco"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto puro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#3C3A38",
+        "nome": "grafite quente translúcido",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#979797",
+        "nome": "cinza médio",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#D12F26",
+        "nome": "vermelho de marca",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "rótulos das abas em ~11–12pt regular; nenhum peso extra no ativo, a diferença vem da cor do texto e da cápsula"
+    },
+    "layout": "Barra flutuante centralizada a ~24px do fundo, largura total menos margens, quatro colunas iguais sobre o conteúdo que continua rolando por trás.",
+    "assinatura": "O avatar do usuário como aba — 'Minha área' vira um rosto, não um ícone genérico de pessoa.",
+    "por_que_funciona": [
+      "Flutuar a barra deixa o conteúdo rolar por baixo, então a tela parece maior sem esconder a navegação",
+      "O estado ativo por cápsula de fundo funciona sem cor de acento, sobrando o acento para ações e selos",
+      "O avatar como aba personaliza a área da conta e é reconhecido mais rápido que um ícone",
+      "Quatro abas com rótulo cabem no polegar e evitam o menu hambúrguer"
+    ],
+    "quando_usar": "Apps e sites mobile com 3 a 5 seções principais e área do usuário logado.",
+    "quando_evitar": "Fluxos lineares (checkout, cadastro) e telas com formulário longo — a barra rouba altura e distrai do passo atual.",
+    "guardrails": {
+      "sempre": [
+        "alvo de toque de cada aba ≥ 44px",
+        "padding inferior no conteúdo igual à altura da barra mais a área segura, para o último item não ficar escondido",
+        "estado ativo indicado por forma e por texto, não só por cor",
+        "esconder a barra no checkout"
+      ],
+      "nunca": [
+        "mais de 5 abas",
+        "aba sem rótulo de texto",
+        "cor de acento no fundo da barra",
+        "barra opaca sem desfoque cobrindo conteúdo importante"
+      ]
+    },
+    "prompt_imagem": "Close-up of a floating rounded navigation capsule hovering above a dark scrolling content grid, frosted translucent surface with soft background blur, four evenly spaced thin-line icons, one segment highlighted with a slightly lighter inner capsule, a small circular portrait placeholder as the last icon, deep black background, soft ambient light, 16:5 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-inicio-top10",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "app-shell",
+      "tab-bar",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "navegacao-header-titulo-acoes-chips-filtro",
+    "titulo": "Cabeçalho mobile com título grande, duas ações à direita e chips de filtro rolando",
+    "arquivo": "refs/navegacao-header-titulo-acoes-chips-filtro.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "logo-símbolo colado ao título da seção em display bold grande",
+      "duas ações de ícone de traço alinhadas à direita",
+      "linha de chips contornados com rolagem horizontal",
+      "último chip cortado pela borda direita indicando que há mais",
+      "fundo do cabeçalho herda a tinta do destaque logo abaixo",
+      "sem linha divisória entre cabeçalho e conteúdo"
+    ],
+    "paleta": [
+      {
+        "hex": "#15262B",
+        "nome": "petróleo escuro amostrado do degradê",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#283538",
+        "nome": "petróleo acinzentado do chip",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#3E4546",
+        "nome": "contorno cinza",
+        "papel": "borda"
+      },
+      {
+        "hex": "#D22F27",
+        "nome": "vermelho de marca do símbolo",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "título da seção em ~34pt bold; chips em ~17pt medium; sem caixa alta"
+    },
+    "layout": "Duas faixas: linha de título com ações à direita e, abaixo, trilho de chips que sangra pela borda direita.",
+    "assinatura": "Chips de filtro que sangram pela borda, sobre um fundo tingido pela cor do conteúdo em destaque.",
+    "por_que_funciona": [
+      "O chip cortado na borda é affordance de rolagem horizontal sem seta",
+      "Título grande diz onde o usuário está; o símbolo da marca faz o papel de logo sem ocupar uma linha",
+      "Chips como filtro de primeiro nível evitam uma aba a mais e mantêm o contexto da tela",
+      "A tinta herdada do destaque une cabeçalho e conteúdo sem precisar de divisória"
+    ],
+    "quando_usar": "Telas de catálogo e vitrine em que o usuário refina por categoria sem sair da página.",
+    "quando_evitar": "Quando há mais de ~8 filtros combináveis — aí é caso de painel de filtros (sheet), não de chips.",
+    "guardrails": {
+      "sempre": [
+        "chip selecionado com estado visual além da cor (preenchido vs contornado)",
+        "filtro escolhido refletido na URL",
+        "trilho de chips com rolagem por toque e por teclado",
+        "contraste AA entre texto e o fundo tingido"
+      ],
+      "nunca": [
+        "chips quebrando em várias linhas no celular",
+        "mais de duas ações de ícone no cabeçalho",
+        "fundo tingido em cor saturada atrás de texto pequeno"
+      ]
+    },
+    "prompt_imagem": "Top section of a dark mobile interface, a deep desaturated teal-to-black vertical gradient, a row of rounded outlined filter chips extending past the right edge, two thin-line icons in the top right corner, large empty area on the left for a title, soft matte lighting, 10:3 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-inicio-hero",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "filtros",
+      "chips",
+      "header",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "hero-card-poster-cta-duplo-fundo-tingido",
+    "titulo": "Hero em card de pôster com metadados em linha e dois CTAs empilhados, fundo tingido pela arte",
+    "arquivo": "refs/hero-card-poster-cta-duplo-fundo-tingido.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "hero",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "card de pôster vertical com cantos arredondados e contorno fino translúcido",
+      "título como logotipo sobre a arte, ocupando a largura do card",
+      "linha de metadados separados por ponto médio, primeiro item em bold",
+      "CTA primário sólido de largura total com ícone",
+      "CTA secundário translúcido de largura total logo abaixo",
+      "degradê da página tingido pela cor dominante da arte do destaque",
+      "próxima seção começa visível abaixo do card"
+    ],
+    "paleta": [
+      {
+        "hex": "#050B0C",
+        "nome": "quase preto esverdeado",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#264A52",
+        "nome": "petróleo tirado da arte",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco do CTA e do texto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#3E4546",
+        "nome": "cinza translúcido do CTA secundário",
+        "papel": "borda"
+      },
+      {
+        "hex": "#D43831",
+        "nome": "vermelho de marca no canto do pôster",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "metadados em ~18pt com o primeiro item em bold; CTAs em ~20pt semibold; o título é imagem, não texto"
+    },
+    "layout": "Card central com margem de ~24px, arte preenchendo o card, bloco de texto e CTAs ancorado no terço inferior sobre a própria arte.",
+    "assinatura": "A página inteira muda de tinta conforme o destaque — o fundo vem da arte, não do tema.",
+    "por_que_funciona": [
+      "O CTA primário claro e cheio contra a arte escura é o elemento de maior contraste da tela, então a ação certa fica óbvia",
+      "Dois CTAs com pesos diferentes (sólido vs translúcido) separam 'agir agora' de 'guardar para depois'",
+      "Metadados em uma linha substituem a descrição longa e mantêm o card limpo",
+      "A tinta herdada da arte faz cada destaque parecer uma capa diferente sem mudar o layout",
+      "Mostrar o começo da próxima seção convida a rolar"
+    ],
+    "quando_usar": "Destaque único na home de catálogo (lançamento, coleção, drop) em mobile.",
+    "quando_evitar": "Quando não há arte forte por item; sem imagem boa, o card vira um bloco escuro vazio.",
+    "guardrails": {
+      "sempre": [
+        "um único hero por tela",
+        "texto sobre a arte com área de proteção em degradê sólido para garantir AA",
+        "CTA primário e secundário com pesos visuais distintos",
+        "cor de fundo extraída da arte e escurecida para manter contraste"
+      ],
+      "nunca": [
+        "carrossel automático no hero",
+        "mais de dois CTAs no card",
+        "descrição longa dentro do card",
+        "CTA primário na mesma cor do fundo tingido"
+      ]
+    },
+    "prompt_imagem": "A tall portrait poster card centered on a dark page, the card filled with a moody low-angle group photograph lit by cold teal light, the surrounding page background tinted by the same teal fading to black, a wide solid light button and a translucent button stacked in the lower third of the card, rounded corners, subtle thin outline around the card, 9:16 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-inicio-hero",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "hero",
+      "cta",
+      "vitrine",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "card-grid-carrossel-pecas-selos-peek",
+    "titulo": "Trilhos horizontais de pôsteres com título de seção, selo na base e próximo card cortado",
+    "arquivo": "refs/card-grid-carrossel-pecas-selos-peek.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "uma linha por categoria com título em bold à esquerda e nenhum 'ver todos'",
+      "cards verticais 2:3 com ~3,3 cards visíveis",
+      "último card cortado pela borda direita",
+      "selo retangular sólido centralizado na base do card",
+      "selo de ranking pequeno no canto superior esquerdo",
+      "gutter estreito entre cards e espaço maior entre trilhos"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto puro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#363432",
+        "nome": "grafite quente do topo",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#070707",
+        "nome": "preto do texto em selo claro",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#D23126",
+        "nome": "vermelho do selo",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "título do trilho em ~28pt bold; selo em ~15pt bold; sem caixa alta"
+    },
+    "layout": "Pilha vertical de trilhos; cada trilho é um título seguido de uma faixa de cards que rola na horizontal e sangra pela borda direita.",
+    "assinatura": "O card que vaza pela borda direita — a tela inteira é feita de 'tem mais aqui'.",
+    "por_que_funciona": [
+      "Cortar o último card mostra que o trilho rola, sem seta nem paginação",
+      "Rolagem vertical entre categorias e horizontal dentro delas cabe muito catálogo numa tela pequena",
+      "O selo na base fica fora do rosto e do título da arte, então não esconde o que identifica o item",
+      "Títulos de trilho funcionam como curadoria: cada linha é uma pergunta respondida"
+    ],
+    "quando_usar": "Vitrines com muitas categorias ou coleções em que a imagem identifica o item.",
+    "quando_evitar": "Quando o usuário precisa comparar itens (preço, tamanho) — aí a grade de 2 colunas com filtros é melhor.",
+    "guardrails": {
+      "sempre": [
+        "mesma proporção de card em todo o trilho",
+        "selo com texto, nunca só cor",
+        "rolagem horizontal operável por teclado e com snap",
+        "no desktop, setas visíveis no hover em vez de depender de arrastar"
+      ],
+      "nunca": [
+        "mais de um selo por card",
+        "selo cobrindo o centro da arte",
+        "rolagem automática dos trilhos",
+        "trilho com menos de 4 itens"
+      ]
+    },
+    "prompt_imagem": "Two horizontal rows of tall portrait cards on a pure black background, each row bleeding off the right edge with the last card cut in half, a small solid rectangular tag centered at the bottom of some cards, narrow gaps between cards, wider gap between rows, flat even lighting, 4:3 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-inicio-carrosseis",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "carrossel",
+      "selo",
+      "vitrine",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "card-grid-ranking-top10-numeral-vazado",
+    "titulo": "Ranking em trilho com numeral gigante vazado atrás de cada pôster",
+    "arquivo": "refs/card-grid-ranking-top10-numeral-vazado.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "numeral de posição em display gigante só com contorno",
+      "pôster sobreposto à metade direita do numeral",
+      "altura do numeral igual à altura do card",
+      "título do trilho com recorte geográfico e temporal",
+      "selo sólido na base do pôster",
+      "trilho horizontal que sangra pela borda direita"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto puro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#353537",
+        "nome": "grafite do topo",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco do contorno e do título",
+        "papel": "texto"
+      },
+      {
+        "hex": "#3C3A38",
+        "nome": "grafite da barra",
+        "papel": "borda"
+      },
+      {
+        "hex": "#D12F26",
+        "nome": "vermelho do selo",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "numerais em grotesca geométrica muito pesada, desenhados só com contorno de ~4px",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "numeral com ~470px de altura (a altura do card); título em ~28pt bold"
+    },
+    "layout": "Pares numeral + card lado a lado em faixa horizontal; o card cobre metade do numeral, que fica atrás.",
+    "assinatura": "O número vazado e gigante atrás do pôster — a posição é lida antes do item.",
+    "por_que_funciona": [
+      "Numeral só com contorno ocupa muito espaço sem pesar, então não compete com a arte",
+      "A sobreposição liga número e item sem rótulo extra",
+      "Título com 'onde' e 'quando' (país, hoje) dá credibilidade ao ranking",
+      "O formato é diferente dos outros trilhos, então o ranking se destaca na rolagem sem cor nova"
+    ],
+    "quando_usar": "Listas ordenadas curtas (top 10, mais vendidos da semana) numa vitrine de trilhos.",
+    "quando_evitar": "Listas sem ordem real ou rankings inventados — o formato promete um dado que precisa existir.",
+    "guardrails": {
+      "sempre": [
+        "ranking baseado em dado real e com período declarado no título",
+        "numeral marcado como decorativo e posição dita no texto acessível do card",
+        "no máximo 10 posições"
+      ],
+      "nunca": [
+        "numeral preenchido em cor sólida",
+        "mais de um trilho de ranking por tela",
+        "ranking atualizado sem data"
+      ]
+    },
+    "prompt_imagem": "A horizontal row on a pure black background where huge outlined numerals sit behind tall portrait cards, each card covering the right half of its numeral, thin bright outlines with no fill, cards bleeding off the right edge, flat dark lighting, 2:1 aspect ratio, no readable text besides the outlined numerals, no logo",
+    "grupo_captura": "netflix-ios-inicio-top10",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "ranking",
+      "top10",
+      "vitrine",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "navegacao-sheet-conta-perfis-menu",
+    "titulo": "Sheet de conta com perfil em destaque, troca de perfis e menu em linhas",
+    "arquivo": "refs/navegacao-sheet-conta-perfis-menu.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "folha modal que sobe de baixo com título centralizado e botão fechar circular",
+      "card do perfil ativo com avatar grande quadrado de cantos arredondados e nome em display",
+      "ícone de lápis no canto do card para editar",
+      "fileira de avatares menores com nome abaixo para trocar de perfil",
+      "botão secundário em pílula centralizado",
+      "lista de linhas com ícone de traço, rótulo e chevron",
+      "versão do app em texto cinza no rodapé"
+    ],
+    "paleta": [
+      {
+        "hex": "#232323",
+        "nome": "grafite da folha",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#2D2D2D",
+        "nome": "grafite claro dos cards e linhas",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#BDBDBD",
+        "nome": "cinza claro",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#484848",
+        "nome": "cinza do botão",
+        "papel": "borda"
+      },
+      {
+        "hex": "#1378E7",
+        "nome": "azul de avatar",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "nome do perfil em ~56pt heavy; título da folha ~34pt bold; linhas do menu ~24pt semibold"
+    },
+    "layout": "Coluna única dentro de uma folha modal: card do perfil, fileira de perfis, botão, lista de 4 linhas e rodapé.",
+    "assinatura": "O nome do usuário em display enorme — a área da conta parece um cartão de identidade, não um formulário.",
+    "por_que_funciona": [
+      "Folha modal mantém o contexto da tela de trás e fecha com um gesto",
+      "O nome grande confirma 'quem está logado' antes de qualquer ação",
+      "Linhas com ícone + rótulo + chevron deixam claro que cada item abre uma tela nova",
+      "Itens destrutivos (sair) ficam no fim, longe do polegar no topo"
+    ],
+    "quando_usar": "Área do usuário em app mobile: conta, endereços, pedidos, ajuda, sair.",
+    "quando_evitar": "Quando a conta tem muitas seções editáveis na mesma tela — aí vira página com seções, não folha.",
+    "guardrails": {
+      "sempre": [
+        "botão fechar com rótulo acessível e Escape fecha no web",
+        "ação de sair separada e por último",
+        "linhas com altura ≥ 56px",
+        "ícone de link externo quando a linha sai do app"
+      ],
+      "nunca": [
+        "mais de 6 linhas no menu da folha",
+        "ação destrutiva sem confirmação",
+        "avatar como único identificador sem o nome"
+      ]
+    },
+    "prompt_imagem": "A dark modal sheet rising from the bottom of a phone screen, a large rounded square portrait placeholder centered in a lighter rounded card, a row of four smaller rounded square avatars in flat solid colors, a stack of four full-width rounded list rows with thin line icons and chevrons, soft matte charcoal surfaces, 9:17 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-perfis",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "conta",
+      "bottom-sheet",
+      "menu",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "formulario-configuracoes-lista-agrupada-toggle",
+    "titulo": "Tela de configurações em lista agrupada com toggle, chevron, link externo e barra de armazenamento",
+    "arquivo": "refs/formulario-configuracoes-lista-agrupada-toggle.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "formulario",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "grupos com título em bold e linhas sem fundo próprio",
+      "linha com ícone de traço à esquerda, rótulo e valor atual em cinza embaixo",
+      "três finais de linha: chevron (abre tela), toggle (muda na hora) e seta para fora (abre link)",
+      "toggle grande com trilho preenchido na cor de acento",
+      "barra de uso segmentada com legenda de quadrados coloridos",
+      "título da tela alinhado à esquerda com fechar circular"
+    ],
+    "paleta": [
+      {
+        "hex": "#161616",
+        "nome": "quase preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#4A4A4A",
+        "nome": "cinza da barra de uso",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#979797",
+        "nome": "cinza médio do valor atual",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#0E7AFA",
+        "nome": "azul do toggle",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "título ~34pt bold; títulos de grupo ~26pt bold; rótulo ~20pt regular; valor atual ~17pt em cinza"
+    },
+    "layout": "Lista de coluna única dividida em grupos por espaço vertical e título, sem cards nem linhas divisórias.",
+    "assinatura": "O final de cada linha diz o que o toque faz: chevron abre, toggle muda, seta sai do app.",
+    "por_que_funciona": [
+      "Mostrar o valor atual sob o rótulo evita abrir a tela só para conferir",
+      "O ícone do fim da linha antecipa o resultado do toque, então ninguém sai do app sem querer",
+      "Agrupar por espaço e título dispensa divisórias e cards",
+      "O acento aparece só no toggle ligado, então ele é lido como estado e não como decoração"
+    ],
+    "quando_usar": "Configurações, preferências de notificação e dados da conta em app ou web mobile.",
+    "quando_evitar": "Formulários com digitação (endereço, pagamento) — aqui não há campo de texto.",
+    "guardrails": {
+      "sempre": [
+        "toggle com rótulo associado e estado lido por leitor de tela",
+        "valor atual visível sob o rótulo das opções com várias escolhas",
+        "ícone de link externo em toda linha que sai do app",
+        "ação destrutiva (excluir) sem chevron e com confirmação"
+      ],
+      "nunca": [
+        "toggle para ação que precisa de confirmação",
+        "acento em mais de um tipo de elemento",
+        "card dentro de card para agrupar"
+      ]
+    },
+    "prompt_imagem": "A dark mobile settings screen with grouped list rows, thin line icons on the left, small gray secondary lines under labels, one large toggle switch turned on with a saturated accent track, a thin segmented horizontal usage bar with small square legend markers, generous vertical spacing, near-black matte background, 9:17 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-configuracoes",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "configuracoes",
+      "toggle",
+      "lista",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
   }
 ]
