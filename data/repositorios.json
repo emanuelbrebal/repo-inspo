@@ -1,1 +1,979 @@
-[]
+[
+  {
+    "id": "shadcn-ui-ui",
+    "repo": "shadcn-ui/ui",
+    "url": "https://github.com/shadcn-ui/ui",
+    "descricao": "Coleção de componentes React sobre Radix e Tailwind que você copia para dentro do projeto em vez de instalar como pacote.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Modelo de distribuição por CLI: o componente vira arquivo seu, editável, sem dependência de versão",
+      "Tema inteiro em CSS variables (cor, raio) trocável por classe no elemento raiz",
+      "Blocos prontos de página (login, dashboard, sidebar) como ponto de partida de layout"
+    ],
+    "onde_olhar": [
+      {
+        "caminho": "apps/v4",
+        "nota": "site e documentação atuais"
+      },
+      {
+        "caminho": "templates",
+        "nota": "templates de projeto"
+      },
+      {
+        "caminho": "skills",
+        "nota": "skills para agentes de IA"
+      }
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Radix UI"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": 129142,
+    "ultimo_commit": "2026-11-30",
+    "tags": [
+      "react",
+      "tailwind",
+      "base"
+    ]
+  },
+  {
+    "id": "unovue-shadcn-vue",
+    "repo": "unovue/shadcn-vue",
+    "url": "https://github.com/unovue/shadcn-vue",
+    "descricao": "Porte do shadcn/ui para Vue 3, montado sobre Reka UI e Tailwind.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Mesma API e mesmos nomes do shadcn React, então referências e exemplos valem para os dois lados",
+      "Componentes acessíveis prontos para Laravel + Inertia + Vue"
+    ],
+    "onde_olhar": [
+      {
+        "caminho": "apps/v4",
+        "nota": "documentação atual"
+      },
+      {
+        "caminho": "skills/shadcn-vue",
+        "nota": "skill para agentes"
+      }
+    ],
+    "stack": [
+      "Vue 3",
+      "TypeScript",
+      "Tailwind CSS",
+      "Reka UI"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-28",
+    "tags": [
+      "vue",
+      "tailwind",
+      "base"
+    ]
+  },
+  {
+    "id": "radix-ui-primitives",
+    "repo": "radix-ui/primitives",
+    "url": "https://github.com/radix-ui/primitives",
+    "descricao": "Componentes React sem estilo que resolvem acessibilidade, foco e teclado para você vestir com o seu visual.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Padrão de componente composto (Root, Trigger, Content) que separa comportamento de aparência",
+      "Gerenciamento de foco e navegação por teclado seguindo WAI-ARIA"
+    ],
+    "stack": [
+      "React",
+      "TypeScript"
+    ],
+    "licenca": "MIT",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": 19633,
+    "ultimo_commit": "2026-10-14",
+    "tags": [
+      "react",
+      "headless",
+      "acessibilidade"
+    ]
+  },
+  {
+    "id": "unovue-reka-ui",
+    "repo": "unovue/reka-ui",
+    "url": "https://github.com/unovue/reka-ui",
+    "descricao": "Primitivos de UI sem estilo para Vue (antigo Radix Vue), base do shadcn-vue.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Mesma separação comportamento/visual do Radix aplicada a Vue",
+      "Componentes de data e combobox acessíveis, que costumam ser os mais difíceis de acertar"
+    ],
+    "stack": [
+      "Vue 3",
+      "TypeScript"
+    ],
+    "licenca": "MIT",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-02",
+    "tags": [
+      "vue",
+      "headless",
+      "acessibilidade"
+    ]
+  },
+  {
+    "id": "tailwindlabs-headlessui",
+    "repo": "tailwindlabs/headlessui",
+    "url": "https://github.com/tailwindlabs/headlessui",
+    "descricao": "Componentes sem estilo da equipe do Tailwind, com versões para React e Vue.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Conjunto enxuto (menu, dialog, listbox, tabs) pensado para estilizar só com classes Tailwind",
+      "Transições de entrada e saída declaradas por classes"
+    ],
+    "stack": [
+      "React",
+      "Vue",
+      "TypeScript"
+    ],
+    "licenca": "MIT",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-04-13",
+    "tags": [
+      "react",
+      "vue",
+      "headless"
+    ]
+  },
+  {
+    "id": "chakra-ui-ark",
+    "repo": "chakra-ui/ark",
+    "url": "https://github.com/chakra-ui/ark",
+    "descricao": "Componentes sem estilo movidos a máquinas de estado, com a mesma API em React, Vue, Solid e Svelte.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Componentes guiados por máquina de estados: comportamento previsível e testável",
+      "Componentes menos comuns já resolvidos (color picker, signature pad, tour)"
+    ],
+    "stack": [
+      "React",
+      "Vue",
+      "TypeScript"
+    ],
+    "licenca": "MIT",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-30",
+    "tags": [
+      "react",
+      "vue",
+      "headless"
+    ]
+  },
+  {
+    "id": "adobe-react-spectrum",
+    "repo": "adobe/react-spectrum",
+    "url": "https://github.com/adobe/react-spectrum",
+    "descricao": "Monorepo da Adobe com o design system Spectrum e as bibliotecas React Aria de acessibilidade.",
+    "categoria": "design-system",
+    "o_que_aproveitar": [
+      "React Aria: hooks de comportamento acessível que servem de referência de padrão de interação",
+      "Tratamento de internacionalização (datas, números, direção do texto) dentro dos componentes"
+    ],
+    "stack": [
+      "React",
+      "TypeScript"
+    ],
+    "licenca": "Apache-2.0",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-02",
+    "tags": [
+      "react",
+      "acessibilidade",
+      "i18n"
+    ]
+  },
+  {
+    "id": "mantinedev-mantine",
+    "repo": "mantinedev/mantine",
+    "url": "https://github.com/mantinedev/mantine",
+    "descricao": "Biblioteca React completa, com mais de 100 componentes, hooks e módulos de formulário, datas e gráficos.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Coleção de hooks utilitários (debounce, media query, hotkeys) separados dos componentes",
+      "Módulos de datas e formulários prontos para painéis administrativos"
+    ],
+    "stack": [
+      "React",
+      "TypeScript"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-28",
+    "tags": [
+      "react",
+      "dashboard",
+      "formularios"
+    ]
+  },
+  {
+    "id": "saadeghi-daisyui",
+    "repo": "saadeghi/daisyui",
+    "url": "https://github.com/saadeghi/daisyui",
+    "descricao": "Plugin de Tailwind que adiciona classes de componente (btn, card, modal) e temas prontos, sem JavaScript.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Temas trocáveis por atributo no HTML, funcionando em qualquer framework (inclusive Blade)",
+      "Nomes semânticos de cor (primary, base, accent) em vez de tons fixos"
+    ],
+    "stack": [
+      "Tailwind CSS",
+      "CSS"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": 42344,
+    "ultimo_commit": "2026-11-26",
+    "tags": [
+      "tailwind",
+      "blade",
+      "temas"
+    ]
+  },
+  {
+    "id": "themesberg-flowbite",
+    "repo": "themesberg/flowbite",
+    "url": "https://github.com/themesberg/flowbite",
+    "descricao": "Componentes em Tailwind com JavaScript leve, usáveis em HTML puro e com integrações para vários frameworks.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Componentes que funcionam em HTML puro, bons para telas Blade",
+      "Blocos de seção de landing e de painel para comparar estrutura"
+    ],
+    "stack": [
+      "Tailwind CSS",
+      "JavaScript"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-06-27",
+    "tags": [
+      "tailwind",
+      "blade",
+      "landing"
+    ]
+  },
+  {
+    "id": "origin-space-originui",
+    "repo": "origin-space/originui",
+    "url": "https://github.com/origin-space/originui",
+    "descricao": "Monorepo do coss ui (antigo Origin UI), o design system do Cal.com, com centenas de variações de componente.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Muitas variações do mesmo componente (inputs, botões, tabelas) para comparar detalhe de acabamento",
+      "Exemplo de design system de produto real mantido em público"
+    ],
+    "onde_olhar": [
+      {
+        "caminho": "apps/origin",
+        "nota": "componentes antigos do Origin UI"
+      },
+      {
+        "caminho": "apps/ui",
+        "nota": "biblioteca coss ui e documentação"
+      },
+      {
+        "caminho": "packages/ui",
+        "nota": "componentes compartilhados"
+      }
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Next.js"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-26",
+    "tags": [
+      "react",
+      "tailwind",
+      "variacoes"
+    ]
+  },
+  {
+    "id": "magicuidesign-magicui",
+    "repo": "magicuidesign/magicui",
+    "url": "https://github.com/magicuidesign/magicui",
+    "descricao": "Componentes animados no padrão shadcn (copiar e colar) para landing pages: marquees, textos animados, fundos.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Efeitos de destaque para hero e prova social, no mesmo esquema de instalação do shadcn",
+      "Catálogo para escolher UM efeito de destaque por página, não vários"
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Motion"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": 23821,
+    "ultimo_commit": "2026-12-02",
+    "tags": [
+      "react",
+      "landing",
+      "animacao"
+    ]
+  },
+  {
+    "id": "unovue-inspira-ui",
+    "repo": "unovue/inspira-ui",
+    "url": "https://github.com/unovue/inspira-ui",
+    "descricao": "Componentes animados para Vue e Nuxt, inspirados em Aceternity e Magic UI.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Equivalentes Vue dos efeitos de landing populares no React",
+      "Componentes prontos para portfólio e landing em Vue"
+    ],
+    "stack": [
+      "Vue 3",
+      "Nuxt",
+      "Tailwind CSS"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-28",
+    "tags": [
+      "vue",
+      "landing",
+      "animacao"
+    ]
+  },
+  {
+    "id": "davidhdev-react-bits",
+    "repo": "DavidHDev/react-bits",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "descricao": "Grande coleção de componentes React animados e interativos: textos, fundos, cursores e efeitos 3D.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Fundos e textos animados como referência de microinteração",
+      "Cada componente em várias versões (CSS puro, Tailwind, TS)"
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "licenca": null,
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": 49699,
+    "ultimo_commit": "2026-12-02",
+    "tags": [
+      "react",
+      "animacao",
+      "efeitos"
+    ]
+  },
+  {
+    "id": "ibelick-motion-primitives",
+    "repo": "ibelick/motion-primitives",
+    "url": "https://github.com/ibelick/motion-primitives",
+    "descricao": "Kit de componentes animados para React (texto, transições, dock, cursor) construído sobre Motion.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Animações discretas de interface (texto que aparece, transições entre estados) em vez de efeitos chamativos",
+      "Bom contraponto ao estilo exagerado das bibliotecas de efeitos"
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Motion"
+    ],
+    "licenca": null,
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-09-28",
+    "tags": [
+      "react",
+      "animacao",
+      "sutil"
+    ]
+  },
+  {
+    "id": "motiondivision-motion",
+    "repo": "motiondivision/motion",
+    "url": "https://github.com/motiondivision/motion",
+    "descricao": "Biblioteca de animação para JavaScript e React (antigo Framer Motion), com layout animations e gestos.",
+    "categoria": "animacao",
+    "o_que_aproveitar": [
+      "Animação de layout: elementos que mudam de posição se animam sozinhos",
+      "Animações acionadas pelo scroll e animação de saída de elementos removidos"
+    ],
+    "stack": [
+      "JavaScript",
+      "React",
+      "TypeScript"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-26",
+    "tags": [
+      "react",
+      "motion"
+    ]
+  },
+  {
+    "id": "motiondivision-motion-vue",
+    "repo": "motiondivision/motion-vue",
+    "url": "https://github.com/motiondivision/motion-vue",
+    "descricao": "Versão oficial do Motion para Vue 3, com a mesma API declarativa.",
+    "categoria": "animacao",
+    "o_que_aproveitar": [
+      "Animações de entrada, saída e layout em componentes Vue",
+      "Mesmos conceitos do Motion React, então tutoriais servem para os dois"
+    ],
+    "stack": [
+      "Vue 3",
+      "TypeScript"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-18",
+    "tags": [
+      "vue",
+      "motion"
+    ]
+  },
+  {
+    "id": "greensock-gsap",
+    "repo": "greensock/GSAP",
+    "url": "https://github.com/greensock/GSAP",
+    "descricao": "Motor de animação JavaScript independente de framework, com timelines e plugins como ScrollTrigger.",
+    "categoria": "animacao",
+    "o_que_aproveitar": [
+      "Timelines para sequenciar várias animações com precisão",
+      "ScrollTrigger para seções que reagem ao scroll em landings"
+    ],
+    "stack": [
+      "JavaScript"
+    ],
+    "licenca": null,
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-03",
+    "tags": [
+      "motion",
+      "scroll",
+      "landing"
+    ]
+  },
+  {
+    "id": "juliangarnier-anime",
+    "repo": "juliangarnier/anime",
+    "url": "https://github.com/juliangarnier/anime",
+    "descricao": "Biblioteca leve de animação JavaScript para CSS, SVG e atributos de DOM.",
+    "categoria": "animacao",
+    "o_que_aproveitar": [
+      "Animação de SVG (traços, morph) com API simples",
+      "Alternativa mais leve ao GSAP para animações pontuais"
+    ],
+    "stack": [
+      "JavaScript"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-01",
+    "tags": [
+      "motion",
+      "svg"
+    ]
+  },
+  {
+    "id": "darkroomengineering-lenis",
+    "repo": "darkroomengineering/lenis",
+    "url": "https://github.com/darkroomengineering/lenis",
+    "descricao": "Scroll suave leve que normaliza a rolagem entre navegadores, comum em sites premiados.",
+    "categoria": "animacao",
+    "o_que_aproveitar": [
+      "Scroll suave que mantém o comportamento nativo (âncoras, acessibilidade)",
+      "Integra com GSAP ScrollTrigger"
+    ],
+    "stack": [
+      "JavaScript"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-01",
+    "tags": [
+      "motion",
+      "scroll"
+    ]
+  },
+  {
+    "id": "formkit-auto-animate",
+    "repo": "formkit/auto-animate",
+    "url": "https://github.com/formkit/auto-animate",
+    "descricao": "Utilitário que anima sozinho adição, remoção e reordenação de itens numa lista com uma linha de configuração.",
+    "categoria": "animacao",
+    "o_que_aproveitar": [
+      "Feedback visual em listas e filtros sem escrever animação",
+      "Funciona em React, Vue e JS puro"
+    ],
+    "stack": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-24",
+    "tags": [
+      "motion",
+      "listas",
+      "vue",
+      "react"
+    ]
+  },
+  {
+    "id": "rive-app-rive-wasm",
+    "repo": "rive-app/rive-wasm",
+    "url": "https://github.com/rive-app/rive-wasm",
+    "descricao": "Runtime web do Rive, que toca animações interativas com máquina de estados criadas no editor do Rive.",
+    "categoria": "animacao",
+    "o_que_aproveitar": [
+      "Ilustrações animadas que reagem a hover, clique e estado (mascotes, ícones vivos)",
+      "Alternativa interativa ao Lottie, com arquivos leves"
+    ],
+    "stack": [
+      "JavaScript",
+      "WebAssembly"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-02",
+    "tags": [
+      "motion",
+      "ilustracao",
+      "interativo"
+    ]
+  },
+  {
+    "id": "lucide-icons-lucide",
+    "repo": "lucide-icons/lucide",
+    "url": "https://github.com/lucide-icons/lucide",
+    "descricao": "Conjunto de ícones em traço consistente, padrão do shadcn, com pacotes para React, Vue e outros.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Grade e espessura de traço uniformes, bom padrão de consistência",
+      "Pacotes oficiais para React e Vue"
+    ],
+    "stack": [
+      "SVG",
+      "TypeScript"
+    ],
+    "licenca": "ISC",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-02",
+    "tags": [
+      "icones",
+      "react",
+      "vue"
+    ]
+  },
+  {
+    "id": "tabler-tabler-icons",
+    "repo": "tabler/tabler-icons",
+    "url": "https://github.com/tabler/tabler-icons",
+    "descricao": "Milhares de ícones SVG em traço e preenchidos, em grade de 24px.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Volume grande: costuma ter o ícone de nicho que falta em outros conjuntos",
+      "Versões outline e filled do mesmo ícone"
+    ],
+    "stack": [
+      "SVG"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-01",
+    "tags": [
+      "icones"
+    ]
+  },
+  {
+    "id": "phosphor-icons-core",
+    "repo": "phosphor-icons/core",
+    "url": "https://github.com/phosphor-icons/core",
+    "descricao": "Família de ícones com seis pesos (thin a fill e duotone) no mesmo desenho.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Pesos variados do mesmo ícone para casar com a tipografia do projeto",
+      "Estilo duotone que foge do visual de ícone padrão"
+    ],
+    "stack": [
+      "SVG"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-01-06",
+    "tags": [
+      "icones",
+      "duotone"
+    ]
+  },
+  {
+    "id": "tailwindlabs-heroicons",
+    "repo": "tailwindlabs/heroicons",
+    "url": "https://github.com/tailwindlabs/heroicons",
+    "descricao": "Ícones SVG da equipe do Tailwind em versões outline, solid, mini e micro.",
+    "categoria": "ui-kit",
+    "o_que_aproveitar": [
+      "Tamanhos pensados para cada contexto (24, 20, 16px)",
+      "Pacotes para React e Vue"
+    ],
+    "stack": [
+      "SVG"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-05-12",
+    "tags": [
+      "icones",
+      "tailwind"
+    ]
+  },
+  {
+    "id": "iconify-iconify",
+    "repo": "iconify/iconify",
+    "url": "https://github.com/iconify/iconify",
+    "descricao": "Framework que dá acesso unificado a mais de 200 mil ícones de dezenas de conjuntos abertos.",
+    "categoria": "tooling",
+    "o_que_aproveitar": [
+      "Um só componente para usar ícones de qualquer conjunto, carregando só os usados",
+      "Busca centralizada para comparar o mesmo ícone em estilos diferentes"
+    ],
+    "stack": [
+      "TypeScript",
+      "SVG"
+    ],
+    "licenca": null,
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-25",
+    "tags": [
+      "icones",
+      "tooling"
+    ]
+  },
+  {
+    "id": "boringdesigners-boring-avatars",
+    "repo": "boringdesigners/boring-avatars",
+    "url": "https://github.com/boringdesigners/boring-avatars",
+    "descricao": "Gerador de avatares SVG abstratos a partir de um nome, com paleta configurável.",
+    "categoria": "componente",
+    "o_que_aproveitar": [
+      "Avatar padrão gerado a partir do nome, em vez de silhueta cinza",
+      "Paleta do projeto aplicada aos avatares"
+    ],
+    "stack": [
+      "React",
+      "SVG"
+    ],
+    "licenca": "MIT",
+    "uso": "referencia-visual",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-06-19",
+    "tags": [
+      "ilustracao",
+      "avatar"
+    ]
+  },
+  {
+    "id": "anthropics-skills",
+    "repo": "anthropics/skills",
+    "url": "https://github.com/anthropics/skills",
+    "descricao": "Repositório oficial de skills da Anthropic, incluindo a skill frontend-design para direção visual intencional.",
+    "categoria": "tooling",
+    "o_que_aproveitar": [
+      "Skill frontend-design: obriga a ancorar o visual no assunto do projeto antes de codar",
+      "Formato de skill (SKILL.md) como modelo para skills de design próprias"
+    ],
+    "onde_olhar": [
+      {
+        "caminho": "skills/frontend-design/SKILL.md",
+        "nota": "skill de direção visual"
+      }
+    ],
+    "stack": [
+      "Markdown"
+    ],
+    "licenca": null,
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-01",
+    "tags": [
+      "ia",
+      "skills",
+      "claude"
+    ]
+  },
+  {
+    "id": "pbakaus-impeccable",
+    "repo": "pbakaus/impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "descricao": "Skill para agentes de código com comandos de design (critique, polish, bolder) e um detector de tiques de AI slop.",
+    "categoria": "tooling",
+    "o_que_aproveitar": [
+      "Lista de tiques de interface gerada por IA para evitar (fonte única, gradientes, cards dentro de cards)",
+      "Fluxo init gera PRODUCT.md e DESIGN.md que os outros comandos leem",
+      "Comandos focados em um alvo (uma seção) em vez da página inteira"
+    ],
+    "stack": [
+      "Markdown",
+      "JavaScript"
+    ],
+    "licenca": "Apache-2.0",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-02",
+    "tags": [
+      "ia",
+      "skills",
+      "anti-slop"
+    ]
+  },
+  {
+    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "descricao": "Skill de IA com base de estilos, paletas, pares de fonte e regras de UX para gerar interfaces em vários frameworks.",
+    "categoria": "tooling",
+    "o_que_aproveitar": [
+      "Base pesquisável de estilos e paletas por tipo de produto",
+      "Regras de UX aplicadas na geração"
+    ],
+    "stack": [
+      "Markdown",
+      "Python"
+    ],
+    "licenca": "MIT",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-02",
+    "tags": [
+      "ia",
+      "skills"
+    ]
+  },
+  {
+    "id": "voltagent-awesome-design-md",
+    "repo": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "descricao": "Coleção de arquivos DESIGN.md extraídos de sites reais para agentes de IA seguirem uma linguagem visual.",
+    "categoria": "design-system",
+    "o_que_aproveitar": [
+      "Formato DESIGN.md: design system em texto que o agente lê antes de gerar UI",
+      "Exemplos de como descrever tokens, tipografia e regras de layout em markdown"
+    ],
+    "stack": [
+      "Markdown"
+    ],
+    "licenca": "MIT",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-03",
+    "tags": [
+      "ia",
+      "design-md",
+      "design-system"
+    ]
+  },
+  {
+    "id": "vercel-labs-agent-skills",
+    "repo": "vercel-labs/agent-skills",
+    "url": "https://github.com/vercel-labs/agent-skills",
+    "descricao": "Skills da Vercel para agentes, com a skill web-design-guidelines que audita UI contra mais de 100 regras.",
+    "categoria": "tooling",
+    "o_que_aproveitar": [
+      "Skill de revisão de UI (acessibilidade, foco, formulários) para rodar antes de entregar",
+      "Regras de performance React organizadas por impacto"
+    ],
+    "stack": [
+      "Markdown"
+    ],
+    "licenca": null,
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-20",
+    "tags": [
+      "ia",
+      "skills",
+      "auditoria"
+    ]
+  },
+  {
+    "id": "google-labs-code-stitch-skills",
+    "repo": "google-labs-code/stitch-skills",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "descricao": "Skills e plugins para usar o Google Stitch a partir de agentes de código via MCP.",
+    "categoria": "tooling",
+    "o_que_aproveitar": [
+      "Ponte entre gerador visual (Stitch) e agente de código",
+      "Uso do DESIGN.md para levar regras visuais entre ferramentas"
+    ],
+    "stack": [
+      "Markdown"
+    ],
+    "licenca": "Apache-2.0",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-12-01",
+    "tags": [
+      "ia",
+      "skills",
+      "stitch"
+    ]
+  },
+  {
+    "id": "referodesign-refero-skill",
+    "repo": "referodesign/refero_skill",
+    "url": "https://github.com/referodesign/refero_skill",
+    "descricao": "Skill de design que exige pesquisa de referências reais (via Refero) antes de criar qualquer tela.",
+    "categoria": "tooling",
+    "o_que_aproveitar": [
+      "Regra de pesquisa antes do design, com referências nomeadas",
+      "Portões de qualidade contra a média genérica de referências"
+    ],
+    "stack": [
+      "Markdown"
+    ],
+    "licenca": "MIT",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-11-25",
+    "tags": [
+      "ia",
+      "skills",
+      "anti-slop",
+      "pesquisa"
+    ]
+  },
+  {
+    "id": "vercel-labs-web-interface-guidelines",
+    "repo": "vercel-labs/web-interface-guidelines",
+    "url": "https://github.com/vercel-labs/web-interface-guidelines",
+    "descricao": "Lista viva de decisões de interface (interação, animação, layout, conteúdo, formulários) que separam UI cuidada de UI genérica.",
+    "categoria": "arquitetura",
+    "o_que_aproveitar": [
+      "Regras de interação: foco visível, alvo de toque mínimo, não bloquear colar ou zoom",
+      "Regras de animação: respeitar reduced motion, animar só transform e opacity, animação interrompível",
+      "Estado na URL (filtros, abas, paginação) para compartilhar e voltar"
+    ],
+    "stack": [
+      "Markdown"
+    ],
+    "licenca": "MIT",
+    "uso": "aprender",
+    "status": "salvo",
+    "verificado_em": "2026-12-02",
+    "estrelas": null,
+    "ultimo_commit": "2026-10-05",
+    "tags": [
+      "guidelines",
+      "anti-slop",
+      "acessibilidade"
+    ]
+  }
+]

@@ -987,6 +987,87 @@
       {
         "hex": "#313EB7",
         "nome": "azul anil",
+    "id": "navegacao-tab-bar-flutuante-pilula-avatar",
+    "titulo": "Tab bar inferior flutuante em pílula com avatar do usuário como última aba",
+    "arquivo": "refs/navegacao-tab-bar-flutuante-pilula-avatar.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "barra de abas destacada da borda inferior, com margem lateral e cantos totalmente arredondados",
+      "superfície translúcida com desfoque do conteúdo que rola por baixo",
+      "aba ativa marcada por cápsula de fundo mais claro, não por cor de acento",
+      "quatro abas com ícone de traço em cima e rótulo curto embaixo",
+      "avatar do perfil no lugar do ícone da última aba",
+      "rótulos inativos em cinza médio, ativo em branco"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto puro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#3C3A38",
+        "nome": "grafite quente translúcido",
+    "id": "hero-campanha-sazonal-personagem-recortado",
+    "titulo": "Hero de campanha sazonal com personagem em adesivo sobre cenário fotográfico",
+    "arquivo": "refs/hero-campanha-sazonal-personagem-recortado.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "hero",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "campanha sazonal adesivada",
+    "vocabulario": [
+      "personagem ilustrado recortado com contorno claro grosso, como adesivo colado sobre a foto",
+      "cenário fotográfico escuro com luzes quentes desfocadas nas laterais",
+      "título em caixa alta de grotesca extralarga, peso máximo, em duas linhas coladas",
+      "frase de apoio curta acima do título, em itálico leve com um trecho em negrito",
+      "chevron fino apontando para baixo como convite à rolagem",
+      "indicadores de carrossel em pontos, o ativo alongado em pílula",
+      "botão circular flutuante de cor de acento no canto inferior direito, com contador"
+    ],
+    "paleta": [
+      {
+        "hex": "#1B2125",
+        "nome": "azul-noite quase preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#313B45",
+        "nome": "azul grafite",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#979797",
+        "nome": "cinza médio",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#D12F26",
+        "nome": "vermelho de marca",
+        "hex": "#B4ABB0",
+        "nome": "cinza rosado de neve",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#F24405",
+        "nome": "laranja vivo",
         "papel": "acento"
       }
     ],
@@ -1081,6 +1162,244 @@
       {
         "hex": "#313EB7",
         "nome": "azul anil",
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "rótulos das abas em ~11–12pt regular; nenhum peso extra no ativo, a diferença vem da cor do texto e da cápsula"
+    },
+    "layout": "Barra flutuante centralizada a ~24px do fundo, largura total menos margens, quatro colunas iguais sobre o conteúdo que continua rolando por trás.",
+    "assinatura": "O avatar do usuário como aba — 'Minha área' vira um rosto, não um ícone genérico de pessoa.",
+    "por_que_funciona": [
+      "Flutuar a barra deixa o conteúdo rolar por baixo, então a tela parece maior sem esconder a navegação",
+      "O estado ativo por cápsula de fundo funciona sem cor de acento, sobrando o acento para ações e selos",
+      "O avatar como aba personaliza a área da conta e é reconhecido mais rápido que um ícone",
+      "Quatro abas com rótulo cabem no polegar e evitam o menu hambúrguer"
+    ],
+    "quando_usar": "Apps e sites mobile com 3 a 5 seções principais e área do usuário logado.",
+    "quando_evitar": "Fluxos lineares (checkout, cadastro) e telas com formulário longo — a barra rouba altura e distrai do passo atual.",
+    "guardrails": {
+      "sempre": [
+        "alvo de toque de cada aba ≥ 44px",
+        "padding inferior no conteúdo igual à altura da barra mais a área segura, para o último item não ficar escondido",
+        "estado ativo indicado por forma e por texto, não só por cor",
+        "esconder a barra no checkout"
+      ],
+      "nunca": [
+        "mais de 5 abas",
+        "aba sem rótulo de texto",
+        "cor de acento no fundo da barra",
+        "barra opaca sem desfoque cobrindo conteúdo importante"
+      ]
+    },
+    "prompt_imagem": "Close-up of a floating rounded navigation capsule hovering above a dark scrolling content grid, frosted translucent surface with soft background blur, four evenly spaced thin-line icons, one segment highlighted with a slightly lighter inner capsule, a small circular portrait placeholder as the last icon, deep black background, soft ambient light, 16:5 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-inicio-top10",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "app-shell",
+      "tab-bar",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "navegacao-header-titulo-acoes-chips-filtro",
+    "titulo": "Cabeçalho mobile com título grande, duas ações à direita e chips de filtro rolando",
+    "arquivo": "refs/navegacao-header-titulo-acoes-chips-filtro.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "logo-símbolo colado ao título da seção em display bold grande",
+      "duas ações de ícone de traço alinhadas à direita",
+      "linha de chips contornados com rolagem horizontal",
+      "último chip cortado pela borda direita indicando que há mais",
+      "fundo do cabeçalho herda a tinta do destaque logo abaixo",
+      "sem linha divisória entre cabeçalho e conteúdo"
+    ],
+    "paleta": [
+      {
+        "hex": "#15262B",
+        "nome": "petróleo escuro amostrado do degradê",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#283538",
+        "nome": "petróleo acinzentado do chip",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#3E4546",
+        "nome": "contorno cinza",
+        "papel": "borda"
+      },
+      {
+        "hex": "#D22F27",
+        "nome": "vermelho de marca do símbolo",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "título da seção em ~34pt bold; chips em ~17pt medium; sem caixa alta"
+    },
+    "layout": "Duas faixas: linha de título com ações à direita e, abaixo, trilho de chips que sangra pela borda direita.",
+    "assinatura": "Chips de filtro que sangram pela borda, sobre um fundo tingido pela cor do conteúdo em destaque.",
+    "por_que_funciona": [
+      "O chip cortado na borda é affordance de rolagem horizontal sem seta",
+      "Título grande diz onde o usuário está; o símbolo da marca faz o papel de logo sem ocupar uma linha",
+      "Chips como filtro de primeiro nível evitam uma aba a mais e mantêm o contexto da tela",
+      "A tinta herdada do destaque une cabeçalho e conteúdo sem precisar de divisória"
+    ],
+    "quando_usar": "Telas de catálogo e vitrine em que o usuário refina por categoria sem sair da página.",
+    "quando_evitar": "Quando há mais de ~8 filtros combináveis — aí é caso de painel de filtros (sheet), não de chips.",
+    "guardrails": {
+      "sempre": [
+        "chip selecionado com estado visual além da cor (preenchido vs contornado)",
+        "filtro escolhido refletido na URL",
+        "trilho de chips com rolagem por toque e por teclado",
+        "contraste AA entre texto e o fundo tingido"
+      ],
+      "nunca": [
+        "chips quebrando em várias linhas no celular",
+        "mais de duas ações de ícone no cabeçalho",
+        "fundo tingido em cor saturada atrás de texto pequeno"
+      ]
+    },
+    "prompt_imagem": "Top section of a dark mobile interface, a deep desaturated teal-to-black vertical gradient, a row of rounded outlined filter chips extending past the right edge, two thin-line icons in the top right corner, large empty area on the left for a title, soft matte lighting, 10:3 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-inicio-hero",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "filtros",
+      "chips",
+      "header",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "hero-card-poster-cta-duplo-fundo-tingido",
+    "titulo": "Hero em card de pôster com metadados em linha e dois CTAs empilhados, fundo tingido pela arte",
+    "arquivo": "refs/hero-card-poster-cta-duplo-fundo-tingido.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "hero",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "card de pôster vertical com cantos arredondados e contorno fino translúcido",
+      "título como logotipo sobre a arte, ocupando a largura do card",
+      "linha de metadados separados por ponto médio, primeiro item em bold",
+      "CTA primário sólido de largura total com ícone",
+      "CTA secundário translúcido de largura total logo abaixo",
+      "degradê da página tingido pela cor dominante da arte do destaque",
+      "próxima seção começa visível abaixo do card"
+    ],
+    "paleta": [
+      {
+        "hex": "#050B0C",
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans geométrica; a frase de apoio alterna itálico leve e negrito no mesmo trecho",
+      "observacao": "Salto de escala de cerca de 3x entre a frase de apoio e o título; título sem tracking aberto, em duas linhas de mesmo comprimento aproximado.",
+      "confianca": "baixa"
+    },
+    "layout": "Banner de largura total: personagem à esquerda, bloco de texto à direita alinhado a um eixo central, cabeçalho opaco acima.",
+    "assinatura": "O personagem da marca como adesivo de contorno grosso colado em foto de cenário, trazendo a marca para dentro da campanha.",
+    "por_que_funciona": [
+      "O contorno claro contínuo separa a ilustração de um fundo fotográfico cheio de detalhe, sem precisar de painel atrás dela",
+      "A metade livre do quadro fica para o texto, então título e frase de apoio leem em segundos mesmo sobre foto",
+      "A regra da campanha vem como frase curta antes do título, de modo que a promessa aparece antes do nome da campanha",
+      "O único elemento saturado fora da arte é o botão flutuante, que fica visível sem entrar na composição do banner"
+    ],
+    "quando_usar": "Marca com personagem ou mascote próprio e campanha sazonal que precisa de ticket maior.",
+    "quando_evitar": "Marca sem ilustração própria com contorno forte: o efeito de adesivo depende da arte.",
+    "guardrails": {
+      "sempre": [
+        "contorno claro contínuo em volta do personagem, com sombra projetada curta",
+        "texto alinhado a um único eixo na metade livre do quadro",
+        "um único acento saturado, reservado ao elemento de ação flutuante"
+      ],
+      "nunca": [
+        "ilustração sem contorno sobre foto detalhada",
+        "mais de duas linhas de título",
+        "parágrafo corrido sobre a cena",
+        "segundo acento saturado competindo com o botão flutuante"
+      ]
+    },
+    "prompt_imagem": "Night forest in falling snow, dark blue-grey tones, warm out-of-focus string lights as bokeh on the far left and far right, soft light on the snow-covered ground in the foreground, a wide empty area in the right half left clear for a large headline, cinematic 2:1 composition, photographic realism, no people, no text.",
+    "tags": [
+      "dark",
+      "campanha",
+      "sazonal",
+      "mascote",
+      "carrossel"
+    ]
+  },
+  {
+    "id": "hero-foto-espelhada-cta-contornado",
+    "titulo": "Hero de produto com foto espelhada, título de uma palavra e botão só contornado, menu sobre a imagem",
+    "arquivo": "refs/hero-foto-espelhada-cta-contornado.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "hero",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "fotográfico espelhado",
+    "vocabulario": [
+      "mesma foto duplicada em espelho, criando simetria com o texto no eixo central",
+      "rosto parcialmente coberto pelo produto, foco no emblema bordado",
+      "título de uma palavra em caixa alta, grotesca extralarga em peso máximo",
+      "frase de apoio em caixa baixa com tracking aberto acima do título",
+      "botão retangular só com contorno fino e texto, sem preenchimento",
+      "logotipo e menu sobrepostos à foto, sem barra de fundo",
+      "setas laterais nas bordas e pontos de carrossel discretos",
+      "foto escura e dessaturada em que o emblema colorido é o único ponto quente"
+    ],
+    "paleta": [
+      {
+        "hex": "#171817",
+        "nome": "quase preto esverdeado",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#264A52",
+        "nome": "petróleo tirado da arte",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco do CTA e do texto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#3E4546",
+        "nome": "cinza translúcido do CTA secundário",
+        "papel": "borda"
+      },
+      {
+        "hex": "#D43831",
+        "nome": "vermelho de marca no canto do pôster",
         "papel": "acento"
       }
     ],
@@ -1176,6 +1495,102 @@
       {
         "hex": "#313EB7",
         "nome": "azul anil",
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "metadados em ~18pt com o primeiro item em bold; CTAs em ~20pt semibold; o título é imagem, não texto"
+    },
+    "layout": "Card central com margem de ~24px, arte preenchendo o card, bloco de texto e CTAs ancorado no terço inferior sobre a própria arte.",
+    "assinatura": "A página inteira muda de tinta conforme o destaque — o fundo vem da arte, não do tema.",
+    "por_que_funciona": [
+      "O CTA primário claro e cheio contra a arte escura é o elemento de maior contraste da tela, então a ação certa fica óbvia",
+      "Dois CTAs com pesos diferentes (sólido vs translúcido) separam 'agir agora' de 'guardar para depois'",
+      "Metadados em uma linha substituem a descrição longa e mantêm o card limpo",
+      "A tinta herdada da arte faz cada destaque parecer uma capa diferente sem mudar o layout",
+      "Mostrar o começo da próxima seção convida a rolar"
+    ],
+    "quando_usar": "Destaque único na home de catálogo (lançamento, coleção, drop) em mobile.",
+    "quando_evitar": "Quando não há arte forte por item; sem imagem boa, o card vira um bloco escuro vazio.",
+    "guardrails": {
+      "sempre": [
+        "um único hero por tela",
+        "texto sobre a arte com área de proteção em degradê sólido para garantir AA",
+        "CTA primário e secundário com pesos visuais distintos",
+        "cor de fundo extraída da arte e escurecida para manter contraste"
+      ],
+      "nunca": [
+        "carrossel automático no hero",
+        "mais de dois CTAs no card",
+        "descrição longa dentro do card",
+        "CTA primário na mesma cor do fundo tingido"
+      ]
+    },
+    "prompt_imagem": "A tall portrait poster card centered on a dark page, the card filled with a moody low-angle group photograph lit by cold teal light, the surrounding page background tinted by the same teal fading to black, a wide solid light button and a translucent button stacked in the lower third of the card, rounded corners, subtle thin outline around the card, 9:16 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-inicio-hero",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "hero",
+      "cta",
+      "vitrine",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "card-grid-carrossel-pecas-selos-peek",
+    "titulo": "Trilhos horizontais de pôsteres com título de seção, selo na base e próximo card cortado",
+    "arquivo": "refs/card-grid-carrossel-pecas-selos-peek.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "uma linha por categoria com título em bold à esquerda e nenhum 'ver todos'",
+      "cards verticais 2:3 com ~3,3 cards visíveis",
+      "último card cortado pela borda direita",
+      "selo retangular sólido centralizado na base do card",
+      "selo de ranking pequeno no canto superior esquerdo",
+      "gutter estreito entre cards e espaço maior entre trilhos"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto puro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#363432",
+        "nome": "grafite quente do topo",
+        "hex": "#3E3935",
+        "nome": "marrom escuro",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#070707",
+        "nome": "preto do texto em selo claro",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#D23126",
+        "nome": "vermelho do selo",
+        "hex": "#9EA8A5",
+        "nome": "cinza esverdeado",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#F99831",
+        "nome": "laranja de chama",
         "papel": "acento"
       }
     ],
@@ -1270,6 +1685,92 @@
       {
         "hex": "#313EB7",
         "nome": "azul anil",
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "título do trilho em ~28pt bold; selo em ~15pt bold; sem caixa alta"
+    },
+    "layout": "Pilha vertical de trilhos; cada trilho é um título seguido de uma faixa de cards que rola na horizontal e sangra pela borda direita.",
+    "assinatura": "O card que vaza pela borda direita — a tela inteira é feita de 'tem mais aqui'.",
+    "por_que_funciona": [
+      "Cortar o último card mostra que o trilho rola, sem seta nem paginação",
+      "Rolagem vertical entre categorias e horizontal dentro delas cabe muito catálogo numa tela pequena",
+      "O selo na base fica fora do rosto e do título da arte, então não esconde o que identifica o item",
+      "Títulos de trilho funcionam como curadoria: cada linha é uma pergunta respondida"
+    ],
+    "quando_usar": "Vitrines com muitas categorias ou coleções em que a imagem identifica o item.",
+    "quando_evitar": "Quando o usuário precisa comparar itens (preço, tamanho) — aí a grade de 2 colunas com filtros é melhor.",
+    "guardrails": {
+      "sempre": [
+        "mesma proporção de card em todo o trilho",
+        "selo com texto, nunca só cor",
+        "rolagem horizontal operável por teclado e com snap",
+        "no desktop, setas visíveis no hover em vez de depender de arrastar"
+      ],
+      "nunca": [
+        "mais de um selo por card",
+        "selo cobrindo o centro da arte",
+        "rolagem automática dos trilhos",
+        "trilho com menos de 4 itens"
+      ]
+    },
+    "prompt_imagem": "Two horizontal rows of tall portrait cards on a pure black background, each row bleeding off the right edge with the last card cut in half, a small solid rectangular tag centered at the bottom of some cards, narrow gaps between cards, wider gap between rows, flat even lighting, 4:3 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-inicio-carrosseis",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "carrossel",
+      "selo",
+      "vitrine",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "card-grid-ranking-top10-numeral-vazado",
+    "titulo": "Ranking em trilho com numeral gigante vazado atrás de cada pôster",
+    "arquivo": "refs/card-grid-ranking-top10-numeral-vazado.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "numeral de posição em display gigante só com contorno",
+      "pôster sobreposto à metade direita do numeral",
+      "altura do numeral igual à altura do card",
+      "título do trilho com recorte geográfico e temporal",
+      "selo sólido na base do pôster",
+      "trilho horizontal que sangra pela borda direita"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto puro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#353537",
+        "nome": "grafite do topo",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco do contorno e do título",
+        "papel": "texto"
+      },
+      {
+        "hex": "#3C3A38",
+        "nome": "grafite da barra",
+        "papel": "borda"
+      },
+      {
+        "hex": "#D12F26",
+        "nome": "vermelho do selo",
         "papel": "acento"
       }
     ],
@@ -1365,6 +1866,170 @@
       {
         "hex": "#313EB7",
         "nome": "azul anil",
+      "display": "numerais em grotesca geométrica muito pesada, desenhados só com contorno de ~4px",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "numeral com ~470px de altura (a altura do card); título em ~28pt bold"
+    },
+    "layout": "Pares numeral + card lado a lado em faixa horizontal; o card cobre metade do numeral, que fica atrás.",
+    "assinatura": "O número vazado e gigante atrás do pôster — a posição é lida antes do item.",
+    "por_que_funciona": [
+      "Numeral só com contorno ocupa muito espaço sem pesar, então não compete com a arte",
+      "A sobreposição liga número e item sem rótulo extra",
+      "Título com 'onde' e 'quando' (país, hoje) dá credibilidade ao ranking",
+      "O formato é diferente dos outros trilhos, então o ranking se destaca na rolagem sem cor nova"
+    ],
+    "quando_usar": "Listas ordenadas curtas (top 10, mais vendidos da semana) numa vitrine de trilhos.",
+    "quando_evitar": "Listas sem ordem real ou rankings inventados — o formato promete um dado que precisa existir.",
+    "guardrails": {
+      "sempre": [
+        "ranking baseado em dado real e com período declarado no título",
+        "numeral marcado como decorativo e posição dita no texto acessível do card",
+        "no máximo 10 posições"
+      ],
+      "nunca": [
+        "numeral preenchido em cor sólida",
+        "mais de um trilho de ranking por tela",
+        "ranking atualizado sem data"
+      ]
+    },
+    "prompt_imagem": "A horizontal row on a pure black background where huge outlined numerals sit behind tall portrait cards, each card covering the right half of its numeral, thin bright outlines with no fill, cards bleeding off the right edge, flat dark lighting, 2:1 aspect ratio, no readable text besides the outlined numerals, no logo",
+    "grupo_captura": "netflix-ios-inicio-top10",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "ranking",
+      "top10",
+      "vitrine",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "navegacao-sheet-conta-perfis-menu",
+    "titulo": "Sheet de conta com perfil em destaque, troca de perfis e menu em linhas",
+    "arquivo": "refs/navegacao-sheet-conta-perfis-menu.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "folha modal que sobe de baixo com título centralizado e botão fechar circular",
+      "card do perfil ativo com avatar grande quadrado de cantos arredondados e nome em display",
+      "ícone de lápis no canto do card para editar",
+      "fileira de avatares menores com nome abaixo para trocar de perfil",
+      "botão secundário em pílula centralizado",
+      "lista de linhas com ícone de traço, rótulo e chevron",
+      "versão do app em texto cinza no rodapé"
+    ],
+    "paleta": [
+      {
+        "hex": "#232323",
+        "nome": "grafite da folha",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#2D2D2D",
+        "nome": "grafite claro dos cards e linhas",
+        "papel": "superficie"
+      },
+      {
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans larga em minúsculas, com tracking aberto na frase de apoio e no rótulo do botão",
+      "observacao": "Título ocupa cerca de 40% da largura do quadro; frase de apoio e botão em tamanho de corpo, com salto grande de escala para o título.",
+      "confianca": "baixa"
+    },
+    "layout": "Banner de largura total com simetria especular: título, frase de apoio e botão empilhados no eixo central entre as duas metades da foto.",
+    "assinatura": "A foto espelhada: o mesmo retrato duplicado em simetria, com título e botão no eixo entre as duas metades.",
+    "por_que_funciona": [
+      "O espelhamento cria um eixo central natural para título e botão, sem painel ou caixa atrás do texto",
+      "A foto dessaturada faz o emblema colorido virar o ponto focal do produto",
+      "O título de uma palavra nomeia a categoria, então o banner já é a navegação até ela",
+      "O botão só contornado mantém a hierarquia sem competir com o emblema nem com o título"
+    ],
+    "quando_usar": "Banner de acessório ou peça com um detalhe forte (emblema, bordado) fotografado em close.",
+    "quando_evitar": "Produto sem detalhe distintivo ou foto clara, onde o menu sobreposto perde contraste.",
+    "guardrails": {
+      "sempre": [
+        "título e botão no eixo central, entre as duas metades da foto",
+        "texto claro sobre foto escurecida",
+        "um único ponto saturado, no próprio produto",
+        "botão apenas contornado"
+      ],
+      "nunca": [
+        "botão preenchido competindo com o ponto saturado do produto",
+        "texto sobre área clara da foto",
+        "título de duas palavras ou mais no mesmo tamanho",
+        "barra opaca atrás do menu quebrando a foto"
+      ]
+    },
+    "prompt_imagem": "Two mirrored close-up portraits of a person with the lower half of the face visible, wearing a dark baseball cap with a small bright embroidered patch, soft diffused window light, muted desaturated background with blurred green plant leaves, a clear empty space between the two figures for a large one-word headline, wide 2:1 composition, photographic realism, no text.",
+    "tags": [
+      "dark",
+      "fotografico",
+      "acessorio",
+      "carrossel",
+      "menu-sobreposto"
+    ]
+  },
+  {
+    "id": "navegacao-logo-central-faixa-de-menu",
+    "titulo": "Cabeçalho de loja com logo central e menu de categorias em faixa própria",
+    "arquivo": "refs/navegacao-logo-central-faixa-de-menu.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "cabeçalho de marca minimalista",
+    "vocabulario": [
+      "logo em formato de símbolo centralizado na primeira faixa",
+      "busca à esquerda e conta e carrinho à direita, só em ícones de traço fino sem rótulo",
+      "contador do carrinho em círculo pequeno de cor de acento no canto do ícone",
+      "segunda faixa exclusiva para o menu de categorias, centralizado",
+      "cinco itens de menu em caixa mista, peso médio, com espaço largo entre eles",
+      "linha divisória de 1px quase invisível entre as duas faixas",
+      "fundo em cor sólida chapada nas duas faixas"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#BDBDBD",
+        "nome": "cinza claro",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#484848",
+        "nome": "cinza do botão",
+        "papel": "borda"
+      },
+      {
+        "hex": "#1378E7",
+        "nome": "azul de avatar",
+        "hex": "#1A1A1A",
+        "nome": "cinza quase preto",
+        "papel": "borda"
+      },
+      {
+        "hex": "#F24405",
+        "nome": "laranja vivo",
         "papel": "acento"
       }
     ],
@@ -1459,6 +2124,161 @@
       {
         "hex": "#313EB7",
         "nome": "azul anil",
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "nome do perfil em ~56pt heavy; título da folha ~34pt bold; linhas do menu ~24pt semibold"
+    },
+    "layout": "Coluna única dentro de uma folha modal: card do perfil, fileira de perfis, botão, lista de 4 linhas e rodapé.",
+    "assinatura": "O nome do usuário em display enorme — a área da conta parece um cartão de identidade, não um formulário.",
+    "por_que_funciona": [
+      "Folha modal mantém o contexto da tela de trás e fecha com um gesto",
+      "O nome grande confirma 'quem está logado' antes de qualquer ação",
+      "Linhas com ícone + rótulo + chevron deixam claro que cada item abre uma tela nova",
+      "Itens destrutivos (sair) ficam no fim, longe do polegar no topo"
+    ],
+    "quando_usar": "Área do usuário em app mobile: conta, endereços, pedidos, ajuda, sair.",
+    "quando_evitar": "Quando a conta tem muitas seções editáveis na mesma tela — aí vira página com seções, não folha.",
+    "guardrails": {
+      "sempre": [
+        "botão fechar com rótulo acessível e Escape fecha no web",
+        "ação de sair separada e por último",
+        "linhas com altura ≥ 56px",
+        "ícone de link externo quando a linha sai do app"
+      ],
+      "nunca": [
+        "mais de 6 linhas no menu da folha",
+        "ação destrutiva sem confirmação",
+        "avatar como único identificador sem o nome"
+      ]
+    },
+    "prompt_imagem": "A dark modal sheet rising from the bottom of a phone screen, a large rounded square portrait placeholder centered in a lighter rounded card, a row of four smaller rounded square avatars in flat solid colors, a stack of four full-width rounded list rows with thin line icons and chevrons, soft matte charcoal surfaces, 9:17 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-perfis",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "conta",
+      "bottom-sheet",
+      "menu",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+  },
+  {
+    "id": "formulario-configuracoes-lista-agrupada-toggle",
+    "titulo": "Tela de configurações em lista agrupada com toggle, chevron, link externo e barra de armazenamento",
+    "arquivo": "refs/formulario-configuracoes-lista-agrupada-toggle.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "formulario",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "grupos com título em bold e linhas sem fundo próprio",
+      "linha com ícone de traço à esquerda, rótulo e valor atual em cinza embaixo",
+      "três finais de linha: chevron (abre tela), toggle (muda na hora) e seta para fora (abre link)",
+      "toggle grande com trilho preenchido na cor de acento",
+      "barra de uso segmentada com legenda de quadrados coloridos",
+      "título da tela alinhado à esquerda com fechar circular"
+    ],
+    "paleta": [
+      {
+        "hex": "#161616",
+        "nome": "quase preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#4A4A4A",
+        "nome": "cinza da barra de uso",
+      "display": "sem tipografia de display: a marca aparece como símbolo gráfico",
+      "corpo": "sans geométrica de peso médio, caixa mista, tamanho de corpo",
+      "observacao": "Menu em torno de 15px, estimado pelo print; espaçamento horizontal entre itens maior que a largura do espaço de texto comum.",
+      "confianca": "baixa"
+    },
+    "layout": "Duas faixas empilhadas: a primeira (~60px) com marca ao centro e ações nas pontas, a segunda (~50px) só com o menu centralizado.",
+    "assinatura": "Logo-símbolo central com o menu numa faixa separada, deixando a primeira linha só para marca e ações.",
+    "por_que_funciona": [
+      "Separar identidade e navegação em faixas evita que logo, menu e ações disputem a mesma linha",
+      "Um menu de cinco itens cabe em uma linha no desktop sem dropdown nem mega menu",
+      "Ícones sem rótulo liberam o eixo central para a marca",
+      "O contador em cor de acento é o único ponto de cor da barra, então atrai o olhar para o carrinho"
+    ],
+    "quando_usar": "Loja de marca com poucas categorias e identidade forte, onde o catálogo cabe em cinco itens.",
+    "quando_evitar": "Catálogo grande que exige mega menu ou muitos departamentos.",
+    "guardrails": {
+      "sempre": [
+        "marca no eixo central, menu em faixa separada",
+        "ações só como ícones de traço fino, com contador em cor de acento",
+        "divisória de 1px de baixo contraste entre as faixas"
+      ],
+      "nunca": [
+        "mais de seis itens na faixa do menu",
+        "rótulo de texto ao lado dos ícones de ação",
+        "contador sem contraste suficiente contra o fundo",
+        "segunda cor saturada na barra além do contador"
+      ]
+    },
+    "prompt_imagem": "Solid matte black background with a barely visible fine film grain and a single thin dark-grey horizontal hairline across the full width, flat, no gradient, very wide 12:1 strip proportion, no text.",
+    "grupo_captura": "loja-camisetas-categorias",
+    "tags": [
+      "dark",
+      "menu",
+      "cabecalho",
+      "minimalista"
+    ]
+  },
+  {
+    "id": "card-grid-categorias-foto-com-promessa",
+    "titulo": "Grade 2x2 de categorias com foto de fundo, título extralargo e linha de promessa",
+    "arquivo": "refs/card-grid-categorias-foto-com-promessa.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "vitrine fotográfica de categorias",
+    "vocabulario": [
+      "grade 2x2 de cartões largos, de proporção em torno de 2,4:1, com cantos arredondados e vão pequeno entre eles",
+      "foto de produto real em tela cheia em cada cartão, escurecida uniformemente para segurar o texto",
+      "título da categoria centralizado em caixa alta, grotesca extralarga em peso máximo, branco",
+      "duas linhas de promessa em corpo pequeno, centralizadas sob o título",
+      "promessas em frases curtas e secas, no tom de voz da marca, uma diferente por categoria",
+      "fotos em close e com produto dobrado ou empilhado, sem modelo e sem ilustração",
+      "nenhum botão nem preço sobre o cartão"
+    ],
+    "paleta": [
+      {
+        "hex": "#191515",
+        "nome": "marrom quase preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#332929",
+        "nome": "marrom escuro",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#979797",
+        "nome": "cinza médio do valor atual",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#0E7AFA",
+        "nome": "azul do toggle",
+        "hex": "#C4542F",
+        "nome": "terracota vivo",
         "papel": "acento"
       }
     ],
@@ -1500,6 +2320,81 @@
       "problema",
       "comparacao",
       "comunidade"
+      "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
+      "corpo": "a mesma grotesca em peso regular/medium",
+      "confianca": "baixa",
+      "observacao": "título ~34pt bold; títulos de grupo ~26pt bold; rótulo ~20pt regular; valor atual ~17pt em cinza"
+    },
+    "layout": "Lista de coluna única dividida em grupos por espaço vertical e título, sem cards nem linhas divisórias.",
+    "assinatura": "O final de cada linha diz o que o toque faz: chevron abre, toggle muda, seta sai do app.",
+    "por_que_funciona": [
+      "Mostrar o valor atual sob o rótulo evita abrir a tela só para conferir",
+      "O ícone do fim da linha antecipa o resultado do toque, então ninguém sai do app sem querer",
+      "Agrupar por espaço e título dispensa divisórias e cards",
+      "O acento aparece só no toggle ligado, então ele é lido como estado e não como decoração"
+    ],
+    "quando_usar": "Configurações, preferências de notificação e dados da conta em app ou web mobile.",
+    "quando_evitar": "Formulários com digitação (endereço, pagamento) — aqui não há campo de texto.",
+    "guardrails": {
+      "sempre": [
+        "toggle com rótulo associado e estado lido por leitor de tela",
+        "valor atual visível sob o rótulo das opções com várias escolhas",
+        "ícone de link externo em toda linha que sai do app",
+        "ação destrutiva (excluir) sem chevron e com confirmação"
+      ],
+      "nunca": [
+        "toggle para ação que precisa de confirmação",
+        "acento em mais de um tipo de elemento",
+        "card dentro de card para agrupar"
+      ]
+    },
+    "prompt_imagem": "A dark mobile settings screen with grouped list rows, thin line icons on the left, small gray secondary lines under labels, one large toggle switch turned on with a saturated accent track, a thin segmented horizontal usage bar with small square legend markers, generous vertical spacing, near-black matte background, 9:17 aspect ratio, no readable text, no logo",
+    "grupo_captura": "netflix-ios-configuracoes",
+    "tags": [
+      "dark",
+      "mobile-first",
+      "configuracoes",
+      "toggle",
+      "lista",
+      "netflix-ios-2026"
+    ],
+    "briefing_override": null
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans geométrica de peso regular, em corpo pequeno, entrelinha curta",
+      "observacao": "Salto de escala de cerca de 5x entre o título do cartão e a linha de promessa; título e promessa no mesmo eixo central.",
+      "confianca": "baixa"
+    },
+    "layout": "Grade de duas colunas por duas linhas, cartões de mesma proporção, texto centralizado sobre a foto.",
+    "assinatura": "A linha de promessa seca sob cada título de categoria, que faz do cartão uma frase de marca e não só um atalho.",
+    "por_que_funciona": [
+      "Foto mais título gigante nomeia a categoria em um relance, antes de qualquer leitura",
+      "A promessa de duas linhas diferencia categorias parecidas sem exigir abrir a página",
+      "A escurecida uniforme dá contraste estável para o texto, seja qual for a cor do produto na foto",
+      "A proporção larga mantém a grade inteira visível de uma vez em tela de notebook"
+    ],
+    "quando_usar": "Home de loja com 3 a 6 categorias que precisam de proposta própria, não só de nome.",
+    "quando_evitar": "Catálogo com dezenas de categorias ou sem fotografia própria de produto.",
+    "guardrails": {
+      "sempre": [
+        "título e promessa centralizados no mesmo eixo",
+        "foto escurecida o bastante para o texto branco ler em qualquer cartão",
+        "cartões com a mesma proporção e o mesmo raio de canto",
+        "promessa em no máximo duas linhas"
+      ],
+      "nunca": [
+        "preço ou botão sobre o cartão",
+        "foto clara sem escurecimento por baixo do texto",
+        "promessa genérica que serviria a qualquer categoria",
+        "título em duas cores ou com contorno"
+      ]
+    },
+    "prompt_imagem": "Close-up product photography of folded and rolled cotton t-shirts and small accessories arranged edge to edge, darkened evenly with a soft overlay, shallow depth of field, hard side light casting window-blind shadow stripes, wide 2.4:1 crop, photographic realism, no text, no logos.",
+    "grupo_captura": "loja-camisetas-categorias",
+    "tags": [
+      "dark",
+      "categorias",
+      "vitrine",
+      "fotografico"
     ]
   }
 ]
