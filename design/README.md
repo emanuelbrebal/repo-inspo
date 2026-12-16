@@ -104,6 +104,21 @@ Padrões reunidos do Impeccable, das Web Interface Guidelines e da skill fronten
 - **Pesquise antes de desenhar:** 3 a 5 referências reais (Mobbin, Refero, Land-book) com o que cada uma vai emprestar, em vez de pedir "um design moderno".
 - **Revise com régua:** passe a tela por uma auditoria (Impeccable `critique`/`audit` ou web-design-guidelines) antes de dar como pronta.
 
+## E-commerce de moda (referências para a RAPINA)
+
+Verificado em 2026-12-16. Prints da loja Specimen viraram entradas do acervo; a pesquisa de apoio (fornecedor POD, gateway, checkout) está em `docs/ecommerce-rapina-referencias.md`.
+
+| Padrão | O que levar | Entrada do acervo |
+|---|---|---|
+| Hero de campanha com personagem em adesivo | Contorno claro grosso separa a arte da foto; título extralargo em duas linhas | `hero-campanha-sazonal-personagem-recortado` |
+| Hero de produto com foto espelhada | Eixo central para título e botão só contornado; menu sobre a imagem | `hero-foto-espelhada-cta-contornado` |
+| Cabeçalho com logo central e menu em faixa própria | Marca e ações numa linha, cinco categorias na outra, contador em cor de acento | `navegacao-logo-central-faixa-de-menu` |
+| Grade 2x2 de categorias | Foto, título extralargo e uma linha de promessa por categoria | `card-grid-categorias-foto-com-promessa` |
+
+**Lacunas dos prints**: a página de produto, o carrinho e o checkout da Specimen não apareceram; o botão flutuante com contador está nos prints, mas a regra dele não foi confirmada. Os cartões de produto (preço e botão "Comprar") só aparecem cortados no topo de um print e não viraram entrada.
+
+Para a identidade da RAPINA ("VOE ALTO"), levar o mecanismo e não o visual: cor de destino, nome de coleção, personagem e texto saem do projeto, nunca da Specimen.
+
 ## Fora da lista
 
 - `tremorlabs/tremor` (dashboards React): último commit em 2025-10-10, mais de um ano parado.
