@@ -38,6 +38,10 @@ Fontes: [Nike DESIGN.md](https://raw.githubusercontent.com/VoltAgent/awesome-des
 | [Impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0, ~118 mil ★) | separar comandos de direção, revisão e acabamento; detector de tiques de IA | 24 comandos é muito para o dia a dia |
 | [Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines) (MIT) | regras de interação, formulário e performance verificáveis | — |
 | [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | formato de 9 seções para documentar o design de um projeto | — |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) (MIT) | 3 controles (variação, movimento, densidade); texto antes do layout; movimento contido (hover ≤ 2 px, foto 1,02–1,03, sem fade-in ao rolar, sem carrossel automático); conferir de 320 a 1440 px | sorteio de paleta e layout por script; shaders |
+| [UX Heuristics](https://github.com/wondelai/skills) (MIT) | Nielsen + Krug com gravidade 0–4 e nota geral | explicações longas do que o modelo já sabe |
+| Vercel Web Design Guidelines / React Best Practices (MIT) | auditoria de interface e regras de performance de React | foco em Next.js |
+| AccessLint, Bencium UX, Refactoring UI | checagens separadas de contraste e uso de cor; modo controlado × inovador; auditoria de hierarquia e espaço | servidores e referências longas |
 
 ## 5. Regras que viraram skill
 
@@ -48,3 +52,10 @@ Fontes: [Nike DESIGN.md](https://raw.githubusercontent.com/VoltAgent/awesome-des
 5. Cor de destaque com um papel só; estado (erro, promo) com token próprio.
 6. Estados (carregando, vazio, erro) desenhados antes de dar como pronto.
 7. Limites de clareza: 1 ação primária, frase ≤ 15 palavras, ≤ 7 opções sem busca, 1 selo por card.
+
+## 6. Rodada 2 (16/12): usabilidade, mobile e acessibilidade
+
+Viraram três skills do claude-kit com scripts testados:
+- **usabilidade:** contar telas, ações, campos, decisões, esperas e becos por tarefa; custo de interação ([NN/g](https://www.nngroup.com/articles/interaction-cost-definition/)); 10 tarefas de referência de loja.
+- **responsivo-mobile:** capturas em 320 · 375 · 768 · 1024 · 1440 px; 320 px é o mínimo de reflow da WCAG ([W3C 1.4.10](https://www.w3.org/WAI/WCAG22/Understanding/reflow)).
+- **acessibilidade:** WCAG 2.2 AA ([novidades](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/)), alvo mínimo de 24 px, contraste calculado, alt pela [árvore do W3C](https://www.w3.org/WAI/tutorials/images/decision-tree/), legendas.
