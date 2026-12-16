@@ -987,87 +987,6 @@
       {
         "hex": "#313EB7",
         "nome": "azul anil",
-    "id": "navegacao-tab-bar-flutuante-pilula-avatar",
-    "titulo": "Tab bar inferior flutuante em pílula com avatar do usuário como última aba",
-    "arquivo": "refs/navegacao-tab-bar-flutuante-pilula-avatar.webp",
-    "capturado_em": "2026-12-11",
-    "fonte": {
-      "url": null,
-      "autor": null,
-      "produto": "Netflix (app iOS, versão 26.9.0)"
-    },
-    "categoria": "navegacao",
-    "tipo_produto": "app mobile",
-    "familia_estetica": "streaming escuro nativo",
-    "vocabulario": [
-      "barra de abas destacada da borda inferior, com margem lateral e cantos totalmente arredondados",
-      "superfície translúcida com desfoque do conteúdo que rola por baixo",
-      "aba ativa marcada por cápsula de fundo mais claro, não por cor de acento",
-      "quatro abas com ícone de traço em cima e rótulo curto embaixo",
-      "avatar do perfil no lugar do ícone da última aba",
-      "rótulos inativos em cinza médio, ativo em branco"
-    ],
-    "paleta": [
-      {
-        "hex": "#000000",
-        "nome": "preto puro",
-        "papel": "fundo"
-      },
-      {
-        "hex": "#3C3A38",
-        "nome": "grafite quente translúcido",
-    "id": "hero-campanha-sazonal-personagem-recortado",
-    "titulo": "Hero de campanha sazonal com personagem em adesivo sobre cenário fotográfico",
-    "arquivo": "refs/hero-campanha-sazonal-personagem-recortado.webp",
-    "capturado_em": "2026-12-16",
-    "fonte": {
-      "url": null,
-      "autor": null,
-      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
-    },
-    "categoria": "hero",
-    "tipo_produto": "e-commerce",
-    "familia_estetica": "campanha sazonal adesivada",
-    "vocabulario": [
-      "personagem ilustrado recortado com contorno claro grosso, como adesivo colado sobre a foto",
-      "cenário fotográfico escuro com luzes quentes desfocadas nas laterais",
-      "título em caixa alta de grotesca extralarga, peso máximo, em duas linhas coladas",
-      "frase de apoio curta acima do título, em itálico leve com um trecho em negrito",
-      "chevron fino apontando para baixo como convite à rolagem",
-      "indicadores de carrossel em pontos, o ativo alongado em pílula",
-      "botão circular flutuante de cor de acento no canto inferior direito, com contador"
-    ],
-    "paleta": [
-      {
-        "hex": "#1B2125",
-        "nome": "azul-noite quase preto",
-        "papel": "fundo"
-      },
-      {
-        "hex": "#313B45",
-        "nome": "azul grafite",
-        "papel": "superficie"
-      },
-      {
-        "hex": "#FFFFFF",
-        "nome": "branco",
-        "papel": "texto"
-      },
-      {
-        "hex": "#979797",
-        "nome": "cinza médio",
-        "papel": "texto-secundario"
-      },
-      {
-        "hex": "#D12F26",
-        "nome": "vermelho de marca",
-        "hex": "#B4ABB0",
-        "nome": "cinza rosado de neve",
-        "papel": "texto-secundario"
-      },
-      {
-        "hex": "#F24405",
-        "nome": "laranja vivo",
         "papel": "acento"
       }
     ],
@@ -1162,6 +1081,817 @@
       {
         "hex": "#313EB7",
         "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Título da página em ~58px condensado; título do card ~27px condensado; corpo 16px; metadados 14px em cinza; contagens em algarismos tabulares."
+    },
+    "layout": "Cabeçalho com eyebrow, título e CTA à direita; fila de filtros em pílula; grade de cards em duas colunas no desktop e uma no celular.",
+    "assinatura": "O selo de urgência como pílula colorida com borda escura do mesmo tom, ícone e palavra, e a máscara no lugar do rosto de quem publicou anônimo.",
+    "por_que_funciona": [
+      "Urgência carrega três sinais (cor, ícone, palavra), então continua legível para daltônicos e em telas sem cor",
+      "A borda escura do mesmo tom dá contorno de 3:1 ao selo claro sobre branco, o que só a cor de preenchimento não garantiria",
+      "A máscara única identifica o anonimato sem gerar avatar a partir de dado do autor, então não vaza identidade",
+      "Filtros com contagem mostram o volume antes do clique e evitam a tela vazia como resposta"
+    ],
+    "quando_usar": "Feeds de ocorrências, chamados ou avisos em que cada item tem gravidade e pode ser anônimo.",
+    "quando_evitar": "Feeds de conteúdo editorial ou social, em que imagem e engajamento importam mais que gravidade.",
+    "guardrails": {
+      "sempre": [
+        "cor de status acompanhada de ícone e palavra",
+        "borda escura no selo quando o preenchimento é claro",
+        "mesma máscara para todos os anônimos",
+        "item resolvido com borda tracejada e título na cor de texto secundário, indo para o fim"
+      ],
+      "nunca": [
+        "status indicado só por cor",
+        "avatar gerado (iniciais, cor, identicon) a partir do autor anônimo",
+        "sombra difusa nos cards",
+        "mais de um selo colorido por card"
+      ]
+    },
+    "prompt_imagem": "A grid of plain light-surface rounded cards with thick light-gray outlines on a very light cool background with a faint static dot grid, each card holding a small pill-shaped status badge with a darker outline of the same hue in the top right corner, bold condensed headline bars, thin line icons, flat lighting, no shadows, top-down orthographic view, 4:3 aspect ratio",
+    "briefing_override": null,
+    "tags": [
+      "light",
+      "feed",
+      "status",
+      "anonimato",
+      "acessivel",
+      "comunidade"
+    ]
+  },
+  {
+    "id": "formulario-passos-previa-ao-vivo-anonimato",
+    "titulo": "Formulário em quatro passos com barra segmentada e prévia ao vivo do card",
+    "arquivo": "refs/formulario-passos-previa-ao-vivo-anonimato.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/43",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (redesenho do interior do app)"
+    },
+    "categoria": "formulario",
+    "tipo_produto": "saas",
+    "familia_estetica": "grotesca condensada utilitária",
+    "vocabulario": [
+      "barra de progresso em quatro segmentos com o rótulo de cada passo embaixo",
+      "título do passo como pergunta em display condensado",
+      "passos concluídos viram links de volta com a palavra feito",
+      "coluna lateral com o card final renderizado a partir do que já foi digitado",
+      "interruptor de anonimato com descrição e frase de estado logo abaixo",
+      "rodapé do formulário com voltar contornado à esquerda e avançar preenchido à direita",
+      "botão de avançar que nomeia o próximo passo"
+    ],
+    "paleta": [
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#D9D9D9",
+        "nome": "cinza claro",
+        "papel": "borda"
+      },
+      {
+        "hex": "#4A4A4A",
+        "nome": "cinza grafite",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Pergunta do passo em ~58px condensado; rótulos 16px negrito; ajuda e estado em 14px cinza; eyebrow 'passo 4 de 4' em caixa alta."
+    },
+    "layout": "Duas colunas flexíveis: formulário em card de superfície (cresce) e prévia do card final (mínimo de 340px), que desce para baixo do formulário no celular.",
+    "assinatura": "A prévia ao vivo mostrando exatamente como o aviso vai aparecer para os vizinhos, inclusive a troca do nome pela máscara quando o anonimato liga.",
+    "por_que_funciona": [
+      "Uma pergunta por passo reduz a carga de leitura e transforma o título em instrução",
+      "A prévia resolve a dúvida do anonimato com o próprio resultado, sem texto explicando",
+      "O botão que nomeia o próximo passo diz o que vem a seguir, e o voltar contornado não compete com ele",
+      "Validar por passo e voltar ao passo do primeiro erro do servidor evita o erro escondido em etapa anterior"
+    ],
+    "quando_usar": "Publicação, cadastro ou denúncia com 3 a 5 grupos de campos e um resultado que pode ser pré-visualizado.",
+    "quando_evitar": "Formulários de um só grupo ou de edição rápida, em que os passos só adicionam cliques.",
+    "guardrails": {
+      "sempre": [
+        "foco vai para o título ao trocar de passo",
+        "resumo do que falta no topo do passo quando há erro",
+        "prévia usa o mesmo componente da tela final",
+        "passos concluídos clicáveis para voltar"
+      ],
+      "nunca": [
+        "avançar sem validar o passo atual",
+        "prévia com dado que o leitor final não veria",
+        "mais de cinco passos",
+        "animação de deslize entre passos com prefers-reduced-motion ligado"
+      ]
+    },
+    "prompt_imagem": "A clean product UI composition on a very light cool background with a faint static dot grid: a large light-surface rounded panel on the left with a four-segment progress bar across the top, half the segments filled with a solid saturated color, and a smaller light-surface card on the right floating level with it, flat even lighting, no shadows, generous empty space, 16:9 aspect ratio",
+    "briefing_override": null,
+    "tags": [
+      "light",
+      "wizard",
+      "multi-step",
+      "preview",
+      "anonimato",
+      "acessivel"
+    ]
+  },
+  {
+    "id": "dashboard-bento-moderacao-filtros-fila",
+    "titulo": "Painel de moderação em bento grid cujos blocos filtram a fila abaixo",
+    "arquivo": "refs/dashboard-bento-moderacao-filtros-fila.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/43",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (redesenho do interior do app)"
+    },
+    "categoria": "dashboard",
+    "tipo_produto": "admin dashboard",
+    "familia_estetica": "grotesca condensada utilitária",
+    "vocabulario": [
+      "bento grid de quatro colunas com bloco principal ocupando duas",
+      "número gigante em display condensado alinhado à direita do rótulo",
+      "bloco de alerta com borda e título na cor de erro, sem preenchimento",
+      "bloco de atalho em cor primária chapada com seta",
+      "blocos que funcionam como filtro com estado pressionado por contorno externo na cor do texto",
+      "fila de cards logo abaixo, com o título trocando conforme o bloco ativo"
+    ],
+    "paleta": [
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#D9D9D9",
+        "nome": "cinza claro",
+        "papel": "borda"
+      },
+      {
+        "hex": "#B73133",
+        "nome": "vermelho tijolo",
+        "papel": "borda"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Número principal ~88px condensado, secundários 48–64px; rótulos 16px negrito; algarismos tabulares."
+    },
+    "layout": "Saudação e CTA no topo; bento 2+1+1 na primeira linha e 2+2 na segunda; fila de moderação em grade de cards abaixo.",
+    "assinatura": "Os blocos do bento são os próprios filtros da fila: clicar no número troca a lista e marca o bloco com um contorno externo na cor do texto.",
+    "por_que_funciona": [
+      "Juntar métrica e filtro num só elemento elimina a barra de filtros e leva do número direto aos itens",
+      "O contorno externo como estado pressionado funciona sobre qualquer cor de bloco, inclusive o de alerta",
+      "Variar a ênfase (contorno de erro, cor chapada, superfície neutra) hierarquiza os blocos sem gráfico",
+      "Os números são calculados da mesma lista exibida, então métrica e fila nunca divergem"
+    ],
+    "quando_usar": "Painéis de moderação ou suporte com poucas filas, em que o operador começa sempre por 'o que está aberto'.",
+    "quando_evitar": "Dashboards analíticos com séries temporais, em que o número precisa de contexto de tendência.",
+    "guardrails": {
+      "sempre": [
+        "bloco filtrante como botão com aria-pressed",
+        "um único bloco em cor chapada (o atalho que sai da tela)",
+        "rótulo em texto ao lado de cada número",
+        "fila com título que diz qual filtro está ativo"
+      ],
+      "nunca": [
+        "gráfico decorativo dentro do bloco",
+        "dois blocos em cor chapada",
+        "número sem rótulo",
+        "estado ativo indicado só por mudança de cor"
+      ]
+    },
+    "prompt_imagem": "A bento grid of rounded rectangles on a very light cool background with a faint static dot grid, one wide light-surface tile with an oversized bold condensed numeral, one tile outlined in a warning tone, one tile filled with a solid saturated color and a small arrow, two wide light-surface tiles below, flat lighting, no shadows, no charts, orthographic top-down view, 16:9 aspect ratio",
+    "briefing_override": null,
+    "tags": [
+      "light",
+      "admin",
+      "moderacao",
+      "bento",
+      "kpi",
+      "acessivel"
+    ]
+  },
+  {
+    "id": "hero-avisos-presos-tachinha-cards-do-produto",
+    "titulo": "Hero com os cards reais do produto presos por tachinha, como papel no mural",
+    "arquivo": "refs/hero-avisos-presos-tachinha-cards-do-produto.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/45",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (landing nova)"
+    },
+    "categoria": "hero",
+    "tipo_produto": "landing page",
+    "familia_estetica": "mural de avisos",
+    "vocabulario": [
+      "título em display condensado de cinco palavras ocupando metade da largura",
+      "componentes reais da interface usados como ilustração, sem mockup de dispositivo",
+      "cards com leve inclinação alternada entre -2,5° e +2°",
+      "tachinha circular com brilho no topo de cada card",
+      "um card em borda tracejada mostrando o estado concluído",
+      "fundo com grade de pontos parada fazendo as vezes de mural",
+      "entrada única dos cards em sequência ao carregar, de cima para a posição final"
+    ],
+    "paleta": [
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#B73133",
+        "nome": "vermelho tijolo",
+        "papel": "borda"
+      },
+      {
+        "hex": "#F39735",
+        "nome": "laranja",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Título em ~86px condensado com entrelinha 0,95; corpo 18px; títulos dos cards em ~23px condensado."
+    },
+    "layout": "Duas colunas 6:5: texto, CTAs e nota à esquerda; à direita uma grade de 2 colunas com um card largo em cima e dois embaixo, desalinhados.",
+    "assinatura": "Os cards do próprio produto pregados com tachinha e inclinados, transformando a interface na ilustração do hero.",
+    "por_que_funciona": [
+      "Mostrar o componente real explica o produto mais rápido que uma ilustração e não envelhece quando a UI muda, porque é a mesma",
+      "A inclinação e a tachinha trazem o objeto físico (mural do hall) sem textura nem foto, então o peso da página continua leve",
+      "Os três cards já demonstram os estados principais (aberto, anônimo, resolvido) antes de qualquer texto",
+      "Uma única animação de entrada concentra o movimento no momento de chegada e deixa o resto da página quieto"
+    ],
+    "quando_usar": "Landing de produto cuja unidade de conteúdo é um card (aviso, tarefa, ticket, anúncio) e tem um equivalente físico conhecido.",
+    "quando_evitar": "Produtos cuja tela principal é densa (tabelas, gráficos), em que recortar componentes inclinados vira ruído.",
+    "guardrails": {
+      "sempre": [
+        "cards renderizados com o mesmo componente da aplicação",
+        "inclinação de no máximo 3° e alternando o sentido",
+        "animação de entrada desligada com prefers-reduced-motion",
+        "título continua legível sem os cards no celular, que descem para baixo do texto"
+      ],
+      "nunca": [
+        "mockup de notebook ou celular em volta dos cards",
+        "sombra difusa grande que faça os cards flutuarem longe do mural",
+        "animação contínua ou em loop nos cards",
+        "mais de quatro cards no hero"
+      ]
+    },
+    "prompt_imagem": "Three paper-like notice cards pinned to a pale cool-toned board with a faint static dot grid, each held by a small glossy round pushpin at the top center, slightly tilted in alternating directions, one card with a dashed outline, soft short contact shadows, flat even daylight, generous empty space on the left half for a large condensed headline, 16:9 aspect ratio",
+    "briefing_override": null,
+    "grupo_captura": "landing-comunidade-alerta-quadro-de-avisos",
+    "tags": [
+      "light",
+      "landing",
+      "hero",
+      "produto-como-ilustracao",
+      "comunidade"
+    ]
+  },
+  {
+    "id": "landing-chat-que-apaga-o-aviso-vs-card-fixo",
+    "titulo": "Seção de problema: conversa que empurra o aviso para fora ao lado do card que fica",
+    "arquivo": "refs/landing-chat-que-apaga-o-aviso-vs-card-fixo.webp",
+    "capturado_em": "2026-12-02",
+    "fonte": {
+      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/45",
+      "autor": "Emanuel Brebal",
+      "produto": "ComunidadeAlerta (landing nova)"
+    },
+    "categoria": "landing-completa",
+    "tipo_produto": "landing page",
+    "familia_estetica": "mural de avisos",
+    "vocabulario": [
+      "réplica neutra de conversa em grupo, sem marca de mensageiro",
+      "máscara de opacidade no topo da conversa apagando a primeira mensagem",
+      "card fixo preso por tachinha ao lado da conversa",
+      "legenda curta embaixo de cada lado explicando o que aconteceu",
+      "título de problema em display condensado com número concreto",
+      "faixa em superfície clara separada do fundo por bordas de 2px em cima e embaixo"
+    ],
+    "paleta": [
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#EEF0F6",
+        "nome": "cinza-azulado muito claro",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "texto"
+      },
+      {
+        "hex": "#4A4A4A",
+        "nome": "cinza grafite",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#D9D9D9",
+        "nome": "cinza claro",
+        "papel": "borda"
+      },
+      {
+        "hex": "#313EB7",
+        "nome": "azul anil",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
+      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
+      "confianca": "alta",
+      "observacao": "Título ~58px condensado; bolhas de conversa em 14px com nome do remetente em 12px negrito; legendas 14px."
+    },
+    "layout": "Duas colunas: texto à esquerda; à direita a conversa (altura fixa, topo apagado) e o card, lado a lado e alinhados pela base.",
+    "assinatura": "A primeira mensagem — o aviso — desaparecendo no topo da conversa enquanto bom-dias tomam a tela, ao lado do mesmo aviso intacto num card.",
+    "por_que_funciona": [
+      "O problema é mostrado com a própria mecânica (rolagem) em vez de descrito, então dispensa estatística",
+      "Comparar o mesmo conteúdo nos dois formatos isola a variável: só muda o meio",
+      "A conversa é genérica e sem marca, o que evita parecer crítica a um aplicativo e não envelhece com redesenhos dele",
+      "Legenda curta em cada lado fecha o argumento para quem só escaneia as imagens"
+    ],
+    "quando_usar": "Seção de problema de produtos que substituem um hábito ruim num canal existente (grupo, e-mail, planilha).",
+    "quando_evitar": "Quando o canal antigo não tem forma visual reconhecível, a réplica vira só mais um bloco de texto.",
+    "guardrails": {
+      "sempre": [
+        "mesmo conteúdo nos dois lados",
+        "conversa sem logotipo, cores ou ícones de um mensageiro real",
+        "bloco da conversa marcado como decorativo para leitor de tela, com o argumento no texto e nas legendas",
+        "máscara só no topo, o resto da conversa legível"
+      ],
+      "nunca": [
+        "animar a conversa rolando sozinha",
+        "emoji ou figurinha como piada visual",
+        "print real de conversa com nomes de pessoas"
+      ]
+    },
+    "prompt_imagem": "A side-by-side composition on a light surface: on the left a tall rounded panel of stacked chat bubbles fading out toward the top, on the right a single pinned paper notice card held by a glossy round pushpin, both resting on the same baseline, flat even lighting, no device frame, no logos, 4:3 aspect ratio",
+    "briefing_override": null,
+    "grupo_captura": "landing-comunidade-alerta-quadro-de-avisos",
+    "tags": [
+      "light",
+      "landing",
+      "problema",
+      "comparacao",
+      "comunidade"
+    ]
+  },
+  {
+    "id": "hero-campanha-sazonal-personagem-recortado",
+    "titulo": "Hero de campanha sazonal com personagem em adesivo sobre cenário fotográfico",
+    "arquivo": "refs/hero-campanha-sazonal-personagem-recortado.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "hero",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "campanha sazonal adesivada",
+    "vocabulario": [
+      "personagem ilustrado recortado com contorno claro grosso, como adesivo colado sobre a foto",
+      "cenário fotográfico escuro com luzes quentes desfocadas nas laterais",
+      "título em caixa alta de grotesca extralarga, peso máximo, em duas linhas coladas",
+      "frase de apoio curta acima do título, em itálico leve com um trecho em negrito",
+      "chevron fino apontando para baixo como convite à rolagem",
+      "indicadores de carrossel em pontos, o ativo alongado em pílula",
+      "botão circular flutuante de cor de acento no canto inferior direito, com contador"
+    ],
+    "paleta": [
+      {
+        "hex": "#1B2125",
+        "nome": "azul-noite quase preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#313B45",
+        "nome": "azul grafite",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#B4ABB0",
+        "nome": "cinza rosado de neve",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#F24405",
+        "nome": "laranja vivo",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans geométrica; a frase de apoio alterna itálico leve e negrito no mesmo trecho",
+      "observacao": "Salto de escala de cerca de 3x entre a frase de apoio e o título; título sem tracking aberto, em duas linhas de mesmo comprimento aproximado.",
+      "confianca": "baixa"
+    },
+    "layout": "Banner de largura total: personagem à esquerda, bloco de texto à direita alinhado a um eixo central, cabeçalho opaco acima.",
+    "assinatura": "O personagem da marca como adesivo de contorno grosso colado em foto de cenário, trazendo a marca para dentro da campanha.",
+    "por_que_funciona": [
+      "O contorno claro contínuo separa a ilustração de um fundo fotográfico cheio de detalhe, sem precisar de painel atrás dela",
+      "A metade livre do quadro fica para o texto, então título e frase de apoio leem em segundos mesmo sobre foto",
+      "A regra da campanha vem como frase curta antes do título, de modo que a promessa aparece antes do nome da campanha",
+      "O único elemento saturado fora da arte é o botão flutuante, que fica visível sem entrar na composição do banner"
+    ],
+    "quando_usar": "Marca com personagem ou mascote próprio e campanha sazonal que precisa de ticket maior.",
+    "quando_evitar": "Marca sem ilustração própria com contorno forte: o efeito de adesivo depende da arte.",
+    "guardrails": {
+      "sempre": [
+        "contorno claro contínuo em volta do personagem, com sombra projetada curta",
+        "texto alinhado a um único eixo na metade livre do quadro",
+        "um único acento saturado, reservado ao elemento de ação flutuante"
+      ],
+      "nunca": [
+        "ilustração sem contorno sobre foto detalhada",
+        "mais de duas linhas de título",
+        "parágrafo corrido sobre a cena",
+        "segundo acento saturado competindo com o botão flutuante"
+      ]
+    },
+    "prompt_imagem": "Night forest in falling snow, dark blue-grey tones, warm out-of-focus string lights as bokeh on the far left and far right, soft light on the snow-covered ground in the foreground, a wide empty area in the right half left clear for a large headline, cinematic 2:1 composition, photographic realism, no people, no text.",
+    "tags": [
+      "dark",
+      "campanha",
+      "sazonal",
+      "mascote",
+      "carrossel"
+    ]
+  },
+  {
+    "id": "hero-foto-espelhada-cta-contornado",
+    "titulo": "Hero de produto com foto espelhada, título de uma palavra e botão só contornado, menu sobre a imagem",
+    "arquivo": "refs/hero-foto-espelhada-cta-contornado.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "hero",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "fotográfico espelhado",
+    "vocabulario": [
+      "mesma foto duplicada em espelho, criando simetria com o texto no eixo central",
+      "rosto parcialmente coberto pelo produto, foco no emblema bordado",
+      "título de uma palavra em caixa alta, grotesca extralarga em peso máximo",
+      "frase de apoio em caixa baixa com tracking aberto acima do título",
+      "botão retangular só com contorno fino e texto, sem preenchimento",
+      "logotipo e menu sobrepostos à foto, sem barra de fundo",
+      "setas laterais nas bordas e pontos de carrossel discretos",
+      "foto escura e dessaturada em que o emblema colorido é o único ponto quente"
+    ],
+    "paleta": [
+      {
+        "hex": "#171817",
+        "nome": "quase preto esverdeado",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#3E3935",
+        "nome": "marrom escuro",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#9EA8A5",
+        "nome": "cinza esverdeado",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#F99831",
+        "nome": "laranja de chama",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans larga em minúsculas, com tracking aberto na frase de apoio e no rótulo do botão",
+      "observacao": "Título ocupa cerca de 40% da largura do quadro; frase de apoio e botão em tamanho de corpo, com salto grande de escala para o título.",
+      "confianca": "baixa"
+    },
+    "layout": "Banner de largura total com simetria especular: título, frase de apoio e botão empilhados no eixo central entre as duas metades da foto.",
+    "assinatura": "A foto espelhada: o mesmo retrato duplicado em simetria, com título e botão no eixo entre as duas metades.",
+    "por_que_funciona": [
+      "O espelhamento cria um eixo central natural para título e botão, sem painel ou caixa atrás do texto",
+      "A foto dessaturada faz o emblema colorido virar o ponto focal do produto",
+      "O título de uma palavra nomeia a categoria, então o banner já é a navegação até ela",
+      "O botão só contornado mantém a hierarquia sem competir com o emblema nem com o título"
+    ],
+    "quando_usar": "Banner de acessório ou peça com um detalhe forte (emblema, bordado) fotografado em close.",
+    "quando_evitar": "Produto sem detalhe distintivo ou foto clara, onde o menu sobreposto perde contraste.",
+    "guardrails": {
+      "sempre": [
+        "título e botão no eixo central, entre as duas metades da foto",
+        "texto claro sobre foto escurecida",
+        "um único ponto saturado, no próprio produto",
+        "botão apenas contornado"
+      ],
+      "nunca": [
+        "botão preenchido competindo com o ponto saturado do produto",
+        "texto sobre área clara da foto",
+        "título de duas palavras ou mais no mesmo tamanho",
+        "barra opaca atrás do menu quebrando a foto"
+      ]
+    },
+    "prompt_imagem": "Two mirrored close-up portraits of a person with the lower half of the face visible, wearing a dark baseball cap with a small bright embroidered patch, soft diffused window light, muted desaturated background with blurred green plant leaves, a clear empty space between the two figures for a large one-word headline, wide 2:1 composition, photographic realism, no text.",
+    "tags": [
+      "dark",
+      "fotografico",
+      "acessorio",
+      "carrossel",
+      "menu-sobreposto"
+    ]
+  },
+  {
+    "id": "navegacao-logo-central-faixa-de-menu",
+    "titulo": "Cabeçalho de loja com logo central e menu de categorias em faixa própria",
+    "arquivo": "refs/navegacao-logo-central-faixa-de-menu.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "cabeçalho de marca minimalista",
+    "vocabulario": [
+      "logo em formato de símbolo centralizado na primeira faixa",
+      "busca à esquerda e conta e carrinho à direita, só em ícones de traço fino sem rótulo",
+      "contador do carrinho em círculo pequeno de cor de acento no canto do ícone",
+      "segunda faixa exclusiva para o menu de categorias, centralizado",
+      "cinco itens de menu em caixa mista, peso médio, com espaço largo entre eles",
+      "linha divisória de 1px quase invisível entre as duas faixas",
+      "fundo em cor sólida chapada nas duas faixas"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#1A1A1A",
+        "nome": "cinza quase preto",
+        "papel": "borda"
+      },
+      {
+        "hex": "#F24405",
+        "nome": "laranja vivo",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "sem tipografia de display: a marca aparece como símbolo gráfico",
+      "corpo": "sans geométrica de peso médio, caixa mista, tamanho de corpo",
+      "observacao": "Menu em torno de 15px, estimado pelo print; espaçamento horizontal entre itens maior que a largura do espaço de texto comum.",
+      "confianca": "baixa"
+    },
+    "layout": "Duas faixas empilhadas: a primeira (~60px) com marca ao centro e ações nas pontas, a segunda (~50px) só com o menu centralizado.",
+    "assinatura": "Logo-símbolo central com o menu numa faixa separada, deixando a primeira linha só para marca e ações.",
+    "por_que_funciona": [
+      "Separar identidade e navegação em faixas evita que logo, menu e ações disputem a mesma linha",
+      "Um menu de cinco itens cabe em uma linha no desktop sem dropdown nem mega menu",
+      "Ícones sem rótulo liberam o eixo central para a marca",
+      "O contador em cor de acento é o único ponto de cor da barra, então atrai o olhar para o carrinho"
+    ],
+    "quando_usar": "Loja de marca com poucas categorias e identidade forte, onde o catálogo cabe em cinco itens.",
+    "quando_evitar": "Catálogo grande que exige mega menu ou muitos departamentos.",
+    "guardrails": {
+      "sempre": [
+        "marca no eixo central, menu em faixa separada",
+        "ações só como ícones de traço fino, com contador em cor de acento",
+        "divisória de 1px de baixo contraste entre as faixas"
+      ],
+      "nunca": [
+        "mais de seis itens na faixa do menu",
+        "rótulo de texto ao lado dos ícones de ação",
+        "contador sem contraste suficiente contra o fundo",
+        "segunda cor saturada na barra além do contador"
+      ]
+    },
+    "prompt_imagem": "Solid matte black background with a barely visible fine film grain and a single thin dark-grey horizontal hairline across the full width, flat, no gradient, very wide 12:1 strip proportion, no text.",
+    "grupo_captura": "loja-camisetas-categorias",
+    "tags": [
+      "dark",
+      "menu",
+      "cabecalho",
+      "minimalista"
+    ]
+  },
+  {
+    "id": "card-grid-categorias-foto-com-promessa",
+    "titulo": "Grade 2x2 de categorias com foto de fundo, título extralargo e linha de promessa",
+    "arquivo": "refs/card-grid-categorias-foto-com-promessa.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "vitrine fotográfica de categorias",
+    "vocabulario": [
+      "grade 2x2 de cartões largos, de proporção em torno de 2,4:1, com cantos arredondados e vão pequeno entre eles",
+      "foto de produto real em tela cheia em cada cartão, escurecida uniformemente para segurar o texto",
+      "título da categoria centralizado em caixa alta, grotesca extralarga em peso máximo, branco",
+      "duas linhas de promessa em corpo pequeno, centralizadas sob o título",
+      "promessas em frases curtas e secas, no tom de voz da marca, uma diferente por categoria",
+      "fotos em close e com produto dobrado ou empilhado, sem modelo e sem ilustração",
+      "nenhum botão nem preço sobre o cartão"
+    ],
+    "paleta": [
+      {
+        "hex": "#191515",
+        "nome": "marrom quase preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#332929",
+        "nome": "marrom escuro",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#C4542F",
+        "nome": "terracota vivo",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans geométrica de peso regular, em corpo pequeno, entrelinha curta",
+      "observacao": "Salto de escala de cerca de 5x entre o título do cartão e a linha de promessa; título e promessa no mesmo eixo central.",
+      "confianca": "baixa"
+    },
+    "layout": "Grade de duas colunas por duas linhas, cartões de mesma proporção, texto centralizado sobre a foto.",
+    "assinatura": "A linha de promessa seca sob cada título de categoria, que faz do cartão uma frase de marca e não só um atalho.",
+    "por_que_funciona": [
+      "Foto mais título gigante nomeia a categoria em um relance, antes de qualquer leitura",
+      "A promessa de duas linhas diferencia categorias parecidas sem exigir abrir a página",
+      "A escurecida uniforme dá contraste estável para o texto, seja qual for a cor do produto na foto",
+      "A proporção larga mantém a grade inteira visível de uma vez em tela de notebook"
+    ],
+    "quando_usar": "Home de loja com 3 a 6 categorias que precisam de proposta própria, não só de nome.",
+    "quando_evitar": "Catálogo com dezenas de categorias ou sem fotografia própria de produto.",
+    "guardrails": {
+      "sempre": [
+        "título e promessa centralizados no mesmo eixo",
+        "foto escurecida o bastante para o texto branco ler em qualquer cartão",
+        "cartões com a mesma proporção e o mesmo raio de canto",
+        "promessa em no máximo duas linhas"
+      ],
+      "nunca": [
+        "preço ou botão sobre o cartão",
+        "foto clara sem escurecimento por baixo do texto",
+        "promessa genérica que serviria a qualquer categoria",
+        "título em duas cores ou com contorno"
+      ]
+    },
+    "prompt_imagem": "Close-up product photography of folded and rolled cotton t-shirts and small accessories arranged edge to edge, darkened evenly with a soft overlay, shallow depth of field, hard side light casting window-blind shadow stripes, wide 2.4:1 crop, photographic realism, no text, no logos.",
+    "grupo_captura": "loja-camisetas-categorias",
+    "tags": [
+      "dark",
+      "categorias",
+      "vitrine",
+      "fotografico"
+    ]
+  },
+  {
+    "id": "navegacao-tab-bar-flutuante-pilula-avatar",
+    "titulo": "Tab bar inferior flutuante em pílula com avatar do usuário como última aba",
+    "arquivo": "refs/navegacao-tab-bar-flutuante-pilula-avatar.webp",
+    "capturado_em": "2026-12-11",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Netflix (app iOS, versão 26.9.0)"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "app mobile",
+    "familia_estetica": "streaming escuro nativo",
+    "vocabulario": [
+      "barra de abas destacada da borda inferior, com margem lateral e cantos totalmente arredondados",
+      "superfície translúcida com desfoque do conteúdo que rola por baixo",
+      "aba ativa marcada por cápsula de fundo mais claro, não por cor de acento",
+      "quatro abas com ícone de traço em cima e rótulo curto embaixo",
+      "avatar do perfil no lugar do ícone da última aba",
+      "rótulos inativos em cinza médio, ativo em branco"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto puro",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#3C3A38",
+        "nome": "grafite quente translúcido",
+        "papel": "superficie"
+      },
+      {
+        "hex": "#FFFFFF",
+        "nome": "branco",
+        "papel": "texto"
+      },
+      {
+        "hex": "#979797",
+        "nome": "cinza médio",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#D12F26",
+        "nome": "vermelho de marca",
+        "papel": "acento"
+      }
+    ],
+    "tipografia": {
       "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
       "corpo": "a mesma grotesca em peso regular/medium",
       "confianca": "baixa",
@@ -1316,69 +2046,6 @@
     "paleta": [
       {
         "hex": "#050B0C",
-      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
-      "corpo": "sans geométrica; a frase de apoio alterna itálico leve e negrito no mesmo trecho",
-      "observacao": "Salto de escala de cerca de 3x entre a frase de apoio e o título; título sem tracking aberto, em duas linhas de mesmo comprimento aproximado.",
-      "confianca": "baixa"
-    },
-    "layout": "Banner de largura total: personagem à esquerda, bloco de texto à direita alinhado a um eixo central, cabeçalho opaco acima.",
-    "assinatura": "O personagem da marca como adesivo de contorno grosso colado em foto de cenário, trazendo a marca para dentro da campanha.",
-    "por_que_funciona": [
-      "O contorno claro contínuo separa a ilustração de um fundo fotográfico cheio de detalhe, sem precisar de painel atrás dela",
-      "A metade livre do quadro fica para o texto, então título e frase de apoio leem em segundos mesmo sobre foto",
-      "A regra da campanha vem como frase curta antes do título, de modo que a promessa aparece antes do nome da campanha",
-      "O único elemento saturado fora da arte é o botão flutuante, que fica visível sem entrar na composição do banner"
-    ],
-    "quando_usar": "Marca com personagem ou mascote próprio e campanha sazonal que precisa de ticket maior.",
-    "quando_evitar": "Marca sem ilustração própria com contorno forte: o efeito de adesivo depende da arte.",
-    "guardrails": {
-      "sempre": [
-        "contorno claro contínuo em volta do personagem, com sombra projetada curta",
-        "texto alinhado a um único eixo na metade livre do quadro",
-        "um único acento saturado, reservado ao elemento de ação flutuante"
-      ],
-      "nunca": [
-        "ilustração sem contorno sobre foto detalhada",
-        "mais de duas linhas de título",
-        "parágrafo corrido sobre a cena",
-        "segundo acento saturado competindo com o botão flutuante"
-      ]
-    },
-    "prompt_imagem": "Night forest in falling snow, dark blue-grey tones, warm out-of-focus string lights as bokeh on the far left and far right, soft light on the snow-covered ground in the foreground, a wide empty area in the right half left clear for a large headline, cinematic 2:1 composition, photographic realism, no people, no text.",
-    "tags": [
-      "dark",
-      "campanha",
-      "sazonal",
-      "mascote",
-      "carrossel"
-    ]
-  },
-  {
-    "id": "hero-foto-espelhada-cta-contornado",
-    "titulo": "Hero de produto com foto espelhada, título de uma palavra e botão só contornado, menu sobre a imagem",
-    "arquivo": "refs/hero-foto-espelhada-cta-contornado.webp",
-    "capturado_em": "2026-12-16",
-    "fonte": {
-      "url": null,
-      "autor": null,
-      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
-    },
-    "categoria": "hero",
-    "tipo_produto": "e-commerce",
-    "familia_estetica": "fotográfico espelhado",
-    "vocabulario": [
-      "mesma foto duplicada em espelho, criando simetria com o texto no eixo central",
-      "rosto parcialmente coberto pelo produto, foco no emblema bordado",
-      "título de uma palavra em caixa alta, grotesca extralarga em peso máximo",
-      "frase de apoio em caixa baixa com tracking aberto acima do título",
-      "botão retangular só com contorno fino e texto, sem preenchimento",
-      "logotipo e menu sobrepostos à foto, sem barra de fundo",
-      "setas laterais nas bordas e pontos de carrossel discretos",
-      "foto escura e dessaturada em que o emblema colorido é o único ponto quente"
-    ],
-    "paleta": [
-      {
-        "hex": "#171817",
         "nome": "quase preto esverdeado",
         "papel": "fundo"
       },
@@ -1404,97 +2071,6 @@
       }
     ],
     "tipografia": {
-      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
-      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
-      "confianca": "alta",
-      "observacao": "Título da página em ~58px condensado; título do card ~27px condensado; corpo 16px; metadados 14px em cinza; contagens em algarismos tabulares."
-    },
-    "layout": "Cabeçalho com eyebrow, título e CTA à direita; fila de filtros em pílula; grade de cards em duas colunas no desktop e uma no celular.",
-    "assinatura": "O selo de urgência como pílula colorida com borda escura do mesmo tom, ícone e palavra, e a máscara no lugar do rosto de quem publicou anônimo.",
-    "por_que_funciona": [
-      "Urgência carrega três sinais (cor, ícone, palavra), então continua legível para daltônicos e em telas sem cor",
-      "A borda escura do mesmo tom dá contorno de 3:1 ao selo claro sobre branco, o que só a cor de preenchimento não garantiria",
-      "A máscara única identifica o anonimato sem gerar avatar a partir de dado do autor, então não vaza identidade",
-      "Filtros com contagem mostram o volume antes do clique e evitam a tela vazia como resposta"
-    ],
-    "quando_usar": "Feeds de ocorrências, chamados ou avisos em que cada item tem gravidade e pode ser anônimo.",
-    "quando_evitar": "Feeds de conteúdo editorial ou social, em que imagem e engajamento importam mais que gravidade.",
-    "guardrails": {
-      "sempre": [
-        "cor de status acompanhada de ícone e palavra",
-        "borda escura no selo quando o preenchimento é claro",
-        "mesma máscara para todos os anônimos",
-        "item resolvido com borda tracejada e título na cor de texto secundário, indo para o fim"
-      ],
-      "nunca": [
-        "status indicado só por cor",
-        "avatar gerado (iniciais, cor, identicon) a partir do autor anônimo",
-        "sombra difusa nos cards",
-        "mais de um selo colorido por card"
-      ]
-    },
-    "prompt_imagem": "A grid of plain light-surface rounded cards with thick light-gray outlines on a very light cool background with a faint static dot grid, each card holding a small pill-shaped status badge with a darker outline of the same hue in the top right corner, bold condensed headline bars, thin line icons, flat lighting, no shadows, top-down orthographic view, 4:3 aspect ratio",
-    "briefing_override": null,
-    "tags": [
-      "light",
-      "feed",
-      "status",
-      "anonimato",
-      "acessivel",
-      "comunidade"
-    ]
-  },
-  {
-    "id": "formulario-passos-previa-ao-vivo-anonimato",
-    "titulo": "Formulário em quatro passos com barra segmentada e prévia ao vivo do card",
-    "arquivo": "refs/formulario-passos-previa-ao-vivo-anonimato.webp",
-    "capturado_em": "2026-12-02",
-    "fonte": {
-      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/43",
-      "autor": "Emanuel Brebal",
-      "produto": "ComunidadeAlerta (redesenho do interior do app)"
-    },
-    "categoria": "formulario",
-    "tipo_produto": "saas",
-    "familia_estetica": "grotesca condensada utilitária",
-    "vocabulario": [
-      "barra de progresso em quatro segmentos com o rótulo de cada passo embaixo",
-      "título do passo como pergunta em display condensado",
-      "passos concluídos viram links de volta com a palavra feito",
-      "coluna lateral com o card final renderizado a partir do que já foi digitado",
-      "interruptor de anonimato com descrição e frase de estado logo abaixo",
-      "rodapé do formulário com voltar contornado à esquerda e avançar preenchido à direita",
-      "botão de avançar que nomeia o próximo passo"
-    ],
-    "paleta": [
-      {
-        "hex": "#EEF0F6",
-        "nome": "cinza-azulado muito claro",
-        "papel": "fundo"
-      },
-      {
-        "hex": "#FFFFFF",
-        "nome": "branco",
-        "papel": "superficie"
-      },
-      {
-        "hex": "#000000",
-        "nome": "preto",
-        "papel": "texto"
-      },
-      {
-        "hex": "#D9D9D9",
-        "nome": "cinza claro",
-        "papel": "borda"
-      },
-      {
-        "hex": "#4A4A4A",
-        "nome": "cinza grafite",
-        "papel": "texto-secundario"
-      },
-      {
-        "hex": "#313EB7",
-        "nome": "azul anil",
       "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
       "corpo": "a mesma grotesca em peso regular/medium",
       "confianca": "baixa",
@@ -1567,8 +2143,6 @@
       {
         "hex": "#363432",
         "nome": "grafite quente do topo",
-        "hex": "#3E3935",
-        "nome": "marrom escuro",
         "papel": "superficie"
       },
       {
@@ -1584,107 +2158,10 @@
       {
         "hex": "#D23126",
         "nome": "vermelho do selo",
-        "hex": "#9EA8A5",
-        "nome": "cinza esverdeado",
-        "papel": "texto-secundario"
-      },
-      {
-        "hex": "#F99831",
-        "nome": "laranja de chama",
         "papel": "acento"
       }
     ],
     "tipografia": {
-      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
-      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
-      "confianca": "alta",
-      "observacao": "Pergunta do passo em ~58px condensado; rótulos 16px negrito; ajuda e estado em 14px cinza; eyebrow 'passo 4 de 4' em caixa alta."
-    },
-    "layout": "Duas colunas flexíveis: formulário em card de superfície (cresce) e prévia do card final (mínimo de 340px), que desce para baixo do formulário no celular.",
-    "assinatura": "A prévia ao vivo mostrando exatamente como o aviso vai aparecer para os vizinhos, inclusive a troca do nome pela máscara quando o anonimato liga.",
-    "por_que_funciona": [
-      "Uma pergunta por passo reduz a carga de leitura e transforma o título em instrução",
-      "A prévia resolve a dúvida do anonimato com o próprio resultado, sem texto explicando",
-      "O botão que nomeia o próximo passo diz o que vem a seguir, e o voltar contornado não compete com ele",
-      "Validar por passo e voltar ao passo do primeiro erro do servidor evita o erro escondido em etapa anterior"
-    ],
-    "quando_usar": "Publicação, cadastro ou denúncia com 3 a 5 grupos de campos e um resultado que pode ser pré-visualizado.",
-    "quando_evitar": "Formulários de um só grupo ou de edição rápida, em que os passos só adicionam cliques.",
-    "guardrails": {
-      "sempre": [
-        "foco vai para o título ao trocar de passo",
-        "resumo do que falta no topo do passo quando há erro",
-        "prévia usa o mesmo componente da tela final",
-        "passos concluídos clicáveis para voltar"
-      ],
-      "nunca": [
-        "avançar sem validar o passo atual",
-        "prévia com dado que o leitor final não veria",
-        "mais de cinco passos",
-        "animação de deslize entre passos com prefers-reduced-motion ligado"
-      ]
-    },
-    "prompt_imagem": "A clean product UI composition on a very light cool background with a faint static dot grid: a large light-surface rounded panel on the left with a four-segment progress bar across the top, half the segments filled with a solid saturated color, and a smaller light-surface card on the right floating level with it, flat even lighting, no shadows, generous empty space, 16:9 aspect ratio",
-    "briefing_override": null,
-    "tags": [
-      "light",
-      "wizard",
-      "multi-step",
-      "preview",
-      "anonimato",
-      "acessivel"
-    ]
-  },
-  {
-    "id": "dashboard-bento-moderacao-filtros-fila",
-    "titulo": "Painel de moderação em bento grid cujos blocos filtram a fila abaixo",
-    "arquivo": "refs/dashboard-bento-moderacao-filtros-fila.webp",
-    "capturado_em": "2026-12-02",
-    "fonte": {
-      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/43",
-      "autor": "Emanuel Brebal",
-      "produto": "ComunidadeAlerta (redesenho do interior do app)"
-    },
-    "categoria": "dashboard",
-    "tipo_produto": "admin dashboard",
-    "familia_estetica": "grotesca condensada utilitária",
-    "vocabulario": [
-      "bento grid de quatro colunas com bloco principal ocupando duas",
-      "número gigante em display condensado alinhado à direita do rótulo",
-      "bloco de alerta com borda e título na cor de erro, sem preenchimento",
-      "bloco de atalho em cor primária chapada com seta",
-      "blocos que funcionam como filtro com estado pressionado por contorno externo na cor do texto",
-      "fila de cards logo abaixo, com o título trocando conforme o bloco ativo"
-    ],
-    "paleta": [
-      {
-        "hex": "#EEF0F6",
-        "nome": "cinza-azulado muito claro",
-        "papel": "fundo"
-      },
-      {
-        "hex": "#FFFFFF",
-        "nome": "branco",
-        "papel": "superficie"
-      },
-      {
-        "hex": "#000000",
-        "nome": "preto",
-        "papel": "texto"
-      },
-      {
-        "hex": "#D9D9D9",
-        "nome": "cinza claro",
-        "papel": "borda"
-      },
-      {
-        "hex": "#B73133",
-        "nome": "vermelho tijolo",
-        "papel": "borda"
-      },
-      {
-        "hex": "#313EB7",
-        "nome": "azul anil",
       "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
       "corpo": "a mesma grotesca em peso regular/medium",
       "confianca": "baixa",
@@ -1775,97 +2252,6 @@
       }
     ],
     "tipografia": {
-      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
-      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
-      "confianca": "alta",
-      "observacao": "Número principal ~88px condensado, secundários 48–64px; rótulos 16px negrito; algarismos tabulares."
-    },
-    "layout": "Saudação e CTA no topo; bento 2+1+1 na primeira linha e 2+2 na segunda; fila de moderação em grade de cards abaixo.",
-    "assinatura": "Os blocos do bento são os próprios filtros da fila: clicar no número troca a lista e marca o bloco com um contorno externo na cor do texto.",
-    "por_que_funciona": [
-      "Juntar métrica e filtro num só elemento elimina a barra de filtros e leva do número direto aos itens",
-      "O contorno externo como estado pressionado funciona sobre qualquer cor de bloco, inclusive o de alerta",
-      "Variar a ênfase (contorno de erro, cor chapada, superfície neutra) hierarquiza os blocos sem gráfico",
-      "Os números são calculados da mesma lista exibida, então métrica e fila nunca divergem"
-    ],
-    "quando_usar": "Painéis de moderação ou suporte com poucas filas, em que o operador começa sempre por 'o que está aberto'.",
-    "quando_evitar": "Dashboards analíticos com séries temporais, em que o número precisa de contexto de tendência.",
-    "guardrails": {
-      "sempre": [
-        "bloco filtrante como botão com aria-pressed",
-        "um único bloco em cor chapada (o atalho que sai da tela)",
-        "rótulo em texto ao lado de cada número",
-        "fila com título que diz qual filtro está ativo"
-      ],
-      "nunca": [
-        "gráfico decorativo dentro do bloco",
-        "dois blocos em cor chapada",
-        "número sem rótulo",
-        "estado ativo indicado só por mudança de cor"
-      ]
-    },
-    "prompt_imagem": "A bento grid of rounded rectangles on a very light cool background with a faint static dot grid, one wide light-surface tile with an oversized bold condensed numeral, one tile outlined in a warning tone, one tile filled with a solid saturated color and a small arrow, two wide light-surface tiles below, flat lighting, no shadows, no charts, orthographic top-down view, 16:9 aspect ratio",
-    "briefing_override": null,
-    "tags": [
-      "light",
-      "admin",
-      "moderacao",
-      "bento",
-      "kpi",
-      "acessivel"
-    ]
-  },
-  {
-    "id": "hero-avisos-presos-tachinha-cards-do-produto",
-    "titulo": "Hero com os cards reais do produto presos por tachinha, como papel no mural",
-    "arquivo": "refs/hero-avisos-presos-tachinha-cards-do-produto.webp",
-    "capturado_em": "2026-12-02",
-    "fonte": {
-      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/45",
-      "autor": "Emanuel Brebal",
-      "produto": "ComunidadeAlerta (landing nova)"
-    },
-    "categoria": "hero",
-    "tipo_produto": "landing page",
-    "familia_estetica": "mural de avisos",
-    "vocabulario": [
-      "título em display condensado de cinco palavras ocupando metade da largura",
-      "componentes reais da interface usados como ilustração, sem mockup de dispositivo",
-      "cards com leve inclinação alternada entre -2,5° e +2°",
-      "tachinha circular com brilho no topo de cada card",
-      "um card em borda tracejada mostrando o estado concluído",
-      "fundo com grade de pontos parada fazendo as vezes de mural",
-      "entrada única dos cards em sequência ao carregar, de cima para a posição final"
-    ],
-    "paleta": [
-      {
-        "hex": "#EEF0F6",
-        "nome": "cinza-azulado muito claro",
-        "papel": "fundo"
-      },
-      {
-        "hex": "#FFFFFF",
-        "nome": "branco",
-        "papel": "superficie"
-      },
-      {
-        "hex": "#000000",
-        "nome": "preto",
-        "papel": "texto"
-      },
-      {
-        "hex": "#B73133",
-        "nome": "vermelho tijolo",
-        "papel": "borda"
-      },
-      {
-        "hex": "#F39735",
-        "nome": "laranja",
-        "papel": "texto-secundario"
-      },
-      {
-        "hex": "#313EB7",
-        "nome": "azul anil",
       "display": "numerais em grotesca geométrica muito pesada, desenhados só com contorno de ~4px",
       "corpo": "a mesma grotesca em peso regular/medium",
       "confianca": "baixa",
@@ -1939,73 +2325,6 @@
         "papel": "superficie"
       },
       {
-      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
-      "corpo": "sans larga em minúsculas, com tracking aberto na frase de apoio e no rótulo do botão",
-      "observacao": "Título ocupa cerca de 40% da largura do quadro; frase de apoio e botão em tamanho de corpo, com salto grande de escala para o título.",
-      "confianca": "baixa"
-    },
-    "layout": "Banner de largura total com simetria especular: título, frase de apoio e botão empilhados no eixo central entre as duas metades da foto.",
-    "assinatura": "A foto espelhada: o mesmo retrato duplicado em simetria, com título e botão no eixo entre as duas metades.",
-    "por_que_funciona": [
-      "O espelhamento cria um eixo central natural para título e botão, sem painel ou caixa atrás do texto",
-      "A foto dessaturada faz o emblema colorido virar o ponto focal do produto",
-      "O título de uma palavra nomeia a categoria, então o banner já é a navegação até ela",
-      "O botão só contornado mantém a hierarquia sem competir com o emblema nem com o título"
-    ],
-    "quando_usar": "Banner de acessório ou peça com um detalhe forte (emblema, bordado) fotografado em close.",
-    "quando_evitar": "Produto sem detalhe distintivo ou foto clara, onde o menu sobreposto perde contraste.",
-    "guardrails": {
-      "sempre": [
-        "título e botão no eixo central, entre as duas metades da foto",
-        "texto claro sobre foto escurecida",
-        "um único ponto saturado, no próprio produto",
-        "botão apenas contornado"
-      ],
-      "nunca": [
-        "botão preenchido competindo com o ponto saturado do produto",
-        "texto sobre área clara da foto",
-        "título de duas palavras ou mais no mesmo tamanho",
-        "barra opaca atrás do menu quebrando a foto"
-      ]
-    },
-    "prompt_imagem": "Two mirrored close-up portraits of a person with the lower half of the face visible, wearing a dark baseball cap with a small bright embroidered patch, soft diffused window light, muted desaturated background with blurred green plant leaves, a clear empty space between the two figures for a large one-word headline, wide 2:1 composition, photographic realism, no text.",
-    "tags": [
-      "dark",
-      "fotografico",
-      "acessorio",
-      "carrossel",
-      "menu-sobreposto"
-    ]
-  },
-  {
-    "id": "navegacao-logo-central-faixa-de-menu",
-    "titulo": "Cabeçalho de loja com logo central e menu de categorias em faixa própria",
-    "arquivo": "refs/navegacao-logo-central-faixa-de-menu.webp",
-    "capturado_em": "2026-12-16",
-    "fonte": {
-      "url": null,
-      "autor": null,
-      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
-    },
-    "categoria": "navegacao",
-    "tipo_produto": "e-commerce",
-    "familia_estetica": "cabeçalho de marca minimalista",
-    "vocabulario": [
-      "logo em formato de símbolo centralizado na primeira faixa",
-      "busca à esquerda e conta e carrinho à direita, só em ícones de traço fino sem rótulo",
-      "contador do carrinho em círculo pequeno de cor de acento no canto do ícone",
-      "segunda faixa exclusiva para o menu de categorias, centralizado",
-      "cinco itens de menu em caixa mista, peso médio, com espaço largo entre eles",
-      "linha divisória de 1px quase invisível entre as duas faixas",
-      "fundo em cor sólida chapada nas duas faixas"
-    ],
-    "paleta": [
-      {
-        "hex": "#000000",
-        "nome": "preto",
-        "papel": "fundo"
-      },
-      {
         "hex": "#FFFFFF",
         "nome": "branco",
         "papel": "texto"
@@ -2023,107 +2342,10 @@
       {
         "hex": "#1378E7",
         "nome": "azul de avatar",
-        "hex": "#1A1A1A",
-        "nome": "cinza quase preto",
-        "papel": "borda"
-      },
-      {
-        "hex": "#F24405",
-        "nome": "laranja vivo",
         "papel": "acento"
       }
     ],
     "tipografia": {
-      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
-      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
-      "confianca": "alta",
-      "observacao": "Título em ~86px condensado com entrelinha 0,95; corpo 18px; títulos dos cards em ~23px condensado."
-    },
-    "layout": "Duas colunas 6:5: texto, CTAs e nota à esquerda; à direita uma grade de 2 colunas com um card largo em cima e dois embaixo, desalinhados.",
-    "assinatura": "Os cards do próprio produto pregados com tachinha e inclinados, transformando a interface na ilustração do hero.",
-    "por_que_funciona": [
-      "Mostrar o componente real explica o produto mais rápido que uma ilustração e não envelhece quando a UI muda, porque é a mesma",
-      "A inclinação e a tachinha trazem o objeto físico (mural do hall) sem textura nem foto, então o peso da página continua leve",
-      "Os três cards já demonstram os estados principais (aberto, anônimo, resolvido) antes de qualquer texto",
-      "Uma única animação de entrada concentra o movimento no momento de chegada e deixa o resto da página quieto"
-    ],
-    "quando_usar": "Landing de produto cuja unidade de conteúdo é um card (aviso, tarefa, ticket, anúncio) e tem um equivalente físico conhecido.",
-    "quando_evitar": "Produtos cuja tela principal é densa (tabelas, gráficos), em que recortar componentes inclinados vira ruído.",
-    "guardrails": {
-      "sempre": [
-        "cards renderizados com o mesmo componente da aplicação",
-        "inclinação de no máximo 3° e alternando o sentido",
-        "animação de entrada desligada com prefers-reduced-motion",
-        "título continua legível sem os cards no celular, que descem para baixo do texto"
-      ],
-      "nunca": [
-        "mockup de notebook ou celular em volta dos cards",
-        "sombra difusa grande que faça os cards flutuarem longe do mural",
-        "animação contínua ou em loop nos cards",
-        "mais de quatro cards no hero"
-      ]
-    },
-    "prompt_imagem": "Three paper-like notice cards pinned to a pale cool-toned board with a faint static dot grid, each held by a small glossy round pushpin at the top center, slightly tilted in alternating directions, one card with a dashed outline, soft short contact shadows, flat even daylight, generous empty space on the left half for a large condensed headline, 16:9 aspect ratio",
-    "briefing_override": null,
-    "grupo_captura": "landing-comunidade-alerta-quadro-de-avisos",
-    "tags": [
-      "light",
-      "landing",
-      "hero",
-      "produto-como-ilustracao",
-      "comunidade"
-    ]
-  },
-  {
-    "id": "landing-chat-que-apaga-o-aviso-vs-card-fixo",
-    "titulo": "Seção de problema: conversa que empurra o aviso para fora ao lado do card que fica",
-    "arquivo": "refs/landing-chat-que-apaga-o-aviso-vs-card-fixo.webp",
-    "capturado_em": "2026-12-02",
-    "fonte": {
-      "url": "https://github.com/emanuelbrebal/community-safety-tool/pull/45",
-      "autor": "Emanuel Brebal",
-      "produto": "ComunidadeAlerta (landing nova)"
-    },
-    "categoria": "landing-completa",
-    "tipo_produto": "landing page",
-    "familia_estetica": "mural de avisos",
-    "vocabulario": [
-      "réplica neutra de conversa em grupo, sem marca de mensageiro",
-      "máscara de opacidade no topo da conversa apagando a primeira mensagem",
-      "card fixo preso por tachinha ao lado da conversa",
-      "legenda curta embaixo de cada lado explicando o que aconteceu",
-      "título de problema em display condensado com número concreto",
-      "faixa em superfície clara separada do fundo por bordas de 2px em cima e embaixo"
-    ],
-    "paleta": [
-      {
-        "hex": "#FFFFFF",
-        "nome": "branco",
-        "papel": "fundo"
-      },
-      {
-        "hex": "#EEF0F6",
-        "nome": "cinza-azulado muito claro",
-        "papel": "superficie"
-      },
-      {
-        "hex": "#000000",
-        "nome": "preto",
-        "papel": "texto"
-      },
-      {
-        "hex": "#4A4A4A",
-        "nome": "cinza grafite",
-        "papel": "texto-secundario"
-      },
-      {
-        "hex": "#D9D9D9",
-        "nome": "cinza claro",
-        "papel": "borda"
-      },
-      {
-        "hex": "#313EB7",
-        "nome": "azul anil",
       "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
       "corpo": "a mesma grotesca em peso regular/medium",
       "confianca": "baixa",
@@ -2194,74 +2416,6 @@
       {
         "hex": "#4A4A4A",
         "nome": "cinza da barra de uso",
-      "display": "sem tipografia de display: a marca aparece como símbolo gráfico",
-      "corpo": "sans geométrica de peso médio, caixa mista, tamanho de corpo",
-      "observacao": "Menu em torno de 15px, estimado pelo print; espaçamento horizontal entre itens maior que a largura do espaço de texto comum.",
-      "confianca": "baixa"
-    },
-    "layout": "Duas faixas empilhadas: a primeira (~60px) com marca ao centro e ações nas pontas, a segunda (~50px) só com o menu centralizado.",
-    "assinatura": "Logo-símbolo central com o menu numa faixa separada, deixando a primeira linha só para marca e ações.",
-    "por_que_funciona": [
-      "Separar identidade e navegação em faixas evita que logo, menu e ações disputem a mesma linha",
-      "Um menu de cinco itens cabe em uma linha no desktop sem dropdown nem mega menu",
-      "Ícones sem rótulo liberam o eixo central para a marca",
-      "O contador em cor de acento é o único ponto de cor da barra, então atrai o olhar para o carrinho"
-    ],
-    "quando_usar": "Loja de marca com poucas categorias e identidade forte, onde o catálogo cabe em cinco itens.",
-    "quando_evitar": "Catálogo grande que exige mega menu ou muitos departamentos.",
-    "guardrails": {
-      "sempre": [
-        "marca no eixo central, menu em faixa separada",
-        "ações só como ícones de traço fino, com contador em cor de acento",
-        "divisória de 1px de baixo contraste entre as faixas"
-      ],
-      "nunca": [
-        "mais de seis itens na faixa do menu",
-        "rótulo de texto ao lado dos ícones de ação",
-        "contador sem contraste suficiente contra o fundo",
-        "segunda cor saturada na barra além do contador"
-      ]
-    },
-    "prompt_imagem": "Solid matte black background with a barely visible fine film grain and a single thin dark-grey horizontal hairline across the full width, flat, no gradient, very wide 12:1 strip proportion, no text.",
-    "grupo_captura": "loja-camisetas-categorias",
-    "tags": [
-      "dark",
-      "menu",
-      "cabecalho",
-      "minimalista"
-    ]
-  },
-  {
-    "id": "card-grid-categorias-foto-com-promessa",
-    "titulo": "Grade 2x2 de categorias com foto de fundo, título extralargo e linha de promessa",
-    "arquivo": "refs/card-grid-categorias-foto-com-promessa.webp",
-    "capturado_em": "2026-12-16",
-    "fonte": {
-      "url": null,
-      "autor": null,
-      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
-    },
-    "categoria": "card-grid",
-    "tipo_produto": "e-commerce",
-    "familia_estetica": "vitrine fotográfica de categorias",
-    "vocabulario": [
-      "grade 2x2 de cartões largos, de proporção em torno de 2,4:1, com cantos arredondados e vão pequeno entre eles",
-      "foto de produto real em tela cheia em cada cartão, escurecida uniformemente para segurar o texto",
-      "título da categoria centralizado em caixa alta, grotesca extralarga em peso máximo, branco",
-      "duas linhas de promessa em corpo pequeno, centralizadas sob o título",
-      "promessas em frases curtas e secas, no tom de voz da marca, uma diferente por categoria",
-      "fotos em close e com produto dobrado ou empilhado, sem modelo e sem ilustração",
-      "nenhum botão nem preço sobre o cartão"
-    ],
-    "paleta": [
-      {
-        "hex": "#191515",
-        "nome": "marrom quase preto",
-        "papel": "fundo"
-      },
-      {
-        "hex": "#332929",
-        "nome": "marrom escuro",
         "papel": "superficie"
       },
       {
@@ -2277,49 +2431,10 @@
       {
         "hex": "#0E7AFA",
         "nome": "azul do toggle",
-        "hex": "#C4542F",
-        "nome": "terracota vivo",
         "papel": "acento"
       }
     ],
     "tipografia": {
-      "display": "Archivo (variável) com largura reduzida a 78% e peso 800 — grotesca condensada pesada",
-      "corpo": "Instrument Sans (variável), grotesca humanista neutra",
-      "confianca": "alta",
-      "observacao": "Título ~58px condensado; bolhas de conversa em 14px com nome do remetente em 12px negrito; legendas 14px."
-    },
-    "layout": "Duas colunas: texto à esquerda; à direita a conversa (altura fixa, topo apagado) e o card, lado a lado e alinhados pela base.",
-    "assinatura": "A primeira mensagem — o aviso — desaparecendo no topo da conversa enquanto bom-dias tomam a tela, ao lado do mesmo aviso intacto num card.",
-    "por_que_funciona": [
-      "O problema é mostrado com a própria mecânica (rolagem) em vez de descrito, então dispensa estatística",
-      "Comparar o mesmo conteúdo nos dois formatos isola a variável: só muda o meio",
-      "A conversa é genérica e sem marca, o que evita parecer crítica a um aplicativo e não envelhece com redesenhos dele",
-      "Legenda curta em cada lado fecha o argumento para quem só escaneia as imagens"
-    ],
-    "quando_usar": "Seção de problema de produtos que substituem um hábito ruim num canal existente (grupo, e-mail, planilha).",
-    "quando_evitar": "Quando o canal antigo não tem forma visual reconhecível, a réplica vira só mais um bloco de texto.",
-    "guardrails": {
-      "sempre": [
-        "mesmo conteúdo nos dois lados",
-        "conversa sem logotipo, cores ou ícones de um mensageiro real",
-        "bloco da conversa marcado como decorativo para leitor de tela, com o argumento no texto e nas legendas",
-        "máscara só no topo, o resto da conversa legível"
-      ],
-      "nunca": [
-        "animar a conversa rolando sozinha",
-        "emoji ou figurinha como piada visual",
-        "print real de conversa com nomes de pessoas"
-      ]
-    },
-    "prompt_imagem": "A side-by-side composition on a light surface: on the left a tall rounded panel of stacked chat bubbles fading out toward the top, on the right a single pinned paper notice card held by a glossy round pushpin, both resting on the same baseline, flat even lighting, no device frame, no logos, 4:3 aspect ratio",
-    "briefing_override": null,
-    "grupo_captura": "landing-comunidade-alerta-quadro-de-avisos",
-    "tags": [
-      "light",
-      "landing",
-      "problema",
-      "comparacao",
-      "comunidade"
       "display": "grotesca de sistema estilo SF Pro, peso bold — provável fonte nativa do iOS ou grotesca proprietária parecida",
       "corpo": "a mesma grotesca em peso regular/medium",
       "confianca": "baixa",
@@ -2359,42 +2474,5 @@
       "netflix-ios-2026"
     ],
     "briefing_override": null
-      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
-      "corpo": "sans geométrica de peso regular, em corpo pequeno, entrelinha curta",
-      "observacao": "Salto de escala de cerca de 5x entre o título do cartão e a linha de promessa; título e promessa no mesmo eixo central.",
-      "confianca": "baixa"
-    },
-    "layout": "Grade de duas colunas por duas linhas, cartões de mesma proporção, texto centralizado sobre a foto.",
-    "assinatura": "A linha de promessa seca sob cada título de categoria, que faz do cartão uma frase de marca e não só um atalho.",
-    "por_que_funciona": [
-      "Foto mais título gigante nomeia a categoria em um relance, antes de qualquer leitura",
-      "A promessa de duas linhas diferencia categorias parecidas sem exigir abrir a página",
-      "A escurecida uniforme dá contraste estável para o texto, seja qual for a cor do produto na foto",
-      "A proporção larga mantém a grade inteira visível de uma vez em tela de notebook"
-    ],
-    "quando_usar": "Home de loja com 3 a 6 categorias que precisam de proposta própria, não só de nome.",
-    "quando_evitar": "Catálogo com dezenas de categorias ou sem fotografia própria de produto.",
-    "guardrails": {
-      "sempre": [
-        "título e promessa centralizados no mesmo eixo",
-        "foto escurecida o bastante para o texto branco ler em qualquer cartão",
-        "cartões com a mesma proporção e o mesmo raio de canto",
-        "promessa em no máximo duas linhas"
-      ],
-      "nunca": [
-        "preço ou botão sobre o cartão",
-        "foto clara sem escurecimento por baixo do texto",
-        "promessa genérica que serviria a qualquer categoria",
-        "título em duas cores ou com contorno"
-      ]
-    },
-    "prompt_imagem": "Close-up product photography of folded and rolled cotton t-shirts and small accessories arranged edge to edge, darkened evenly with a soft overlay, shallow depth of field, hard side light casting window-blind shadow stripes, wide 2.4:1 crop, photographic realism, no text, no logos.",
-    "grupo_captura": "loja-camisetas-categorias",
-    "tags": [
-      "dark",
-      "categorias",
-      "vitrine",
-      "fotografico"
-    ]
   }
 ]
