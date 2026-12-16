@@ -4,7 +4,7 @@ Leia isto antes de criar qualquer design novo: tela, landing, portfólio, compon
 
 Os itens do GitHub têm ficha completa em `data/repositorios.json` (licença, último commit, o que aproveitar), identificada pelo `id`. Os itens fora do GitHub ficam só aqui. Nada neste acervo é código copiado: só a referência e a análise.
 
-Verificado em 2026-12-02. Padrões de app mobile adicionados em 2026-12-11.
+Verificado em 2026-12-02. Padrões de app mobile adicionados em 2026-12-11. Padrão ouro de front-end em 2026-12-16.
 
 ## Como usar
 
@@ -135,6 +135,7 @@ Os tokens são os de `rapina-ecommerce/docs/04-DESIGN.md`: raio 0–2px, sem bot
 | Configurações | Preferências de notificação e privacidade (LGPD); toggle ligado em `--green` | Depois (etapas 15/18) |
 
 Token que falta no RAPINA: uma superfície translúcida para a tab bar (proposta: `--ink` a ~92% + desfoque do fundo). Validar o contraste antes de adotar.
+
 ## E-commerce de moda (referências para a RAPINA)
 
 Verificado em 2026-12-16. Prints da loja Specimen viraram entradas do acervo; a pesquisa de apoio (fornecedor POD, gateway, checkout) está em `docs/ecommerce-rapina-referencias.md`.
@@ -149,6 +150,21 @@ Verificado em 2026-12-16. Prints da loja Specimen viraram entradas do acervo; a 
 **Lacunas dos prints**: a página de produto, o carrinho e o checkout da Specimen não apareceram; o botão flutuante com contador está nos prints, mas a regra dele não foi confirmada. Os cartões de produto (preço e botão "Comprar") só aparecem cortados no topo de um print e não viraram entrada.
 
 Para a identidade da RAPINA ("VOE ALTO"), levar o mecanismo e não o visual: cor de destino, nome de coleção, personagem e texto saem do projeto, nunca da Specimen.
+
+## Padrão ouro e kit de execução
+
+Estudo de 2026-12-16 em `docs/estudo-padrao-ouro-2026-12.md`: sistemas da UNIQLO e da Nike, home da Insider, pesquisa da Baymard e o que levar de UI UX Pro Max, Impeccable e Web Interface Guidelines.
+
+As regras viraram skills do **claude-kit** (`front-end`, `front-componentes`, `front-formularios`, `front-paginas`, `clareza`). Resumo:
+
+1. A marca está na foto; a interface some.
+2. Um CTA primário por viewport.
+3. Plano, régua de 1 px no lugar de sombra.
+4. Uma escala de raio, tipo e espaço; valor solto é bug.
+5. Cor de destaque com um papel só; erro e promoção com token próprio.
+6. Carregando, vazio e erro desenhados antes de dar como pronto.
+
+Limpeza sugerida do acervo: `docs/relatorio-limpeza-2026-12-16.md`.
 
 ## Fora da lista
 
