@@ -135,6 +135,20 @@ Os tokens são os de `rapina-ecommerce/docs/04-DESIGN.md`: raio 0–2px, sem bot
 | Configurações | Preferências de notificação e privacidade (LGPD); toggle ligado em `--green` | Depois (etapas 15/18) |
 
 Token que falta no RAPINA: uma superfície translúcida para a tab bar (proposta: `--ink` a ~92% + desfoque do fundo). Validar o contraste antes de adotar.
+## E-commerce de moda (referências para a RAPINA)
+
+Verificado em 2026-12-16. Prints da loja Specimen viraram entradas do acervo; a pesquisa de apoio (fornecedor POD, gateway, checkout) está em `docs/ecommerce-rapina-referencias.md`.
+
+| Padrão | O que levar | Entrada do acervo |
+|---|---|---|
+| Hero de campanha com personagem em adesivo | Contorno claro grosso separa a arte da foto; título extralargo em duas linhas | `hero-campanha-sazonal-personagem-recortado` |
+| Hero de produto com foto espelhada | Eixo central para título e botão só contornado; menu sobre a imagem | `hero-foto-espelhada-cta-contornado` |
+| Cabeçalho com logo central e menu em faixa própria | Marca e ações numa linha, cinco categorias na outra, contador em cor de acento | `navegacao-logo-central-faixa-de-menu` |
+| Grade 2x2 de categorias | Foto, título extralargo e uma linha de promessa por categoria | `card-grid-categorias-foto-com-promessa` |
+
+**Lacunas dos prints**: a página de produto, o carrinho e o checkout da Specimen não apareceram; o botão flutuante com contador está nos prints, mas a regra dele não foi confirmada. Os cartões de produto (preço e botão "Comprar") só aparecem cortados no topo de um print e não viraram entrada.
+
+Para a identidade da RAPINA ("VOE ALTO"), levar o mecanismo e não o visual: cor de destino, nome de coleção, personagem e texto saem do projeto, nunca da Specimen.
 
 ## Fora da lista
 

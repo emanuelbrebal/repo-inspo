@@ -966,6 +966,36 @@
       {
         "hex": "#3C3A38",
         "nome": "grafite quente translúcido",
+    "id": "hero-campanha-sazonal-personagem-recortado",
+    "titulo": "Hero de campanha sazonal com personagem em adesivo sobre cenário fotográfico",
+    "arquivo": "refs/hero-campanha-sazonal-personagem-recortado.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "hero",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "campanha sazonal adesivada",
+    "vocabulario": [
+      "personagem ilustrado recortado com contorno claro grosso, como adesivo colado sobre a foto",
+      "cenário fotográfico escuro com luzes quentes desfocadas nas laterais",
+      "título em caixa alta de grotesca extralarga, peso máximo, em duas linhas coladas",
+      "frase de apoio curta acima do título, em itálico leve com um trecho em negrito",
+      "chevron fino apontando para baixo como convite à rolagem",
+      "indicadores de carrossel em pontos, o ativo alongado em pílula",
+      "botão circular flutuante de cor de acento no canto inferior direito, com contador"
+    ],
+    "paleta": [
+      {
+        "hex": "#1B2125",
+        "nome": "azul-noite quase preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#313B45",
+        "nome": "azul grafite",
         "papel": "superficie"
       },
       {
@@ -981,6 +1011,13 @@
       {
         "hex": "#D12F26",
         "nome": "vermelho de marca",
+        "hex": "#B4ABB0",
+        "nome": "cinza rosado de neve",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#F24405",
+        "nome": "laranja vivo",
         "papel": "acento"
       }
     ],
@@ -1139,6 +1176,69 @@
     "paleta": [
       {
         "hex": "#050B0C",
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans geométrica; a frase de apoio alterna itálico leve e negrito no mesmo trecho",
+      "observacao": "Salto de escala de cerca de 3x entre a frase de apoio e o título; título sem tracking aberto, em duas linhas de mesmo comprimento aproximado.",
+      "confianca": "baixa"
+    },
+    "layout": "Banner de largura total: personagem à esquerda, bloco de texto à direita alinhado a um eixo central, cabeçalho opaco acima.",
+    "assinatura": "O personagem da marca como adesivo de contorno grosso colado em foto de cenário, trazendo a marca para dentro da campanha.",
+    "por_que_funciona": [
+      "O contorno claro contínuo separa a ilustração de um fundo fotográfico cheio de detalhe, sem precisar de painel atrás dela",
+      "A metade livre do quadro fica para o texto, então título e frase de apoio leem em segundos mesmo sobre foto",
+      "A regra da campanha vem como frase curta antes do título, de modo que a promessa aparece antes do nome da campanha",
+      "O único elemento saturado fora da arte é o botão flutuante, que fica visível sem entrar na composição do banner"
+    ],
+    "quando_usar": "Marca com personagem ou mascote próprio e campanha sazonal que precisa de ticket maior.",
+    "quando_evitar": "Marca sem ilustração própria com contorno forte: o efeito de adesivo depende da arte.",
+    "guardrails": {
+      "sempre": [
+        "contorno claro contínuo em volta do personagem, com sombra projetada curta",
+        "texto alinhado a um único eixo na metade livre do quadro",
+        "um único acento saturado, reservado ao elemento de ação flutuante"
+      ],
+      "nunca": [
+        "ilustração sem contorno sobre foto detalhada",
+        "mais de duas linhas de título",
+        "parágrafo corrido sobre a cena",
+        "segundo acento saturado competindo com o botão flutuante"
+      ]
+    },
+    "prompt_imagem": "Night forest in falling snow, dark blue-grey tones, warm out-of-focus string lights as bokeh on the far left and far right, soft light on the snow-covered ground in the foreground, a wide empty area in the right half left clear for a large headline, cinematic 2:1 composition, photographic realism, no people, no text.",
+    "tags": [
+      "dark",
+      "campanha",
+      "sazonal",
+      "mascote",
+      "carrossel"
+    ]
+  },
+  {
+    "id": "hero-foto-espelhada-cta-contornado",
+    "titulo": "Hero de produto com foto espelhada, título de uma palavra e botão só contornado, menu sobre a imagem",
+    "arquivo": "refs/hero-foto-espelhada-cta-contornado.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "hero",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "fotográfico espelhado",
+    "vocabulario": [
+      "mesma foto duplicada em espelho, criando simetria com o texto no eixo central",
+      "rosto parcialmente coberto pelo produto, foco no emblema bordado",
+      "título de uma palavra em caixa alta, grotesca extralarga em peso máximo",
+      "frase de apoio em caixa baixa com tracking aberto acima do título",
+      "botão retangular só com contorno fino e texto, sem preenchimento",
+      "logotipo e menu sobrepostos à foto, sem barra de fundo",
+      "setas laterais nas bordas e pontos de carrossel discretos",
+      "foto escura e dessaturada em que o emblema colorido é o único ponto quente"
+    ],
+    "paleta": [
+      {
+        "hex": "#171817",
         "nome": "quase preto esverdeado",
         "papel": "fundo"
       },
@@ -1236,6 +1336,8 @@
       {
         "hex": "#363432",
         "nome": "grafite quente do topo",
+        "hex": "#3E3935",
+        "nome": "marrom escuro",
         "papel": "superficie"
       },
       {
@@ -1251,6 +1353,13 @@
       {
         "hex": "#D23126",
         "nome": "vermelho do selo",
+        "hex": "#9EA8A5",
+        "nome": "cinza esverdeado",
+        "papel": "texto-secundario"
+      },
+      {
+        "hex": "#F99831",
+        "nome": "laranja de chama",
         "papel": "acento"
       }
     ],
@@ -1418,6 +1527,73 @@
         "papel": "superficie"
       },
       {
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans larga em minúsculas, com tracking aberto na frase de apoio e no rótulo do botão",
+      "observacao": "Título ocupa cerca de 40% da largura do quadro; frase de apoio e botão em tamanho de corpo, com salto grande de escala para o título.",
+      "confianca": "baixa"
+    },
+    "layout": "Banner de largura total com simetria especular: título, frase de apoio e botão empilhados no eixo central entre as duas metades da foto.",
+    "assinatura": "A foto espelhada: o mesmo retrato duplicado em simetria, com título e botão no eixo entre as duas metades.",
+    "por_que_funciona": [
+      "O espelhamento cria um eixo central natural para título e botão, sem painel ou caixa atrás do texto",
+      "A foto dessaturada faz o emblema colorido virar o ponto focal do produto",
+      "O título de uma palavra nomeia a categoria, então o banner já é a navegação até ela",
+      "O botão só contornado mantém a hierarquia sem competir com o emblema nem com o título"
+    ],
+    "quando_usar": "Banner de acessório ou peça com um detalhe forte (emblema, bordado) fotografado em close.",
+    "quando_evitar": "Produto sem detalhe distintivo ou foto clara, onde o menu sobreposto perde contraste.",
+    "guardrails": {
+      "sempre": [
+        "título e botão no eixo central, entre as duas metades da foto",
+        "texto claro sobre foto escurecida",
+        "um único ponto saturado, no próprio produto",
+        "botão apenas contornado"
+      ],
+      "nunca": [
+        "botão preenchido competindo com o ponto saturado do produto",
+        "texto sobre área clara da foto",
+        "título de duas palavras ou mais no mesmo tamanho",
+        "barra opaca atrás do menu quebrando a foto"
+      ]
+    },
+    "prompt_imagem": "Two mirrored close-up portraits of a person with the lower half of the face visible, wearing a dark baseball cap with a small bright embroidered patch, soft diffused window light, muted desaturated background with blurred green plant leaves, a clear empty space between the two figures for a large one-word headline, wide 2:1 composition, photographic realism, no text.",
+    "tags": [
+      "dark",
+      "fotografico",
+      "acessorio",
+      "carrossel",
+      "menu-sobreposto"
+    ]
+  },
+  {
+    "id": "navegacao-logo-central-faixa-de-menu",
+    "titulo": "Cabeçalho de loja com logo central e menu de categorias em faixa própria",
+    "arquivo": "refs/navegacao-logo-central-faixa-de-menu.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "navegacao",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "cabeçalho de marca minimalista",
+    "vocabulario": [
+      "logo em formato de símbolo centralizado na primeira faixa",
+      "busca à esquerda e conta e carrinho à direita, só em ícones de traço fino sem rótulo",
+      "contador do carrinho em círculo pequeno de cor de acento no canto do ícone",
+      "segunda faixa exclusiva para o menu de categorias, centralizado",
+      "cinco itens de menu em caixa mista, peso médio, com espaço largo entre eles",
+      "linha divisória de 1px quase invisível entre as duas faixas",
+      "fundo em cor sólida chapada nas duas faixas"
+    ],
+    "paleta": [
+      {
+        "hex": "#000000",
+        "nome": "preto",
+        "papel": "fundo"
+      },
+      {
         "hex": "#FFFFFF",
         "nome": "branco",
         "papel": "texto"
@@ -1435,6 +1611,13 @@
       {
         "hex": "#1378E7",
         "nome": "azul de avatar",
+        "hex": "#1A1A1A",
+        "nome": "cinza quase preto",
+        "papel": "borda"
+      },
+      {
+        "hex": "#F24405",
+        "nome": "laranja vivo",
         "papel": "acento"
       }
     ],
@@ -1509,6 +1692,74 @@
       {
         "hex": "#4A4A4A",
         "nome": "cinza da barra de uso",
+      "display": "sem tipografia de display: a marca aparece como símbolo gráfico",
+      "corpo": "sans geométrica de peso médio, caixa mista, tamanho de corpo",
+      "observacao": "Menu em torno de 15px, estimado pelo print; espaçamento horizontal entre itens maior que a largura do espaço de texto comum.",
+      "confianca": "baixa"
+    },
+    "layout": "Duas faixas empilhadas: a primeira (~60px) com marca ao centro e ações nas pontas, a segunda (~50px) só com o menu centralizado.",
+    "assinatura": "Logo-símbolo central com o menu numa faixa separada, deixando a primeira linha só para marca e ações.",
+    "por_que_funciona": [
+      "Separar identidade e navegação em faixas evita que logo, menu e ações disputem a mesma linha",
+      "Um menu de cinco itens cabe em uma linha no desktop sem dropdown nem mega menu",
+      "Ícones sem rótulo liberam o eixo central para a marca",
+      "O contador em cor de acento é o único ponto de cor da barra, então atrai o olhar para o carrinho"
+    ],
+    "quando_usar": "Loja de marca com poucas categorias e identidade forte, onde o catálogo cabe em cinco itens.",
+    "quando_evitar": "Catálogo grande que exige mega menu ou muitos departamentos.",
+    "guardrails": {
+      "sempre": [
+        "marca no eixo central, menu em faixa separada",
+        "ações só como ícones de traço fino, com contador em cor de acento",
+        "divisória de 1px de baixo contraste entre as faixas"
+      ],
+      "nunca": [
+        "mais de seis itens na faixa do menu",
+        "rótulo de texto ao lado dos ícones de ação",
+        "contador sem contraste suficiente contra o fundo",
+        "segunda cor saturada na barra além do contador"
+      ]
+    },
+    "prompt_imagem": "Solid matte black background with a barely visible fine film grain and a single thin dark-grey horizontal hairline across the full width, flat, no gradient, very wide 12:1 strip proportion, no text.",
+    "grupo_captura": "loja-camisetas-categorias",
+    "tags": [
+      "dark",
+      "menu",
+      "cabecalho",
+      "minimalista"
+    ]
+  },
+  {
+    "id": "card-grid-categorias-foto-com-promessa",
+    "titulo": "Grade 2x2 de categorias com foto de fundo, título extralargo e linha de promessa",
+    "arquivo": "refs/card-grid-categorias-foto-com-promessa.webp",
+    "capturado_em": "2026-12-16",
+    "fonte": {
+      "url": null,
+      "autor": null,
+      "produto": "Specimen (loja de camisetas autorais), prints de dez/2026"
+    },
+    "categoria": "card-grid",
+    "tipo_produto": "e-commerce",
+    "familia_estetica": "vitrine fotográfica de categorias",
+    "vocabulario": [
+      "grade 2x2 de cartões largos, de proporção em torno de 2,4:1, com cantos arredondados e vão pequeno entre eles",
+      "foto de produto real em tela cheia em cada cartão, escurecida uniformemente para segurar o texto",
+      "título da categoria centralizado em caixa alta, grotesca extralarga em peso máximo, branco",
+      "duas linhas de promessa em corpo pequeno, centralizadas sob o título",
+      "promessas em frases curtas e secas, no tom de voz da marca, uma diferente por categoria",
+      "fotos em close e com produto dobrado ou empilhado, sem modelo e sem ilustração",
+      "nenhum botão nem preço sobre o cartão"
+    ],
+    "paleta": [
+      {
+        "hex": "#191515",
+        "nome": "marrom quase preto",
+        "papel": "fundo"
+      },
+      {
+        "hex": "#332929",
+        "nome": "marrom escuro",
         "papel": "superficie"
       },
       {
@@ -1524,6 +1775,8 @@
       {
         "hex": "#0E7AFA",
         "nome": "azul do toggle",
+        "hex": "#C4542F",
+        "nome": "terracota vivo",
         "papel": "acento"
       }
     ],
@@ -1567,5 +1820,42 @@
       "netflix-ios-2026"
     ],
     "briefing_override": null
+      "display": "grotesca extralarga em peso máximo, caixa alta, entrelinha apertada",
+      "corpo": "sans geométrica de peso regular, em corpo pequeno, entrelinha curta",
+      "observacao": "Salto de escala de cerca de 5x entre o título do cartão e a linha de promessa; título e promessa no mesmo eixo central.",
+      "confianca": "baixa"
+    },
+    "layout": "Grade de duas colunas por duas linhas, cartões de mesma proporção, texto centralizado sobre a foto.",
+    "assinatura": "A linha de promessa seca sob cada título de categoria, que faz do cartão uma frase de marca e não só um atalho.",
+    "por_que_funciona": [
+      "Foto mais título gigante nomeia a categoria em um relance, antes de qualquer leitura",
+      "A promessa de duas linhas diferencia categorias parecidas sem exigir abrir a página",
+      "A escurecida uniforme dá contraste estável para o texto, seja qual for a cor do produto na foto",
+      "A proporção larga mantém a grade inteira visível de uma vez em tela de notebook"
+    ],
+    "quando_usar": "Home de loja com 3 a 6 categorias que precisam de proposta própria, não só de nome.",
+    "quando_evitar": "Catálogo com dezenas de categorias ou sem fotografia própria de produto.",
+    "guardrails": {
+      "sempre": [
+        "título e promessa centralizados no mesmo eixo",
+        "foto escurecida o bastante para o texto branco ler em qualquer cartão",
+        "cartões com a mesma proporção e o mesmo raio de canto",
+        "promessa em no máximo duas linhas"
+      ],
+      "nunca": [
+        "preço ou botão sobre o cartão",
+        "foto clara sem escurecimento por baixo do texto",
+        "promessa genérica que serviria a qualquer categoria",
+        "título em duas cores ou com contorno"
+      ]
+    },
+    "prompt_imagem": "Close-up product photography of folded and rolled cotton t-shirts and small accessories arranged edge to edge, darkened evenly with a soft overlay, shallow depth of field, hard side light casting window-blind shadow stripes, wide 2.4:1 crop, photographic realism, no text, no logos.",
+    "grupo_captura": "loja-camisetas-categorias",
+    "tags": [
+      "dark",
+      "categorias",
+      "vitrine",
+      "fotografico"
+    ]
   }
 ]
